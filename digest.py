@@ -32,7 +32,8 @@ TELEGRAM_CHAT_ID  = os.environ["TELEGRAM_CHAT_ID"]
 MAX_ARTICLES_PER_SECTION = 6   # how many articles per section
 HOURS_LOOKBACK = 26            # how far back to look (catches yesterday evening)
 SEEN_CACHE = "/tmp/seen_articles.json"
-GROQ_MODEL = "llama-3.3-70b-versatile"  # best free Groq model for summarization
+# Tried in order. Groq retired llama-3.3-70b-versatile on 2026-08-16, so use the gpt-oss models.
+GROQ_MODELS = ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]
 OUT_DIR = os.environ.get("DIGEST_DIR", "digests")  # structured copies read by the Obsidian Feed
 LOCAL_TZ = ZoneInfo("America/New_York")
 
@@ -268,7 +269,15 @@ def clean(text: str, limit: int = 220) -> str:
 
 def fetch_rss(url: str) -> list:
     try:
-        feed = feedparser.parse(url, request_headers={"User-Agent": "F.R.I.D.A.YDigest/1.0"})
+        resp = requests.get(
+            url,
+            headers={"User-Agent": "Mozilla/5.0 (compatible; F.R.I.D.A.YDigest/1.0)"},
+            timeout=(10, 20),
+        )
+        if not resp.ok:
+            log.warning(f"RSS HTTP {resp.status_code}: {url}")
+            return []
+        feed = feedparser.parse(resp.content)
         articles = []
         for e in feed.entries[:25]:
             link = getattr(e, "link", "")
@@ -314,22 +323,45 @@ def call_groq(prompt: str, json_mode: bool = False) -> str:
         "Authorization": f"Bearer {GROQ_API_KEY}",
         "Content-Type": "application/json",
     }
-    payload = {
-        "model": GROQ_MODEL,
-        "max_tokens": 900,
-        "messages": [{"role": "user", "content": prompt}],
-        "temperature": 0.3,
-    }
-    if json_mode:
-        payload["response_format"] = {"type": "json_object"}
-    r = requests.post(
-        "https://api.groq.com/openai/v1/chat/completions",
-        headers=headers,
-        json=payload,
-        timeout=30,
-    )
-    r.raise_for_status()
-    return r.json()["choices"][0]["message"]["content"].strip()
+    last = "no model tried"
+    for model in GROQ_MODELS:
+        use_json = json_mode
+        for attempt in range(3):
+            payload = {
+                "model": model,
+                "max_tokens": 2500,
+                "temperature": 0.3,
+                "reasoning_effort": "low",
+                "messages": [{"role": "user", "content": prompt}],
+            }
+            if use_json:
+                payload["response_format"] = {"type": "json_object"}
+            r = requests.post(
+                "https://api.groq.com/openai/v1/chat/completions",
+                headers=headers,
+                json=payload,
+                timeout=60,
+            )
+            if r.ok:
+                text = (r.json()["choices"][0]["message"].get("content") or "").strip()
+                if text:
+                    return text
+                last = f"{model}: empty reply"
+                break
+            last = f"{model}: HTTP {r.status_code} {r.text[:200]}"
+            if r.status_code == 429 and attempt < 2:
+                try:
+                    wait = float(r.headers.get("retry-after", 10))
+                except ValueError:
+                    wait = 10.0
+                time.sleep(min(wait, 30))
+                continue
+            if r.status_code == 400 and use_json:
+                use_json = False  # this model may not support JSON mode, retry as plain text
+                continue
+            break
+        log.warning(f"Groq model failed, trying next: {last}")
+    raise RuntimeError(f"All Groq models failed. Last: {last}")
 
 def md_title(title: str) -> str:
     return title.replace("[", "(").replace("]", ")")
@@ -367,7 +399,7 @@ ARTICLES:
     summaries = {}
     try:
         body = call_groq(prompt, json_mode=True)
-        for it in json.loads(body).get("items", []):
+        for it in json.loads(body[body.index("{"): body.rindex("}") + 1]).get("items", []):
             summaries[int(it["n"])] = (str(it.get("summary", "")).strip(), bool(it.get("urgent")) and is_breaking)
     except Exception as ex:
         log.error(f"Groq fail for {section_name}: {ex}")
