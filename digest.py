@@ -10,9 +10,13 @@ import json
 import time
 import hashlib
 import logging
+import re
+import html
 import requests
 import feedparser
 from datetime import datetime, timedelta, timezone
+from urllib.parse import urlparse
+from zoneinfo import ZoneInfo
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 log = logging.getLogger(__name__)
@@ -29,6 +33,8 @@ MAX_ARTICLES_PER_SECTION = 6   # how many articles per section
 HOURS_LOOKBACK = 26            # how far back to look (catches yesterday evening)
 SEEN_CACHE = "/tmp/seen_articles.json"
 GROQ_MODEL = "llama-3.3-70b-versatile"  # best free Groq model for summarization
+OUT_DIR = os.environ.get("DIGEST_DIR", "digests")  # structured copies read by the Obsidian Feed
+LOCAL_TZ = ZoneInfo("America/New_York")
 
 # ── News Sections & RSS Feeds ─────────────────────────────────────────────────
 
@@ -241,6 +247,25 @@ def is_recent(entry) -> bool:
                 pass
     return True  # no date = include it
 
+def entry_time(entry) -> str:
+    for attr in ("published_parsed", "updated_parsed"):
+        t = getattr(entry, attr, None)
+        if t:
+            try:
+                return datetime(*t[:6], tzinfo=timezone.utc).isoformat()
+            except Exception:
+                pass
+    return ""
+
+def source_of(link: str) -> str:
+    host = urlparse(link).netloc.lower()
+    return host[4:] if host.startswith("www.") else host
+
+def clean(text: str, limit: int = 220) -> str:
+    text = html.unescape(re.sub(r"<[^>]+>", " ", text or ""))
+    text = re.sub(r"\s+", " ", text).strip()
+    return text if len(text) <= limit else text[: limit - 1].rstrip() + "..."
+
 def fetch_rss(url: str) -> list:
     try:
         feed = feedparser.parse(url, request_headers={"User-Agent": "F.R.I.D.A.YDigest/1.0"})
@@ -250,7 +275,10 @@ def fetch_rss(url: str) -> list:
             title = getattr(e, "title", "").strip()
             summary = getattr(e, "summary", "")[:400]
             if link and title and is_recent(e):
-                articles.append({"title": title, "url": link, "summary": summary})
+                articles.append({
+                    "title": title, "url": link, "summary": summary,
+                    "published": entry_time(e), "source": source_of(link),
+                })
         return articles
     except Exception as ex:
         log.warning(f"RSS fail {url}: {ex}")
@@ -281,7 +309,7 @@ def collect_section(cfg: dict, seen: set) -> list:
 
 # ── Groq AI Summarization ─────────────────────────────────────────────────────
 
-def call_groq(prompt: str) -> str:
+def call_groq(prompt: str, json_mode: bool = False) -> str:
     headers = {
         "Authorization": f"Bearer {GROQ_API_KEY}",
         "Content-Type": "application/json",
@@ -292,6 +320,8 @@ def call_groq(prompt: str) -> str:
         "messages": [{"role": "user", "content": prompt}],
         "temperature": 0.3,
     }
+    if json_mode:
+        payload["response_format"] = {"type": "json_object"}
     r = requests.post(
         "https://api.groq.com/openai/v1/chat/completions",
         headers=headers,
@@ -301,16 +331,23 @@ def call_groq(prompt: str) -> str:
     r.raise_for_status()
     return r.json()["choices"][0]["message"]["content"].strip()
 
-def summarize_section(section_name: str, articles: list, is_breaking: bool = False) -> str:
+def md_title(title: str) -> str:
+    return title.replace("[", "(").replace("]", ")")
+
+def md_text(text: str) -> str:
+    return re.sub(r"([_*`\[])", r"\\\1", text)
+
+def summarize_section(section_name: str, articles: list, is_breaking: bool = False):
+    """Returns (telegram_text, items). items feed the Obsidian Feed (digests/*.json)."""
     if not articles:
-        return f"*{section_name}*\n_No new developments in the past 24h._\n"
+        return f"*{section_name}*\n_No new developments in the past 24h._\n", []
 
     article_list = "\n".join(
-        f"{i+1}. TITLE: {a['title']}\n   URL: {a['url']}\n   SNIPPET: {a.get('summary', '')}"
+        f"{i+1}. TITLE: {a['title']}\n   SNIPPET: {clean(a.get('summary', ''), 400)}"
         for i, a in enumerate(articles)
     )
-
-    urgency_note = "Flag anything urgent or major with 🔴 at the start of that bullet." if is_breaking else ""
+    urgency_note = ('Set "urgent" to true only for something urgent or major.'
+                    if is_breaking else 'Always set "urgent" to false.')
 
     prompt = f"""You are F.R.I.D.A.Y, a sharp AI briefing assistant delivering a morning news digest.
 
@@ -318,24 +355,39 @@ Summarize the following articles for the section: "{section_name}"
 
 Rules:
 - Write exactly 1-2 sentences per article.
-- Format each as: • [Article headline](URL) — your summary sentence.
-- Group closely related stories together.
-- Be direct and factual — no fluff, no filler phrases.
+- Be direct and factual, no fluff, no filler phrases.
 - Do not invent any facts beyond the title and snippet.
-- Do not add any intro or outro text — return ONLY the bullet list.
-{urgency_note}
+- {urgency_note}
+- Return ONLY a JSON object of this shape, one entry per article, in order:
+  {{"items": [{{"n": 1, "summary": "...", "urgent": false}}]}}
 
 ARTICLES:
 {article_list}"""
 
+    summaries = {}
     try:
-        body = call_groq(prompt)
-        return f"*{section_name}*\n{body}\n"
+        body = call_groq(prompt, json_mode=True)
+        for it in json.loads(body).get("items", []):
+            summaries[int(it["n"])] = (str(it.get("summary", "")).strip(), bool(it.get("urgent")) and is_breaking)
     except Exception as ex:
         log.error(f"Groq fail for {section_name}: {ex}")
-        # fallback: just send the raw links
-        fallback = "\n".join(f"• [{a['title']}]({a['url']})" for a in articles)
-        return f"*{section_name}*\n{fallback}\n"
+
+    items = []
+    for i, a in enumerate(articles, 1):
+        summary, urgent = summaries.get(i, ("", False))
+        items.append({
+            "title": a["title"], "url": a["url"], "source": a.get("source", ""),
+            "published": a.get("published", ""),
+            "summary": summary or clean(a.get("summary", "")),
+            "urgent": urgent,
+        })
+
+    lines = []
+    for it in items:
+        flag = "🔴 " if it["urgent"] else ""
+        tail = f" — {md_text(it['summary'])}" if it["summary"] else ""
+        lines.append(f"• {flag}[{md_title(it['title'])}]({it['url']}){tail}")
+    return f"*{section_name}*\n" + "\n".join(lines) + "\n", items
 
 # ── Telegram Delivery ─────────────────────────────────────────────────────────
 
@@ -365,29 +417,68 @@ def send_telegram(text: str):
 
 # ── Main ──────────────────────────────────────────────────────────────────────
 
+# ── Structured output for the Obsidian Feed ──────────────────────────────────
+
+def section_id(name: str) -> str:
+    label = name.split(" ", 1)[-1]
+    return re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")
+
+def write_outputs(sections: list):
+    """digests/YYYY-MM-DD.json, digests/latest.json, digests/index.json"""
+    now = datetime.now(LOCAL_TZ)
+    day = now.strftime("%Y-%m-%d")
+    data = {
+        "version": 1, "date": day, "generated": now.isoformat(timespec="seconds"),
+        "sections": sections,
+        "count": sum(len(sec["items"]) for sec in sections),
+    }
+    os.makedirs(OUT_DIR, exist_ok=True)
+    for name in (f"{day}.json", "latest.json"):
+        with open(os.path.join(OUT_DIR, name), "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=1)
+    days = sorted(
+        (n[:-5] for n in os.listdir(OUT_DIR) if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", n)),
+        reverse=True,
+    )[:90]
+    counts = {}
+    for d in days:
+        try:
+            with open(os.path.join(OUT_DIR, f"{d}.json"), encoding="utf-8") as f:
+                counts[d] = json.load(f).get("count", 0)
+        except Exception:
+            counts[d] = 0
+    with open(os.path.join(OUT_DIR, "index.json"), "w", encoding="utf-8") as f:
+        json.dump({"version": 1, "days": [{"date": d, "count": counts[d]} for d in days]}, f, indent=1)
+
 def main():
     log.info("F.R.I.D.A.Y Digest starting...")
     seen = load_seen()
-    now = datetime.now().strftime("%A, %B %d %Y — %I:%M %p")
+    now = datetime.now(LOCAL_TZ).strftime("%A, %B %d %Y — %I:%M %p")
 
-    # Header message
     send_telegram(
         f"🤖 *F.R.I.D.A.Y Morning Digest*\n"
         f"_{now}_\n"
         f"{'─' * 28}\n"
     )
 
+    sections = []
     for section_name, cfg in SECTIONS.items():
         log.info(f"Processing: {section_name}")
         articles = collect_section(cfg, seen)
-        log.info(f"  → {len(articles)} articles found")
-        summary = summarize_section(section_name, articles, is_breaking=cfg.get("is_breaking", False))
-        send_telegram(summary)
+        log.info(f"  -> {len(articles)} articles found")
+        breaking = bool(cfg.get("is_breaking", False))
+        text, items = summarize_section(section_name, articles, is_breaking=breaking)
+        send_telegram(text)
+        emoji, _, label = section_name.partition(" ")
+        sections.append({
+            "id": section_id(section_name), "name": label, "emoji": emoji,
+            "breaking": breaking, "items": items,
+        })
         time.sleep(1.5)  # small buffer between Groq calls
 
-    # Footer
     send_telegram("─" * 28 + "\n_End of digest. — F.R.I.D.A.Y_")
 
+    write_outputs(sections)
     save_seen(seen)
     log.info("Digest complete.")
 
