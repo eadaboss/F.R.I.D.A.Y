@@ -1,7 +1,7 @@
 {
  "version": 1,
  "date": "2026-11-30",
- "generated": "2026-11-30T18:35:21-05:00",
+ "generated": "2026-11-30T20:32:44-05:00",
  "sections": [
   {
    "id": "geopolitics",
@@ -10,11 +10,27 @@
    "breaking": false,
    "items": [
     {
+     "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+     "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-01T00:40:19+00:00",
+     "summary": "Content creators are traveling to Burkina Faso despite travel warnings, attracted by the country's perceived opportunities.",
+     "urgent": false
+    },
+    {
      "title": "Why North Korea expelled Switzerland's diplomats",
      "url": "https://www.dw.com/en/why-north-korea-expelled-switzerland-s-diplomats/a-80097522?maca=en-rss-en-world-4025-xml-mrss",
      "source": "dw.com",
      "published": "2026-11-30T13:39:00+00:00",
-     "summary": "North Korea ordered Swiss diplomats to leave, linking the decision to sanctions, the presence of Ukrainian children in the country, and its ties with Russia.",
+     "summary": "North Korea expelled Swiss diplomats, citing issues related to sanctions, Ukrainian children, and its ties with Russia.",
+     "urgent": false
+    },
+    {
+     "title": "Iran war live: Iran vows new naval steps to counter US blockade ‘soon’",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-01T00:00:00+00:00",
+     "summary": "Iranian Navy Commander Shahram Irani announced that Iran will soon take new naval actions to counter the U.S. blockade.",
      "urgent": false
     },
     {
@@ -22,7 +38,7 @@
      "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
      "source": "aljazeera.com",
      "published": "2026-11-30T22:10:16+00:00",
-     "summary": "A U.S. government advisory warns that recent Chinese decrees are creating a significant deterioration in the investment climate for businesses operating in China.",
+     "summary": "A U.S. advisory warns that China’s investment climate is deteriorating significantly due to recent Beijing decrees.",
      "urgent": false
     },
     {
@@ -30,7 +46,7 @@
      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
      "source": "aljazeera.com",
      "published": "2026-11-30T19:50:30+00:00",
-     "summary": "Germany and Italy reaffirm support for Ukraine but caution that further strikes in Libya and the Baltic could broaden the conflict with Russia.",
+     "summary": "Germany and Italy warned Ukraine that further strikes in Libya and the Baltic could broaden the war with Russia, while reaffirming support for Kyiv.",
      "urgent": false
     },
     {
@@ -38,23 +54,7 @@
      "url": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
      "source": "aljazeera.com",
      "published": "2026-11-30T19:27:23+00:00",
-     "summary": "Los Angeles authorities issued evacuation warnings as heavy rain threatens flash flooding during an incoming winter storm.",
-     "urgent": false
-    },
-    {
-     "title": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
-     "url": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-11-30T17:50:11+00:00",
-     "summary": "In Sudan, ongoing war has led to a silent crisis of psychological trauma, with increasing rates of despair and suicide among survivors.",
-     "urgent": false
-    },
-    {
-     "title": "What is Ireland’s ‘triple lock’ on military neutrality?",
-     "url": "https://www.aljazeera.com/news/2026/11/30/what-is-irelands-triple-lock-on-military-neutrality?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-11-30T17:19:22+00:00",
-     "summary": "Ireland’s proposed ‘triple lock’ reforms aim to bolster peacekeeping capabilities, though critics argue they may compromise the country’s military neutrality.",
+     "summary": "Los Angeles authorities issued evacuation warnings as heavy rain threatens flash flooding during an approaching winter storm.",
      "urgent": false
     }
    ]
@@ -70,7 +70,7 @@
      "url": "https://www.aljazeera.com/news/2026/11/30/pakistan-and-india-tussle-over-netflix-programming?traffic_source=rss",
      "source": "aljazeera.com",
      "published": "2026-11-30T18:10:34+00:00",
-     "summary": "Pakistan and India are engaged in a dispute over access to each other's Netflix programming, continuing a media content back-and-forth.",
+     "summary": "Pakistan and India are engaged in a dispute over access to each other's Netflix programming, continuing a media content conflict.",
      "urgent": false
     },
     {
@@ -86,15 +86,7 @@
      "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss",
      "source": "aljazeera.com",
      "published": "2026-11-30T17:19:48+00:00",
-     "summary": "Estonia plans to close its border crossings with Russia, citing national security after an alleged Moscow-led sabotage attempt.",
-     "urgent": false
-    },
-    {
-     "title": "Is Russia-Ukraine deal closer after Zelenskyy’s Al Jazeera interview?",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/is-russia-ukraine-deal-closer-after-zelenskyys-al-jazeera-interview?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-11-30T16:37:54+00:00",
-     "summary": "Discussion arises on whether a Russia-Ukraine deal is nearer following President Zelenskyy’s interview with Al Jazeera.",
+     "summary": "Estonia plans to close Russian border crossings, citing national security after an alleged Moscow-led sabotage attempt.",
      "urgent": false
     },
     {
@@ -102,7 +94,7 @@
      "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-xml-mrss",
      "source": "dw.com",
      "published": "2026-11-30T09:54:00+00:00",
-     "summary": "North Korean leader Kim Jong Un will make his first state visit to China’s Xi Jinping, aiming to strengthen bilateral ties.",
+     "summary": "North Korean leader Kim Jong Un will make his first state visit to China to meet President Xi Jinping, aiming to strengthen ties.",
      "urgent": false
     },
     {
@@ -110,7 +102,15 @@
      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
      "published": "2026-11-30T22:03:24+00:00",
-     "summary": "Estonia has shut road and pedestrian border crossings with Russia for at least six months, creating difficulties for families on security grounds.",
+     "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns, affecting families.",
+     "urgent": false
+    },
+    {
+     "title": "Modi revives bill to dramatically redraw India's political map",
+     "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-11-30T10:07:27+00:00",
+     "summary": "India's government has revived a bill to increase parliamentary seats and redraw the country's electoral map.",
      "urgent": false
     }
    ]
@@ -125,8 +125,8 @@
      "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
      "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-11-30T20:50:53+00:00",
-     "summary": "Prime Minister Rishi Sunak warned that AI is approaching a tipping point and called for new safeguards, noting that AI tools were likely used in a cyber attack on the Department for Work and Pensions.",
+     "published": "2026-12-01T01:21:27+00:00",
+     "summary": "Prime Minister Burnham warned that AI is approaching a tipping point and called for new safeguards, noting that AI tools were likely used in a cyber attack on the DWP.",
      "urgent": false
     },
     {
@@ -134,7 +134,7 @@
      "url": "https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
      "published": "2026-11-30T18:02:15+00:00",
-     "summary": "The government is overhauling England's curriculum, introducing new GCSEs and reducing exam time as part of the education reforms.",
+     "summary": "England is overhauling its curriculum with new GCSEs and reduced exam time as part of a government reform of school teaching and assessment.",
      "urgent": false
     },
     {
@@ -142,7 +142,7 @@
      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
      "published": "2026-11-30T15:46:43+00:00",
-     "summary": "Spain's People's Party leader Alberto Núñez Feijóo resigned as party head after an election loss, but the party could still form a majority coalition with the anti‑immigration Vox party.",
+     "summary": "Spain's People's Party leader Alberto Núñez Feijóo resigned as party head after an election loss, and the party may need to form a coalition with anti‑immigration Vox to secure a majority.",
      "urgent": false
     },
     {
@@ -150,15 +150,7 @@
      "url": "https://www.bbc.co.uk/news/articles/crx270jgdpjvo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
      "published": "2026-11-30T22:09:54+00:00",
-     "summary": "Saima Afzal, who accused Russell Brand of rape, has waived anonymity to discuss her experience and criticize the use of rape myths in the court proceedings.",
-     "urgent": false
-    },
-    {
-     "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-     "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-11-30T20:25:07+00:00",
-     "summary": "Rihanna described the March drive‑by shooting at her home as terrifying; a 36‑year‑old woman has been charged with attempted murder in connection with the incident.",
+     "summary": "Saima Afzal, who accused Russell Brand of rape, has waived anonymity to discuss her experience and criticize the use of rape myths in court, speaking to Channel 4 News.",
      "urgent": false
     },
     {
@@ -166,7 +158,15 @@
      "url": "https://www.bbc.co.uk/news/articles/c3ewv4nkw8dno?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
      "published": "2026-11-30T17:50:11+00:00",
-     "summary": "Prime Minister Rishi Sunak said BBC funding must be fair to everyone after media speculation that a TV licence could be required for streaming services such as Netflix.",
+     "summary": "The Prime Minister said BBC funding must be fair to everyone amid media speculation that a TV licence could be required for streaming services such as Netflix.",
+     "urgent": false
+    },
+    {
+     "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+     "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-11-30T20:25:07+00:00",
+     "summary": "Rihanna spoke publicly about the March drive‑by shooting at her home, describing it as terrifying, after a 36‑year‑old woman was charged with attempted murder.",
      "urgent": false
     }
    ]
@@ -186,11 +186,35 @@
      "urgent": false
     },
     {
+     "title": "Man arrested in fatal east Columbus shooting",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/man-arrested-in-fatal-east-columbus-shooting/",
+     "source": "nbc4i.com",
+     "published": "2026-12-01T00:56:45+00:00",
+     "summary": "A man has been charged with murder for a shooting that occurred in Argyle Park, east Columbus, earlier this month.",
+     "urgent": false
+    },
+    {
+     "title": "Couple walking across U.S. makes stop in Columbus",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/couple-walking-across-u-s-make-stop-in-columbus/",
+     "source": "nbc4i.com",
+     "published": "2026-12-01T00:30:00+00:00",
+     "summary": "Couple Paige and Torin Rouse, known as the Walking America Couple, stopped in central Ohio as part of their cross‑country walk to promote global improvement.",
+     "urgent": false
+    },
+    {
+     "title": "Ohio bill would force schools to sell 'underused' properties",
+     "url": "https://www.nbc4i.com/news/politics/ohio-bill-would-force-schools-to-sell-underused-properties/",
+     "source": "nbc4i.com",
+     "published": "2026-12-01T00:00:00+00:00",
+     "summary": "Senate Bill 311, which would require Ohio public and private schools to sell underused property, passed the Senate in June and may face a House floor vote soon, despite opposition.",
+     "urgent": false
+    },
+    {
      "title": "What goes on inside an Amazon facility on Cyber Monday?",
      "url": "https://www.nbc4i.com/news/local-news/licking-county/what-goes-on-inside-an-amazon-facility-on-cyber-monday/",
      "source": "nbc4i.com",
      "published": "2026-11-30T23:00:00+00:00",
-     "summary": "The CMH1 Amazon Fulfillment Center in Etna, Ohio, typically ships about 300,000 packages daily, rising to roughly 850,000 packages on Cyber Monday, more than double the normal volume.",
+     "summary": "The CMH1 Amazon Fulfillment Center in Etna, Ohio, ships roughly 300,000 packages daily, rising to about 850,000 on Cyber Monday, more than double the normal volume.",
      "urgent": false
     },
     {
@@ -199,30 +223,6 @@
      "source": "nbc4i.com",
      "published": "2026-11-30T21:00:00+00:00",
      "summary": "Comedian Matt Rife discussed his Ohio upbringing and early career in an interview ahead of his scheduled performance at Ohio Stadium on July 17, 2027.",
-     "urgent": false
-    },
-    {
-     "title": "Ohio attorney general appeals school vouchers ruling to state Supreme Court",
-     "url": "https://www.nbc4i.com/news/local-news/columbus/ohio-attorney-general-appeals-school-vouchers-ruling-to-state-supreme-court/",
-     "source": "nbc4i.com",
-     "published": "2026-11-30T18:33:03+00:00",
-     "summary": "Ohio Attorney General Andy Wilson appealed a ruling that declared the EdChoice private school voucher program unconstitutional, asking the Ohio Supreme Court to uphold the program.",
-     "urgent": false
-    },
-    {
-     "title": "Two Ohio teens considered armed and dangerous after fatal shooting",
-     "url": "https://www.nbc4i.com/news/local-news/richland-county/two-ohio-teens-considered-armed-and-dangerous-after-fatal-shooting/",
-     "source": "nbc4i.com",
-     "published": "2026-11-30T17:36:54+00:00",
-     "summary": "Two teenage suspects are at large and considered armed and dangerous after a fatal shooting in Mansfield, Ohio, where a 20‑year‑old victim was found with multiple gunshot wounds.",
-     "urgent": false
-    },
-    {
-     "title": "Korean-American restaurant in Pickerington closes",
-     "url": "https://www.nbc4i.com/news/local-news/pickerington/korean-american-restaurant-in-pickerington-closes/",
-     "source": "nbc4i.com",
-     "published": "2026-11-30T17:00:00+00:00",
-     "summary": "A & J's Wingburger, a Korean‑American restaurant in Pickerington, Ohio, closed after more than a decade of operation as the owner retired.",
      "urgent": false
     }
    ]
@@ -250,27 +250,35 @@
    "breaking": false,
    "items": [
     {
+     "title": "Los Angeles Faces an ‘Extreme Amount of Water’ From a Massive Storm",
+     "url": "https://www.wired.com/story/los-angeles-faces-flash-flooding-from-massive-storm/",
+     "source": "wired.com",
+     "published": "2026-12-01T00:35:13+00:00",
+     "summary": "Alo Yoga is offering up to 30% off its products, with the Cyber Monday sale ending soon.",
+     "urgent": false
+    },
+    {
      "title": "Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)",
      "url": "https://www.wired.com/story/alo-yoga-cyber-monday-deals-11-30-2026/",
      "source": "wired.com",
      "published": "2026-11-30T21:27:32+00:00",
-     "summary": "A promotional offer provides up to 30% off Alo Yoga products before the Cyber Monday sale ends.",
+     "summary": "Cyber Monday MacBook deals provide up to $300 off the Air, Neo, and Pro models, though the promotion is winding down.",
      "urgent": false
     },
     {
-     "title": "The Best Cyber Monday MacBook Deals Take Up to $300 Off",
+     "title": "Last Chance: The Best Cyber Monday MacBook Deals Take Up to $300 Off",
      "url": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-30-2026/",
      "source": "wired.com",
      "published": "2026-11-30T19:30:00+00:00",
-     "summary": "Cyber Monday discounts include up to $300 off various Apple MacBook models, such as the MacBook Air and MacBook Neo.",
+     "summary": "Remaining Apple Cyber Monday discounts include reduced prices on AirPods, iPads, MacBooks and other WIRED‑tested gear.",
      "urgent": false
     },
     {
-     "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
+     "title": "Last Call for Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
      "url": "https://www.wired.com/story/cyber-monday-apple-deals-11-30-2026/",
      "source": "wired.com",
      "published": "2026-11-30T18:30:00+00:00",
-     "summary": "Apple's Cyber Monday deals feature price reductions on AirPods, iPads, MacBooks, and related accessories.",
+     "summary": "Anthropic’s upcoming research may impact post‑quantum cryptography systems but does not compromise currently used encryption.",
      "urgent": false
     },
     {
@@ -278,7 +286,7 @@
      "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
      "source": "wired.com",
      "published": "2026-11-30T18:02:03+00:00",
-     "summary": "Anthropic's upcoming research may impact post‑quantum cryptography systems but does not compromise currently used encryption.",
+     "summary": "Cyber Monday AirPods offers up to $150 off, covering flagship earbuds and the AirPods Max 2.",
      "urgent": false
     },
     {
@@ -286,15 +294,7 @@
      "url": "https://www.wired.com/story/best-cyber-monday-airpods-deals-11-30-2026/",
      "source": "wired.com",
      "published": "2026-11-30T16:28:41+00:00",
-     "summary": "Cyber Monday offers up to $150 off Apple AirPods, including flagship earbuds and AirPods Max 2.",
-     "urgent": false
-    },
-    {
-     "title": "Last Call for Black Friday iPad Deals (2026): Save Up to $150",
-     "url": "https://www.wired.com/story/best-cyber-monday-ipad-deals-11-30-2026/",
-     "source": "wired.com",
-     "published": "2026-11-30T16:14:53+00:00",
-     "summary": "Black Friday iPad promotions provide savings of up to $150, including a discount on the latest iPad Air, before Cyber Monday ends.",
+     "summary": "Don’t wait any longer to save on AirPods. Shop these Cyber Monday AirPods deals for the flagship earbuds or AirPods Max 2.",
      "urgent": false
     }
    ]
@@ -310,15 +310,7 @@
      "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
      "source": "cnbc.com",
      "published": "2026-11-30T22:00:35+00:00",
-     "summary": "Liberty Justice Center Chairman Sara Albrecht said the firm that successfully challenged Trump’s previous ‘liberation day’ tariffs is seriously considering a lawsuit against his newly proposed tariff measures.",
-     "urgent": false
-    },
-    {
-     "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
-     "url": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
-     "source": "cnbc.com",
-     "published": "2026-11-30T05:11:28+00:00",
-     "summary": "Trump praised Indian Prime Minister Narendra Modi’s economic policies, reversing his July‑last‑year claim that the Indian economy was ‘dead’ and noting the prior 50% tariff increase on Indian goods.",
+     "summary": "The law firm that successfully challenged Trump's 'liberation day' tariffs is reportedly evaluating a legal challenge to the administration's newly proposed tariff duties, according to Liberty Justice Center Chairman Sara Albrecht.",
      "urgent": false
     }
    ]
@@ -334,7 +326,7 @@
      "url": "https://foreignpolicy.com/2026/11/30/small-powers-china-cold-war-aid/",
      "source": "foreignpolicy.com",
      "published": "2026-11-30T21:53:42+00:00",
-     "summary": "The article argues the United States can counter China by partnering with smaller nations and strategically targeting aid to limit Beijing’s influence.",
+     "summary": "Targeted aid to small powers could limit China's influence, according to the article.",
      "urgent": false
     },
     {
@@ -342,7 +334,7 @@
      "url": "https://www.bbc.co.uk/news/videos/c539g7w8lmjno?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
      "published": "2026-11-30T19:38:01+00:00",
-     "summary": "A jack‑knifed lorry collided with an SUV in Colorado; no injuries were reported and the driver was cited for careless driving after speed was identified as a factor.",
+     "summary": "A jack‑knifed lorry collided with an SUV in Colorado; no injuries were reported and the driver was cited for careless driving due to speed.",
      "urgent": false
     },
     {
@@ -350,7 +342,7 @@
      "url": "https://theintercept.com/2026/11/30/democratic-primary-rule-super-pac-spending-aipac/",
      "source": "theintercept.com",
      "published": "2026-11-30T16:00:00+00:00",
-     "summary": "A pro‑Palestine super PAC says it will not spend in the Democratic presidential primary if AIPAC and crypto groups comply with a new DNC rule requiring candidates to reject super PAC funding.",
+     "summary": "A pro‑Palestine PAC says it will not spend in the Democratic primary unless AIPAC and crypto groups comply with a new DNC rule requiring candidates to reject super PACs.",
      "urgent": false
     }
    ]
@@ -366,7 +358,7 @@
      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
      "published": "2026-11-30T15:11:54+00:00",
-     "summary": "Chancellor John Healey will advise households to lock in energy prices before the January price cap rise.",
+     "summary": "Chancellor John Healey will advise households to lock in energy prices before the January price cap increase.",
      "urgent": false
     },
     {
@@ -390,7 +382,7 @@
      "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
      "source": "cnbc.com",
      "published": "2026-11-30T22:02:52+00:00",
-     "summary": "The U.S. warned that new Chinese regulations increase business risks, a day before Nvidia CEO Jensen Huang’s scheduled testimony on AI chip concerns.",
+     "summary": "The U.S. warned that new Chinese regulations increase business risks, a day before Nvidia CEO Jensen Huang’s testimony on AI chip concerns.",
      "urgent": false
     },
     {
@@ -398,7 +390,7 @@
      "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
      "source": "cnbc.com",
      "published": "2026-11-30T19:55:38+00:00",
-     "summary": "Saudi Energy Minister stated OPEC remains intact despite reports of Iraq considering departure, following the UAE’s exit in May.",
+     "summary": "Saudi Energy Minister stated OPEC remains intact despite reports of Iraq considering departure, following the UAE’s exit.",
      "urgent": false
     },
     {
@@ -406,7 +398,7 @@
      "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
      "source": "cnbc.com",
      "published": "2026-11-30T20:13:09+00:00",
-     "summary": "U.S. crude oil is set for its largest monthly decline since March 2020, with Brent and WTI expected to drop sharply in November.",
+     "summary": "U.S. crude oil prices are set for their largest monthly decline since March 2020, with Brent and WTI falling sharply in November.",
      "urgent": false
     }
    ]
@@ -430,11 +422,11 @@
      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/mep-rima-hassan-convicted-of-glorifying-terrorism-in-social-media-post?traffic_source=rss",
      "source": "aljazeera.com",
      "published": "2026-11-30T17:32:01+00:00",
-     "summary": "The court’s ruling confirmed that MEP Rima Hassan was convicted of glorifying terrorism via a social‑media post, resulting in a six‑month suspended sentence.",
+     "summary": "Rima Hassan, a Member of the European Parliament, was convicted in France of glorifying terrorism and received a six‑month suspended sentence.",
      "urgent": false
     }
    ]
   }
  ],
- "count": 44
+ "count": 43
 }
