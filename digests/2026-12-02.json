@@ -1,0 +1,456 @@
+{
+ "version": 1,
+ "date": "2026-12-02",
+ "generated": "2026-12-02T05:29:29-05:00",
+ "sections": [
+  {
+   "id": "geopolitics",
+   "name": "Geopolitics",
+   "emoji": "🌍",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+     "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-02T09:37:40+00:00",
+     "summary": "Former President Obama and former Secretary of State Clinton led tributes after billionaire investor Warren Buffett died at 96, noted as the world's seventh-richest person and known for pledging most of his wealth to charity.",
+     "urgent": false
+    },
+    {
+     "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+     "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-02T00:23:36+00:00",
+     "summary": "UN estimates indicate that about 70% of Ukraine's roofs contain asbestos, raising health concerns as Russian strikes may release the carcinogenic material into the air.",
+     "urgent": false
+    },
+    {
+     "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+     "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-01T17:47:29+00:00",
+     "summary": "The UN human rights office reported that Israel and Hezbollah could have committed war crimes during the Lebanon conflict, which Israel dismissed as biased, claiming the message implies “terrorism pays”.",
+     "urgent": false
+    },
+    {
+     "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+     "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-01T13:46:27+00:00",
+     "summary": "Israeli extremists set fire to two West Bank churches, heavily damaging one, and left graffiti reading “holy war”; a US envoy condemned the acts as disgusting.",
+     "urgent": false
+    },
+    {
+     "title": "Watch: How Warren Buffett became a billionaire through investing",
+     "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-02T04:49:26+00:00",
+     "summary": "Warren Buffett, the US businessman and philanthropist who died at 96, is profiled for building his billionaire fortune through investing.",
+     "urgent": false
+    },
+    {
+     "title": "Inside a West Bank church set on fire by Israeli extremists",
+     "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-01T19:05:05+00:00",
+     "summary": "Two West Bank churches were damaged in arson attacks by Israeli extremists, with graffiti stating ‘religious war’ left at the sites.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "brics-emerging-powers",
+   "name": "BRICS & Emerging Powers",
+   "emoji": "🧱",
+   "breaking": false,
+   "items": [
+    {
+     "title": "India’s delimitation bill is a blueprint for permanent BJP rule",
+     "url": "https://www.aljazeera.com/opinions/2026/12/2/indias-delimitation-bill-is-a-blueprint-for-permanent-bjp-rule?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-02T06:27:30+00:00",
+     "summary": "India’s delimitation bill aims to redraw electoral boundaries after removing millions from voter rolls, positioning the BJP for long-term control.",
+     "urgent": false
+    },
+    {
+     "title": "N Korea’s Kim pledges ‘most special’ ties with China in talks with Xi",
+     "url": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-02T06:22:45+00:00",
+     "summary": "During his first state visit to Beijing, North Korea’s Kim Jong Un pledged the ‘most special’ strategic ties with China, emphasizing partnership development.",
+     "urgent": false
+    },
+    {
+     "title": "How India-Pakistan rivalry now extends to streaming services",
+     "url": "https://www.dw.com/en/how-india-pakistan-rivalry-now-extends-to-streaming-services/a-80107562?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-01T14:12:00+00:00",
+     "summary": "India and Pakistan are restricting each other’s streaming services, yet audiences continue to access cross‑border content, highlighting limits of cultural crackdowns.",
+     "urgent": false
+    },
+    {
+     "title": "China tested a new space-based weapon, Pentagon says",
+     "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-02T04:17:13+00:00",
+     "summary": "The Pentagon reports China has tested a new space‑based weapon, joining the United States in developing armaments that could threaten national security.",
+     "urgent": false
+    },
+    {
+     "title": "North Korea and China pledged closer ties in Kim's first state visit",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-02T05:04:02+00:00",
+     "summary": "North Korea and China reaffirmed a commitment to closer relations during Kim’s inaugural state visit, amid broader diplomatic dynamics.",
+     "urgent": false
+    },
+    {
+     "title": "Chinese cuisine gains Unesco cultural heritage status",
+     "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-02T08:23:26+00:00",
+     "summary": "China secured UNESCO cultural heritage status for its cuisine, recognizing traditional techniques for Lanzhou beef noodles, fermented tofu, and steamed buns.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "mainstream-media-watch",
+   "name": "Mainstream Media Watch",
+   "emoji": "📰",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Victims' groups welcome Channel 4 dropping Huw Edwards documentary after backlash",
+     "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-02T09:39:51+00:00",
+     "summary": "Channel 4 cancelled the Huw Edwards documentary after receiving unprecedented concern from victims' groups.",
+     "urgent": false
+    },
+    {
+     "title": "Katie Razzall: Channel 4's u-turn on Edward's documentary was late and damaging",
+     "url": "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-02T03:24:20+00:00",
+     "summary": "BBC media editor Katie Razzall says the last‑minute pull of the documentary will harm Channel 4.",
+     "urgent": false
+    },
+    {
+     "title": "Open second bank account in case of cyber attack, AI minister advises",
+     "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-02T09:16:10+00:00",
+     "summary": "The AI minister advised the public to keep a second bank account as a safeguard against potential cyber attacks.",
+     "urgent": false
+    },
+    {
+     "title": "Warren Buffett: Not your average billionaire",
+     "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-02T05:40:18+00:00",
+     "summary": "Warren Buffett, the 96‑year‑old US investor and philanthropist, has died after a long career that made him one of the world’s wealthiest people.",
+     "urgent": false
+    },
+    {
+     "title": "Benjamin Field faces murder retrial after conviction quashed",
+     "url": "https://www.bbc.co.uk/news/articles/ckreg328zy25o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-02T10:25:12+00:00",
+     "summary": "Benjamin Field's murder conviction was quashed, leading to a retrial in the 2015 death of Peter Farquhar in Buckinghamshire.",
+     "urgent": false
+    },
+    {
+     "title": "Teenagers paid for spreading misinformation about the pill online, BBC finds",
+     "url": "https://www.bbc.co.uk/news/articles/cmd61xv101yvo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-02T06:03:28+00:00",
+     "summary": "BBC research found teenagers were paid to spread misinformation about contraceptive pills online, raising concerns about rising teen pregnancies.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ohio-columbus",
+   "name": "Ohio & Columbus",
+   "emoji": "🏙️",
+   "breaking": false,
+   "items": [
+    {
+     "title": "'POOPCAT:' See the rejected Ohio license plates from 2026",
+     "url": "https://www.nbc4i.com/news/investigates/poopcat-see-the-rejected-ohio-license-plates-from-2026/",
+     "source": "nbc4i.com",
+     "published": "2026-12-01T22:30:00+00:00",
+     "summary": "WCMH reports the Ohio Bureau of Motor Vehicles rejected over 470 personalized license plate requests for 2026, highlighting examples of the denied designs.",
+     "urgent": false
+    },
+    {
+     "title": "Columbus-area gymnastics coach accused of grooming, sexually abusing minor",
+     "url": "https://www.nbc4i.com/news/local-news/upper-arlington/upper-arlington-gymnastics-coach-accused-of-grooming-sexually-abusing-minor/",
+     "source": "nbc4i.com",
+     "published": "2026-12-01T16:00:00+00:00",
+     "summary": "A Columbus gymnastics coach from Upper Arlington faces allegations of grooming and sexually abusing a minor, according to a complaint filed with the Upper Arlington Police Division.",
+     "urgent": false
+    },
+    {
+     "title": "National signing day: Meet the 2027 Ohio State football recruiting class",
+     "url": "https://www.nbc4i.com/sports/buckeyes/national-signing-day-meet-the-2027-ohio-state-football-recruiting-class/",
+     "source": "nbc4i.com",
+     "published": "2026-12-02T10:00:00+00:00",
+     "summary": "Ohio State’s 2027 football recruiting class, ranked fourth nationally by 247Sports, will sign letters of intent on National Signing Day this Wednesday.",
+     "urgent": false
+    },
+    {
+     "title": "How Columbus City Schools is looking to cut $50 million",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/how-columbus-city-schools-is-looking-to-cut-50-million/",
+     "source": "nbc4i.com",
+     "published": "2026-12-02T04:15:24+00:00",
+     "summary": "Columbus City Schools officials are preparing to vote on budget cuts, aiming to reduce expenses by $50 million as the board reviews proposals.",
+     "urgent": false
+    },
+    {
+     "title": "Plans to restore Kelton House, initial financial contributions announced",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/plans-to-restore-kelton-house-initial-financial-contributions-announced/",
+     "source": "nbc4i.com",
+     "published": "2026-12-02T01:00:00+00:00",
+     "summary": "Restoration plans for the historic Kelton House Museum & Garden have been announced, with initial financial contributions disclosed following the 2025 fire and explosion.",
+     "urgent": false
+    },
+    {
+     "title": "Buckeyes rise in penultimate 2026 playoff rankings ahead of conference title games",
+     "url": "https://www.nbc4i.com/sports/buckeyes/buckeyes-rise-in-penultimate-2026-playoff-rankings-ahead-of-conference-title-games/",
+     "source": "nbc4i.com",
+     "published": "2026-12-02T00:12:28+00:00",
+     "summary": "Ohio State’s 45‑0 win over Michigan moved the Buckeyes up one spot to No. 20 in the penultimate 2026 playoff rankings ahead of conference championship games.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ethiopia-horn-of-africa",
+   "name": "Ethiopia & Horn of Africa",
+   "emoji": "🇪🇹",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Ban on The Reporter lifted",
+     "url": "https://www.ethiopiaobserver.com/2026/12/01/ban-on-local-paper-lifted/",
+     "source": "ethiopiaobserver.com",
+     "published": "2026-12-01T16:00:16+00:00",
+     "summary": "Ethiopia’s media regulator has lifted the suspension of the independent newspaper The Reporter, which was halted a month earlier over accusations that its content undermined national interests and harmed investment, tourism, and diplomatic relations.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "tech-ai-trends",
+   "name": "Tech & AI Trends",
+   "emoji": "💻",
+   "breaking": false,
+   "items": [
+    {
+     "title": "HostGator Coupon Codes: 76% Off Hosting in December 2026",
+     "url": "https://www.wired.com/story/hostgator-coupon/",
+     "source": "wired.com",
+     "published": "2026-12-02T06:00:00+00:00",
+     "summary": "HostGator is offering up to 76% off on its web hosting, WordPress, VPS, and business email plans through promotional coupon codes for December 2026.",
+     "urgent": false
+    },
+    {
+     "title": "Death Valley Got More Rain Today Than It Normally Does in a Year",
+     "url": "https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year/",
+     "source": "wired.com",
+     "published": "2026-12-02T01:15:44+00:00",
+     "summary": "A massive storm in Southern California has caused flooding in Death Valley, delivering more rain in a single day than the area typically receives in an entire year.",
+     "urgent": false
+    },
+    {
+     "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+     "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+     "source": "wired.com",
+     "published": "2026-12-01T20:42:45+00:00",
+     "summary": "Neuralink has obtained FDA approval to begin its first pivotal trial of an implantable brain‑computer interface in the United States, advancing toward commercial use.",
+     "urgent": false
+    },
+    {
+     "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+     "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+     "source": "wired.com",
+     "published": "2026-12-01T17:35:16+00:00",
+     "summary": "Amazon announced its open‑weight AI model, Ergo, as the most capable to date, positioning it as a homegrown alternative to Chinese and proprietary AI systems.",
+     "urgent": false
+    },
+    {
+     "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+     "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+     "source": "wired.com",
+     "published": "2026-12-01T16:08:37+00:00",
+     "summary": "Director David Fincher and singer Alanis Morissette disclosed their use of AI tools, prompting backlash from fans who feel betrayed by the technology's involvement in their work.",
+     "urgent": false
+    },
+    {
+     "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+     "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+     "source": "wired.com",
+     "published": "2026-12-01T14:00:00+00:00",
+     "summary": "YouTube employed AI to generate highly personalized year‑end recap videos by analyzing users' viewing histories and extracting patterns while attempting to avoid a creepy experience.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-economics",
+   "name": "US Economics",
+   "emoji": "💵",
+   "breaking": false,
+   "items": [
+    {
+     "title": "What luxury real estate buyers want most, according to The Agency founder Mauricio Umansky",
+     "url": "https://www.marketwatch.com/story/what-luxury-real-estate-buyers-want-most-according-to-the-agency-founder-mauricio-umansky-bfbc45cf?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-02T09:58:00+00:00",
+     "summary": "Luxury broker Mauricio Umansky says multimillion‑dollar homes are most appealing when they feature specific high‑end attributes, according to his insights.",
+     "urgent": false
+    },
+    {
+     "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
+     "url": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-02T01:00:00+00:00",
+     "summary": "Corporate executives purchased shares of their own companies in November at the highest three‑year rate, indicating confidence in the market.",
+     "urgent": false
+    },
+    {
+     "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+     "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-02T00:30:00+00:00",
+     "summary": "Rising oil prices and Treasury yields are occurring together, which some analysts view as a potential positive signal for economic growth.",
+     "urgent": false
+    },
+    {
+     "title": "Thames Water's lenders submit last ditch rescue plan",
+     "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-01T10:46:08+00:00",
+     "summary": "Lenders have proposed a rescue plan for Thames Water that would write off 40% of its £17 billion debt, provide fresh funding, and allocate £1.5 billion for future fines.",
+     "urgent": false
+    },
+    {
+     "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+     "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-01T16:46:54+00:00",
+     "summary": "A union argues that offering public‑sector pay below inflation would be disgraceful, while the Treasury cautions departments not to exceed affordable wage increases next year.",
+     "urgent": false
+    },
+    {
+     "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+     "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+     "source": "cnbc.com",
+     "published": "2026-12-01T19:57:38+00:00",
+     "summary": "A report estimates U.S. GDP growth this year will be cut by roughly 0.2 percentage points due to reduced immigration and higher emigration linked to Trump’s immigration policies.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-foreign-policy",
+   "name": "US Foreign Policy",
+   "emoji": "🦅",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Democrats select Chuck Schumer as US Senate majority leader",
+     "url": "https://www.bbc.co.uk/news/articles/c6ly52eezxd7o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-01T17:29:24+00:00",
+     "summary": "Chuck Schumer was selected as US Senate majority leader after defeating Maryland Senator Chris Van-Hollen, who argued voters wanted new leadership.",
+     "urgent": false
+    },
+    {
+     "title": "Schumer and Van Hollen pledge to 'work together'",
+     "url": "https://www.bbc.co.uk/news/videos/ck7v2md5n41lo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-01T17:23:07+00:00",
+     "summary": "US Senate Democrats chose Chuck Schumer as majority leader for the next Congress, overcoming a challenge from Chris Van Hollen who claimed voters desired fresh congressional leadership.",
+     "urgent": false
+    },
+    {
+     "title": "Democratic Voters Said They Wanted Change. They’re Getting Chuck Schumer.",
+     "url": "https://theintercept.com/2026/12/01/schumer-van-hollen-senate-leader-vote/",
+     "source": "theintercept.com",
+     "published": "2026-12-01T18:33:53+00:00",
+     "summary": "Chuck Schumer comfortably won the Senate majority leader vote despite voter calls for a fresh face, as reported by The Intercept.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "global-economics",
+   "name": "Global Economics",
+   "emoji": "🌐",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+     "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+     "source": "cnbc.com",
+     "published": "2026-12-02T06:43:32+00:00",
+     "summary": "Senate Democrats propose restricting funding for U.S. military operations against Iran as oil cargoes continue to evade the naval blockade.",
+     "urgent": false
+    },
+    {
+     "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+     "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+     "source": "cnbc.com",
+     "published": "2026-12-01T23:04:20+00:00",
+     "summary": "The House passed the BAAJA permitting bill, a measure sought by energy and technology industries whose fortunes are linked to artificial intelligence.",
+     "urgent": false
+    },
+    {
+     "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+     "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+     "source": "cnbc.com",
+     "published": "2026-12-02T04:20:11+00:00",
+     "summary": "The Senate banking chair says he is prepared to compel Lutnick to testify about Nvidia after Lutnick withdrew, amid scrutiny of his handling of the company and CEO Jensen Huang's relationship with a Megaspeed executive.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "breaking-general-developments",
+   "name": "Breaking & General Developments",
+   "emoji": "🚨",
+   "breaking": true,
+   "items": [
+    {
+     "title": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
+     "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-02T10:10:35+00:00",
+     "summary": "A winter storm has flooded at least 20,000 tents in Gaza, leaving displaced Palestinians in torn tarpaulins and raising concerns about a potential meningitis outbreak.",
+     "urgent": true
+    },
+    {
+     "title": "Deadly floods across southern California and northern Mexico",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-02T08:49:38+00:00",
+     "summary": "Severe floods and landslides have struck southern California and northern Mexico, including Tijuana, causing widespread damage and casualties.",
+     "urgent": true
+    },
+    {
+     "title": "Israeli forces launch West Bank settlements operation after church attacks",
+     "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-02T06:28:31+00:00",
+     "summary": "Israeli forces began an operation in West Bank settlements targeting flashpoints of violence following attacks by Israeli settlers on two Christian churches.",
+     "urgent": true
+    }
+   ]
+  }
+ ],
+ "count": 46
+}
