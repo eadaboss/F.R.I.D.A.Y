@@ -1,7 +1,7 @@
 {
  "version": 1,
- "date": "2026-12-03",
- "generated": "2026-12-03T09:49:18-05:00",
+ "date": "2026-12-04",
+ "generated": "2026-12-04T15:33:18-05:00",
  "sections": [
   {
    "id": "geopolitics",
@@ -10,51 +10,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "Tech companies issue urgent call for advanced security over AI threat",
-     "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+     "title": "Five killed in explosion at Russian nuclear centre, officials say",
+     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-03T13:58:02+00:00",
-     "summary": "Major tech firms are urging encryption upgrades after a warning from the NSA about AI-related threats.",
+     "published": "2026-12-04T18:19:52+00:00",
+     "summary": "An explosion at a Russian nuclear weapons development and research facility killed five people, but officials say there is no ongoing threat.",
+     "urgent": false
+    },
+    {
+     "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-04T12:00:42+00:00",
+     "summary": "The BBC director warned that extending the TV licence fee to cover streaming services puts UK media in real jeopardy as a decision looms.",
      "urgent": false
     },
     {
      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-03T12:24:39+00:00",
-     "summary": "Russia attacked a shopping centre in Kyiv, adding to a wave of drone and missile strikes that have overwhelmed air defenses.",
+     "published": "2026-12-03T22:21:29+00:00",
+     "summary": "Russia attacked a shopping centre in Kyiv, adding to a wave of drone and missile strikes that have overwhelmed air defences and caused casualties.",
      "urgent": false
     },
     {
-     "title": "Rubio warns Ukraine war risks spreading into other countries",
-     "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-02T23:41:16+00:00",
-     "summary": "U.S. Secretary of State Rubio warned at the NATO summit that the Ukraine war could spread to other countries, raising concerns among allies.",
-     "urgent": false
-    },
-    {
-     "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-     "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-02T17:17:36+00:00",
-     "summary": "Paraguay's former first lady Leticia Ocampos was charged with money laundering linked to the Ueno bank collapse that sparked a financial crisis, which she denies involvement in.",
-     "urgent": false
-    },
-    {
-     "title": "Watch: Moment drone strike hits near Kyiv Opera House",
-     "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-03T05:11:47+00:00",
-     "summary": "Dashcam footage shows a Russian drone striking near Kyiv's Opera House.",
-     "urgent": false
-    },
-    {
-     "title": "Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?",
-     "url": "https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Crete: Protests as more and more refugees arrive from Libya",
+     "url": "https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-world-4025-xml-mrss",
      "source": "dw.com",
-     "published": "2026-12-03T10:49:00+00:00",
-     "summary": "A proposed merger of SpaceX and Tesla is moving toward a year‑end deadline but faces strong shareholder opposition and regulatory hurdles worldwide.",
+     "published": "2026-12-04T18:33:00+00:00",
+     "summary": "Protests erupted in Crete over the increasing arrival of refugees from Libya and plans to build new reception centres on the island.",
+     "urgent": false
+    },
+    {
+     "title": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'",
+     "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-04T17:30:00+00:00",
+     "summary": "Hezbollah called a \"day of rage\" in Lebanon after explosives were seized and members arrested, leading to clashes between protesters and police in Beirut’s southern districts.",
+     "urgent": false
+    },
+    {
+     "title": "Will UAE diplomat, accused of denying war crimes, be UN's next boss?",
+     "url": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-04T07:40:00+00:00",
+     "summary": "Emirati diplomat Lana Nusseibeh, who denied UN reports linking the UAE to war crimes in Sudan, is a candidate for UN Secretary‑General, raising questions about her allegiance.",
      "urgent": false
     }
    ]
@@ -66,51 +66,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "Live: Nvidia CEO Jensen Huang to face US Senate hearing over China ties",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss",
+     "title": "UK, France ambassadors summoned by Russia after ‘fake’ call",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call?traffic_source=rss",
      "source": "aljazeera.com",
-     "published": "2026-12-03T12:00:00+00:00",
-     "summary": "Nvidia CEO Jensen Huang will be questioned by the Senate Banking Committee, with both Republican and Democratic members grilling him about ties to China.",
+     "published": "2026-12-04T13:40:23+00:00",
+     "summary": "Russia summoned the UK and French ambassadors, accusing them of a fabricated plot to seize Russian territory, which both countries denied.",
      "urgent": false
     },
     {
-     "title": "India’s electoral overhaul: Will Muslims, marginalised groups lose out?",
-     "url": "https://www.aljazeera.com/features/2026/12/3/indias-electoral-overhaul-will-muslims-marginalised-groups-lose-out?traffic_source=rss",
+     "title": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
+     "url": "https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine?traffic_source=rss",
      "source": "aljazeera.com",
-     "published": "2026-12-03T10:29:03+00:00",
-     "summary": "India's government is expanding parliamentary seats and redrawing electoral maps, raising concerns about potential disadvantages for Muslims and other marginalised groups.",
+     "published": "2026-12-04T13:32:28+00:00",
+     "summary": "Ukraine has increased its success in intercepting infiltrations, while Starshield restrictions are limiting its air defence, after Russia lost 68,000 soldiers in November to gain 20 sq km of Ukrainian territory.",
      "urgent": false
     },
     {
-     "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
-     "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-03T08:49:53+00:00",
-     "summary": "Jensen Huang faces Senate questioning over Nvidia's chip sales to China, national security concerns, and the broader AI competition.",
-     "urgent": false
-    },
-    {
-     "title": "What did North Korea's Kim get out of China state visit with Xi?",
-     "url": "https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-world-4025-xml-mrss",
-     "source": "dw.com",
-     "published": "2026-12-03T14:39:00+00:00",
-     "summary": "North Korean leader Kim visited Beijing for a rare state-level meeting with Xi, seeking to balance relations with China and Russia while gaining diplomatic capital.",
-     "urgent": false
-    },
-    {
-     "title": "How much influence does China have over Southeast Asia's billionaires?",
-     "url": "https://www.dw.com/en/how-much-influence-does-china-have-over-southeast-asia-s-billionaires/a-80118019?maca=en-rss-en-world-4025-xml-mrss",
-     "source": "dw.com",
-     "published": "2026-12-03T06:07:00+00:00",
-     "summary": "Many of Southeast Asia's wealthiest families have Chinese ancestry, prompting questions about Beijing's leverage over their commercial networks.",
-     "urgent": false
-    },
-    {
-     "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-     "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+     "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+     "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-03T10:18:30+00:00",
-     "summary": "Democratic Congressman Gregory Meeks claimed a suspected Chinese spy, Alice Huang, asked Jensen Huang for a job at Nvidia, ahead of his Senate testimony.",
+     "published": "2026-12-04T18:34:47+00:00",
+     "summary": "The UK and France condemned Moscow's claims of a leaked Burnham‑Macron call and the summoning of their ambassadors as a new low.",
+     "urgent": false
+    },
+    {
+     "title": "Young Africans increasingly keen to study and work in China, report shows",
+     "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-04T09:59:28+00:00",
+     "summary": "A report shows growing interest among young Africans in studying and working in China, driven by economic and educational opportunities.",
+     "urgent": false
+    },
+    {
+     "title": "China seeks to regulate relationships between humans and robots",
+     "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-03T18:53:03+00:00",
+     "summary": "China is proposing regulations to limit emotional relationships between humans and robots, aiming to prevent people from falling in love with robots and curb excessive companionship.",
+     "urgent": false
+    },
+    {
+     "title": "Metallica's charitable foundation has distributed more than $29 million in grants",
+     "url": "https://timesofindia.indiatimes.com/world/us/metallica-created-its-own-charitable-foundation-in-2017-nine-years-later-it-has-distributed-more-than-29-million-in-grants-including-200000-for-two-las-vegas-charities-supporting-local-families/articleshow/136415609.cms",
+     "source": "timesofindia.indiatimes.com",
+     "published": "2026-12-04T20:20:00+00:00",
+     "summary": "Metallica's charitable foundation has awarded over $29 million in grants, including a $200,000 donation to two Southern Nevada organizations focused on food insecurity and economic stability.",
      "urgent": false
     }
    ]
@@ -122,51 +122,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares",
-     "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+     "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+     "url": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-03T09:49:12+00:00",
-     "summary": "The UN's weather and climate agency says this year's El Niño is the strongest on record since 1950.",
+     "published": "2026-12-04T15:32:43+00:00",
+     "summary": "Benjamin Day received a life sentence for the premeditated murder of 24‑year‑old Maria Saceanu, a crime described as horrific.",
      "urgent": false
     },
     {
-     "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-     "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+     "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
+     "url": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-03T14:34:36+00:00",
-     "summary": "The government supports Neso's board decision for fresh leadership as the electricity grid operator's boss resigns.",
+     "published": "2026-12-04T13:27:20+00:00",
+     "summary": "Benjamin Day, who binge‑watched the TV series ‘Dexter,’ was linked by police to the murder after his obsession with the show became known.",
      "urgent": false
     },
     {
-     "title": "Early flu surge sees more patients in hospital than recent years",
-     "url": "https://www.bbc.co.uk/news/articles/cqj3kv0ym4jgo?at_medium=RSS&at_campaign=rss",
+     "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-03T10:39:32+00:00",
-     "summary": "Flu season began early in England, with 3,800 patients occupying hospital beds each night last week.",
+     "published": "2026-12-04T20:13:49+00:00",
+     "summary": "Former Trump national security adviser John Bolton was sentenced to six months in prison for mishandling classified material, including diary entries of high‑level briefings shared with his family.",
      "urgent": false
     },
     {
-     "title": "Watch: Katie would still be alive if killer had not manipulated courts, family say",
-     "url": "https://www.bbc.co.uk/news/videos/c8y5xgvzv6e7o?at_medium=RSS&at_campaign=rss",
+     "title": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
+     "url": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-03T06:12:15+00:00",
-     "summary": "The victim's family alleges the killer manipulated courts with fake debts, saying Katie would still be alive otherwise.",
+     "published": "2026-12-04T13:30:23+00:00",
+     "summary": "Police data show that parcel thefts from doorsteps rarely lead to arrests, prompting victims to use dog‑poo decoys and DIY investigations.",
      "urgent": false
     },
     {
-     "title": "Palestine Action group guilty of £1m factory damage",
-     "url": "https://www.bbc.co.uk/news/articles/cr894yx2yqj2o?at_medium=RSS&at_campaign=rss",
+     "title": "Anthony Zurcher: Trump's total backing for Nvidia's boss comes with stark political risk",
+     "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-03T14:45:14+00:00",
-     "summary": "A Palestine Action group was convicted of causing £1 million in criminal damage during a raid on the Instro Precision site in Kent.",
+     "published": "2026-12-04T20:03:12+00:00",
+     "summary": "Anthony Zurcher notes that President Trump’s vocal support for Nvidia CEO Jensen Huang diverges from many Republicans and could influence his political legacy.",
      "urgent": false
     },
     {
-     "title": "Children in England still being left behind because of where they live, Ofsted warns",
-     "url": "https://www.bbc.co.uk/news/articles/c6vg2jem2x7vo?at_medium=RSS&at_campaign=rss",
+     "title": "Man, 28, denies killing politician Ann Widdecombe",
+     "url": "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-03T13:37:50+00:00",
-     "summary": "Ofsted's first annual report after revamping inspections warns that children in England are still disadvantaged by their location.",
+     "published": "2026-12-04T16:43:44+00:00",
+     "summary": "Joshua Kerry denies killing former Conservative minister Ann Widdecombe and denies planning terrorist acts against politicians.",
      "urgent": false
     }
    ]
@@ -178,51 +178,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "Ohio veteran seeks answers after months-long visa delay separates fiancée, baby",
-     "url": "https://www.nbc4i.com/news/local-news/columbus/ohio-veteran-seeks-answers-after-months-long-visa-delay-separates-fiancee-baby/",
+     "title": "Arrest made in 1992 homicide of east Columbus woman found strangled to death",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/arrest-made-in-1992-homicide-of-east-columbus-woman-found-strangled-to-death/",
      "source": "nbc4i.com",
-     "published": "2026-12-03T11:30:00+00:00",
-     "summary": "Veteran David Martello in Columbus says his 7‑month‑old daughter, a U.S. citizen, remains 5,400 miles away due to a months‑long visa delay and he has received no direct government response.",
+     "published": "2026-12-04T13:58:14+00:00",
+     "summary": "Columbus police arrested Wayne Patrick Carl in connection with the 1992 strangulation murder of Darlene Gervins, who was found dead on February 15, 1992.",
      "urgent": false
     },
     {
-     "title": "4-year-old dies weeks after alleged DUI crash in east Columbus",
-     "url": "https://www.nbc4i.com/news/local-news/columbus/4-year-old-child-dies-weeks-after-alleged-dui-crash-in-east-columbus/",
+     "title": "Ohio State withdraws from bowl game consideration",
+     "url": "https://www.nbc4i.com/sports/buckeyes/ohio-state-withdrawals-from-bowl-game-consideration/",
      "source": "nbc4i.com",
-     "published": "2026-12-03T13:31:15+00:00",
-     "summary": "Columbus police report that 4‑year‑old Cristian Hernandez‑Escobar died at Nationwide Children’s Hospital two weeks after an east Columbus crash that had previously hospitalized three people, including an allegedly intoxicated driver.",
+     "published": "2026-12-04T20:12:53+00:00",
+     "summary": "Ohio State withdrew from bowl game consideration, ending its season after a 45-0 victory over Michigan.",
      "urgent": false
     },
     {
-     "title": "Columbus-area weekend events Dec. 3-6, 2026: GalaxyCon, Holiday Hop, college sports",
-     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/columbus-holiday-events-december-2026/",
+     "title": "Cajun restaurant in Bexley closes abruptly",
+     "url": "https://www.nbc4i.com/news/local-news/bexley/cajun-restaurant-in-bexley-closes-abruptly/",
      "source": "nbc4i.com",
-     "published": "2026-12-03T13:00:00+00:00",
-     "summary": "Columbus will host holiday activities, concerts, sporting events and festivals, including GalaxyCon and a Holiday Hop, during the first weekend of December 2026.",
+     "published": "2026-12-04T17:30:00+00:00",
+     "summary": "NOAHLA Cajun Seafood in Bexley closed abruptly on Thursday, posting a note that a new restaurant will take over the 2510 E. Main St. location.",
      "urgent": false
     },
     {
-     "title": "Ohio bill would change when teens can get learner's permit",
-     "url": "https://www.nbc4i.com/news/politics/ohio-bill-would-change-when-teens-can-get-learners-permit/",
+     "title": "Columbus-area gymnastics coach accused of grooming minor investigated in Alaska",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-area-gymnastics-coach-accused-of-grooming-minor-investigated-in-alaska/",
      "source": "nbc4i.com",
-     "published": "2026-12-03T12:00:00+00:00",
-     "summary": "Ohio Senate Bill 419 would lower the minimum age for a learner’s permit from 15½ to 15 and extend the required permit holding period, changing current teen driver licensing rules.",
+     "published": "2026-12-04T16:49:23+00:00",
+     "summary": "A gymnastics coach, Anthony Seeger, accused of sexual battery in Upper Arlington, is under investigation by Anchorage Police, linking him to Alaska.",
      "urgent": false
     },
     {
-     "title": "How COTA decides which Columbus-area bus stops get shelters",
-     "url": "https://www.nbc4i.com/news/local-news/columbus/how-cota-decides-which-columbus-area-bus-stops-get-shelters/",
+     "title": "Paddock Pub reconsiders closing after three-year lease offer",
+     "url": "https://www.nbc4i.com/news/local-news/groveport/paddock-pub-weighs-staying-at-groveport-golf-course-after-lease-dispute/",
      "source": "nbc4i.com",
-     "published": "2026-12-03T10:30:00+00:00",
-     "summary": "COTA determines bus‑stop shelter placement based on ridership, space and nearby destinations, maintaining roughly 550 shelters out of 3,000 stops, not counting transit centers.",
+     "published": "2026-12-04T16:00:00+00:00",
+     "summary": "Groveport City Council approved a three‑year lease extension for the Paddock Pub, prompting the venue to reconsider its planned closure.",
      "urgent": false
     },
     {
-     "title": "After 'drag ban' passes Statehouse, performers vow to keep fighting",
-     "url": "https://www.nbc4i.com/news/politics/after-drag-ban-passes-statehouse-performers-vow-to-keep-fighting/",
+     "title": "Ohio Family Dollar stores offering 15% off this weekend",
+     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/ohio-family-dollar-stores-offering-15-off-this-weekend/",
      "source": "nbc4i.com",
-     "published": "2026-12-03T04:12:41+00:00",
-     "summary": "After the Indecent Exposure Modernization Act, dubbed a 'drag ban,' passed the Statehouse, LGBTQ+ performers are urging Governor DeWine to reject it and continue their advocacy.",
+     "published": "2026-12-04T15:30:00+00:00",
+     "summary": "Ohio Family Dollar stores will provide an additional 15% discount on items this weekend as part of a settlement announced by Attorney General Andy Wilson.",
      "urgent": false
     }
    ]
@@ -234,19 +234,19 @@
    "breaking": false,
    "items": [
     {
-     "title": "TDF forces re-enter north-western Tigray: Reports",
-     "url": "https://www.ethiopiaobserver.com/2026/12/02/tdf-forces-re-enter-north-western-tigray-reports/",
+     "title": "Addis literature festival to pay tribute to poet and playwright Mengistu Lemma",
+     "url": "https://www.ethiopiaobserver.com/2026/12/04/addis-literature-festival-to-pay-tribute-to-poet-and-playwright-mengistu-lemma/",
      "source": "ethiopiaobserver.com",
-     "published": "2026-12-02T13:36:28+00:00",
-     "summary": "The Tigray Defence Forces have moved back into north‑western Tigray, operating in rural areas around Adi Daero, May Hanse, Zelazil and Dedebit after arriving from Eritrea following clashes near Badme, with eyewitnesses confirming their presence.",
+     "published": "2026-12-04T08:43:36+00:00",
+     "summary": "The Addis Literature Festival will hold a tribute event at Addis Ababa University honoring Ethiopian poet and playwright Mengistu Lemma (1928–1988) with discussions, poetry readings, and theatrical performances.",
      "urgent": false
     },
     {
-     "title": "Sudan welcomes UAE’s Quad exit, calls for end to ‘interference’ in affairs",
-     "url": "https://www.aljazeera.com/news/2026/12/3/sudan-welcomes-uaes-quad-exit-calls-for-end-to-interference-in-affairs?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-03T11:26:56+00:00",
-     "summary": "Sudan welcomed the United Arab Emirates' withdrawal from the Quad, saying the exit will enable Khartoum to engage more positively with the remaining members and urging an end to external interference in its affairs.",
+     "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+     "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-03T18:50:25+00:00",
+     "summary": "Ethiopia supports a constitutional amendment that would allow Prime Minister Abiy Ahmed to become president, be sworn in next April for a six‑year term, and be eligible for one re‑election.",
      "urgent": false
     }
    ]
@@ -258,51 +258,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-     "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+     "title": "Jensen Huang’s Testimony Was an Embarrassment",
+     "url": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
      "source": "wired.com",
-     "published": "2026-12-03T14:00:00+00:00",
-     "summary": "Gentlr offers a faux AI-powered \"zero rupture\" breakup service as a marketing stunt for a horror film, illustrating a speculative future scenario.",
+     "published": "2026-12-04T16:00:00+00:00",
+     "summary": "Nvidia CEO Jensen Huang appeared unrepentant, testy, and naive during recent congressional hearings, according to observers.",
      "urgent": false
     },
     {
-     "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
-     "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+     "title": "Uncrustables Is the Nvidia of Snacks",
+     "url": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
      "source": "wired.com",
-     "published": "2026-12-03T12:00:00+00:00",
-     "summary": "Anthropic, OpenAI, and Microsoft are urging an immediate shift to post-quantum encryption due to emerging AI-related security concerns, despite the threat not being imminent.",
+     "published": "2026-12-04T15:39:27+00:00",
+     "summary": "Smucker’s Uncrustables sandwich was mentioned in Huang’s testimony, drawing a comparison to Nvidia’s market position.",
      "urgent": false
     },
     {
-     "title": "How the Trump Administration Turned USAID Over to a Far-Right Crank",
-     "url": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank/",
+     "title": "AI Kids Toys Are Close to Extinction This Christmas",
+     "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
      "source": "wired.com",
-     "published": "2026-12-03T10:30:00+00:00",
-     "summary": "Mike Benz, who promoted conspiracy theories, influenced a DOGE-driven effort to undermine USAID, leading to the release of files that jeopardize global individuals.",
+     "published": "2026-12-04T11:00:00+00:00",
+     "summary": "AI-powered children’s toys have been delisted from Amazon, face bans in New York and California, and are shifting focus to elderly users for the holiday season.",
      "urgent": false
     },
     {
-     "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-     "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+     "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+     "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
      "source": "wired.com",
-     "published": "2026-12-03T10:00:00+00:00",
-     "summary": "Nvidia CEO Jensen Huang's congressional testimony has sparked further revelations about alleged entanglements involving him and Nvidia.",
+     "published": "2026-12-04T10:30:00+00:00",
+     "summary": "Researchers introduced HumanLean, a system that fact‑checks AI‑generated math solutions to make them more understandable for humans.",
      "urgent": false
     },
     {
-     "title": "Meta Quest Promo Codes and Coupons for December 2026",
-     "url": "https://www.wired.com/story/meta-quest-promo-code/",
+     "title": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
+     "url": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
      "source": "wired.com",
-     "published": "2026-12-03T06:00:00+00:00",
-     "summary": "December 2026 promotions offer up to 20% off Meta Quest 3, Ray‑Ban AI glasses, and other VR games and hardware through coupon codes.",
+     "published": "2026-12-04T10:00:00+00:00",
+     "summary": "The Geminid meteor shower, originating from an unusual asteroid, will peak soon, with observers able to see up to 60 meteors per hour.",
      "urgent": false
     },
     {
-     "title": "Hostinger Promo Code: 85% Off for December 2026",
-     "url": "https://www.wired.com/story/hostinger-coupon-code/",
+     "title": "Jensen Huang’s Story Keeps Changing",
+     "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
      "source": "wired.com",
-     "published": "2026-12-03T06:00:00+00:00",
-     "summary": "Hostinger provides promo codes for up to 85% off web hosting, cloud plans, and domain registration in December 2026.",
+     "published": "2026-12-03T22:13:08+00:00",
+     "summary": "Jensen Huang spent three hours before US senators defending his honesty and judgment, continuing to reshape his public narrative.",
      "urgent": false
     }
    ]
@@ -314,35 +314,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-     "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-     "source": "cnbc.com",
-     "published": "2026-12-03T14:23:01+00:00",
-     "summary": "Coinbase and Blockchain.com, via affiliates, provided Trump Media with a $450 million loan to repay debt linked to its bitcoin investment.",
+     "title": "AI isn’t coming for your job. It’s creating new ones instead.",
+     "url": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-04T20:22:00+00:00",
+     "summary": "AI is generating more jobs than it eliminates, according to the article’s snippet.",
      "urgent": false
     },
     {
-     "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
-     "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
-     "source": "cnbc.com",
-     "published": "2026-12-03T14:00:01+00:00",
-     "summary": "Microsoft’s impending deadline for a 60,000‑employee buyout is prompting other companies to consider similar offers as AI reshapes workforce economics.",
+     "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
+     "url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-04T20:16:00+00:00",
+     "summary": "Oracle’s shares fell to their worst level since 2001 amid concerns about debt and OpenAI’s growth trajectory.",
      "urgent": false
     },
     {
-     "title": "Our top 10 things to watch in the stock market Thursday",
-     "url": "https://www.cnbc.com/investingclub/2026/12/03/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
-     "source": "cnbc.com",
-     "published": "2026-12-03T14:05:32+00:00",
-     "summary": "Cybersecurity concerns are depressing bitcoin prices and negatively impacting the broader stock market, according to the day's top market watch list.",
+     "title": "Why has the stock market’s most famous predictor failed?",
+     "url": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-04T18:35:00+00:00",
+     "summary": "The article questions why the market’s most famous predictor failed, noting that the market may not be as overvalued as previously thought.",
      "urgent": false
     },
     {
-     "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-     "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
-     "source": "cnbc.com",
-     "published": "2026-12-03T12:00:01+00:00",
-     "summary": "Bitcoin’s current bear market may be part of a larger shift on Wall Street as capital flows increasingly toward AI ventures.",
+     "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+     "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-04T18:33:00+00:00",
+     "summary": "Treasury yields dropped on Friday, and a portfolio manager said a soft payroll report did not cause the stock market selloff, which is effectively tightening by the Fed.",
+     "urgent": false
+    },
+    {
+     "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
+     "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-04T12:17:21+00:00",
+     "summary": "The OECD raised its UK growth forecast but warned that higher energy costs and weather volatility keep inflation risks present.",
+     "urgent": false
+    },
+    {
+     "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-04T14:59:42+00:00",
+     "summary": "US job losses unexpectedly fell by 6,000 in November, far below the 90,000 jobs economists had projected ahead of the Fed’s rate decision.",
      "urgent": false
     }
    ]
@@ -354,35 +370,43 @@
    "breaking": false,
    "items": [
     {
-     "title": "US Senate passes bill to compel release of more Epstein documents",
-     "url": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-02T21:31:29+00:00",
-     "summary": "The Senate approved a bill to force the release of additional Epstein documents, following the House's earlier passage, and it now awaits President Trump's signature.",
+     "title": "Huang’s Senate Smackdown",
+     "url": "https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-china-chips-trump-vance/",
+     "source": "foreignpolicy.com",
+     "published": "2026-12-03T23:47:52+00:00",
+     "summary": "Nvidia CEO Jensen Huang was questioned for over three hours by lawmakers about his connections to China.",
      "urgent": false
     },
     {
-     "title": "Huang speaks about national security at Nvidia conference",
-     "url": "https://www.bbc.co.uk/news/videos/cq0mdp377d3lo?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-02T22:10:40+00:00",
-     "summary": "Jensen Huang faced nearly 12 hours of questioning from two congressional committees about the potential for Nvidia's chips to be used by China during a national security discussion at an Nvidia conference.",
+     "title": "Erdogan’s Self-Defeating Search for Authoritarian Sovereignty",
+     "url": "https://foreignpolicy.com/2026/12/03/erdogan-turkey-authoritarian-middle-power-national-sovereignty-europe/",
+     "source": "foreignpolicy.com",
+     "published": "2026-12-03T18:55:23+00:00",
+     "summary": "Turkey's independent foreign policy has resulted in economic decline, reduced strength, and increased dependence.",
      "urgent": false
     },
     {
-     "title": "Lawmakers react to Huang's closed door testimony",
-     "url": "https://www.bbc.co.uk/news/videos/c9kgmlj6ylzzo?at_medium=RSS&at_campaign=rss",
+     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-02T22:50:40+00:00",
-     "summary": "Lawmakers commented after Jensen Huang's closed‑door testimony, during which he answered extensive congressional inquiries about whether Nvidia's chips could end up in China.",
+     "published": "2026-12-04T18:24:10+00:00",
+     "summary": "President Trump said chips are the most powerful weapon and that Huang should be protected after his congressional grilling.",
      "urgent": false
     },
     {
-     "title": "Marco Rubio: Nvidia will be 'fully cooperative'",
-     "url": "https://www.bbc.co.uk/news/videos/cm4gn912ydlpo?at_medium=RSS&at_campaign=rss",
+     "title": "What we learned from Jensen Huang's tense Senate hearing",
+     "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-02T22:35:00+00:00",
-     "summary": "Senator Marco Rubio stated that Nvidia will fully cooperate after Jensen Huang's lengthy congressional questioning regarding the possible Chinese use of its chips.",
+     "published": "2026-12-03T22:57:43+00:00",
+     "summary": "Senators interrogated Huang on alleged chip smuggling to China, personal affairs, and his reinstatement at Nvidia.",
+     "urgent": false
+    },
+    {
+     "title": "Taylor Swift addresses why she has not released photos of her wedding dress",
+     "url": "https://www.bbc.co.uk/news/articles/c69vwx1rdx18o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-04T00:51:56+00:00",
+     "summary": "Taylor Swift explained she has not released photos of her wedding dress, noting no one has demanded to see it.",
      "urgent": false
     }
    ]
@@ -392,32 +416,7 @@
    "name": "Global Economics",
    "emoji": "🌐",
    "breaking": false,
-   "items": [
-    {
-     "title": "Decision on Rosebank oil field likely to be pushed into next year",
-     "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-02T22:37:03+00:00",
-     "summary": "Debate over approving the Rosebank oil field is highly divisive among Labour MPs, likely delaying the decision into next year.",
-     "urgent": false
-    },
-    {
-     "title": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
-     "url": "https://www.cnbc.com/2026/12/03/roland-lescure-bessent-europe-ai.html",
-     "source": "cnbc.com",
-     "published": "2026-12-03T13:22:17+00:00",
-     "summary": "French minister Roland Lescure argues that Europe can still win the AI race despite claims it is doing nothing.",
-     "urgent": false
-    },
-    {
-     "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
-     "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
-     "source": "cnbc.com",
-     "published": "2026-12-03T05:43:28+00:00",
-     "summary": "Iran warned it will destroy energy infrastructure across the Middle East if its own facilities are targeted amid escalating regional clashes.",
-     "urgent": false
-    }
-   ]
+   "items": []
   },
   {
    "id": "breaking-general-developments",
@@ -426,55 +425,15 @@
    "breaking": true,
    "items": [
     {
-     "title": "New Ebola vaccine now being tested in DRC: Is it a silver bullet?",
-     "url": "https://www.aljazeera.com/news/2026/12/3/new-ebola-vaccine-now-being-tested-in-drc-is-it-a-silver-bullet?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-03T14:11:29+00:00",
-     "summary": "A new Ebola vaccine has entered human trials in the Democratic Republic of Congo as the country battles an ongoing outbreak.",
+     "title": "Why more Sri Lankans choose Germany for vocational training",
+     "url": "https://www.dw.com/en/why-more-sri-lankans-choose-germany-for-vocational-training/a-80141340?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-04T13:14:00+00:00",
+     "summary": "Germany's skilled‑worker shortage is prompting vocational training programs that pair education with paid work, attracting young Sri Lankans seeking opportunities abroad.",
      "urgent": false
-    },
-    {
-     "title": "‘Tragedy’: Rains flood tents, hospitals in Gaza amid Israeli aid curbs",
-     "url": "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-03T13:52:13+00:00",
-     "summary": "Heavy rain in Gaza has flooded tents and hospitals, causing shelter collapses and overwhelming medical facilities.",
-     "urgent": true
-    },
-    {
-     "title": "UNRWA chief says agency fired 70 Gaza workers over risk of Israeli attacks",
-     "url": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-03T12:47:07+00:00",
-     "summary": "UNRWA dismissed 70 Gaza staff members because they were deemed at high risk of being targeted in Israeli attacks.",
-     "urgent": true
-    },
-    {
-     "title": "Mother grieves drowned child amid flooding in Gaza",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/mother-grieves-drowned-child-amid-flooding-in-gaza?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-03T12:08:55+00:00",
-     "summary": "A Palestinian child drowned during severe flooding in Gaza.",
-     "urgent": true
-    },
-    {
-     "title": "Nepal declares dead thousands of people missing after August floods",
-     "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-03T10:20:11+00:00",
-     "summary": "Nepal announced that thousands of people remain missing after devastating August floods, adding to earlier counts of over 5,500 missing.",
-     "urgent": true
-    },
-    {
-     "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
-     "url": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-03T09:21:16+00:00",
-     "summary": "A five‑year‑old boy died after drowning in Gaza as winter storms flooded thousands of tents, forcing families to evacuate.",
-     "urgent": true
     }
    ]
   }
  ],
- "count": 49
+ "count": 44
 }
