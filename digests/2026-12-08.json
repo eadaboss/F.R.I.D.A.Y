@@ -1,0 +1,464 @@
+{
+ "version": 1,
+ "date": "2026-12-08",
+ "generated": "2026-12-08T18:21:55-05:00",
+ "sections": [
+  {
+   "id": "geopolitics",
+   "name": "Geopolitics",
+   "emoji": "🌍",
+   "breaking": false,
+   "items": [
+    {
+     "title": "World on borrowed time with AI safety, Microsoft warns",
+     "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T17:47:05+00:00",
+     "summary": "Microsoft president Brad Smith warned that the world must act on AI safety before a catastrophic event occurs.",
+     "urgent": false
+    },
+    {
+     "title": "Far right takes power in German state for first time since World War Two",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T16:56:50+00:00",
+     "summary": "The AfD's Ulrich Siegmund became leader of Saxony‑Anhalt, marking the first far‑right state government since World War Two, prompting Germany's chancellor to call it a profound turning‑point.",
+     "urgent": false
+    },
+    {
+     "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+     "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T17:18:43+00:00",
+     "summary": "Estonia's defence minister questioned whether NATO will be prepared to repel a Russian attack before 2030.",
+     "urgent": false
+    },
+    {
+     "title": "North Koreans told to use app to donate for warships",
+     "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T04:19:33+00:00",
+     "summary": "North Korea is urging citizens to use an app to donate funds for warships, continuing a practice of compulsory contributions despite ending its formal tax system in 1974.",
+     "urgent": false
+    },
+    {
+     "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+     "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T12:18:11+00:00",
+     "summary": "The Pentagon plans to withdraw troops from Europe and suspend Ukraine aid if a U.S. government shutdown occurs, aiming to pressure lawmakers to reach a budget deal by Dec. 11.",
+     "urgent": false
+    },
+    {
+     "title": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
+     "url": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-08T16:20:00+00:00",
+     "summary": "Hezbollah protests in Beirut have lasted over a week, involving road blockades, tire burning, and injuries to security officers, raising concerns about a possible escalation into broader conflict.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "brics-emerging-powers",
+   "name": "BRICS & Emerging Powers",
+   "emoji": "🧱",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+     "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-08T22:18:21+00:00",
+     "summary": "The indictment claims Megaspeed, previously led by Alice Huang, facilitated the diversion of Nvidia AI chips to China.",
+     "urgent": false
+    },
+    {
+     "title": "US government accuses executive of diverting Nvidia AI chips to China",
+     "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-08T18:20:45+00:00",
+     "summary": "The U.S. Department of Justice alleges that several businessmen attempted to bypass export controls to ship Nvidia chips to China.",
+     "urgent": false
+    },
+    {
+     "title": "Germany treads carefully in 'de-risking' China partnership",
+     "url": "https://www.dw.com/en/germany-treads-carefully-in-de-risking-china-partnership/a-80169369?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-08T15:29:00+00:00",
+     "summary": "Germany is balancing the need to protect its markets while managing the risks of its trade and technology relationship with China.",
+     "urgent": false
+    },
+    {
+     "title": "Australian police charge accountant with spying for China",
+     "url": "https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-08T10:45:00+00:00",
+     "summary": "An accountant in Sydney has been charged with spying for China's intelligence agency amid improving Australia‑China relations.",
+     "urgent": false
+    },
+    {
+     "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T18:58:15+00:00",
+     "summary": "A Singapore‑based executive linked to Megaspeed has been charged with diverting Nvidia chips valued at billions of dollars to China.",
+     "urgent": false
+    },
+    {
+     "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+     "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T10:17:17+00:00",
+     "summary": "Nvidia's general counsel Tim Teter testified to Congress about a non‑public agreement made when the company acquired an Israeli firm.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "mainstream-media-watch",
+   "name": "Mainstream Media Watch",
+   "emoji": "📰",
+   "breaking": false,
+   "items": [
+    {
+     "title": "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T19:53:16+00:00",
+     "summary": "Sadie alleges the law let a man in his 30s argue she consented to sex, prompting the government to propose changes.",
+     "urgent": false
+    },
+    {
+     "title": "Thousands involved in online drug rape networks, says National Crime Agency",
+     "url": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T17:39:40+00:00",
+     "summary": "The National Crime Agency reports hundreds of global online drug‑rape networks identified and 55 arrests in the UK and abroad.",
+     "urgent": false
+    },
+    {
+     "title": "How AfD made history in Germany after election win",
+     "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T16:34:44+00:00",
+     "summary": "An ex‑air‑freshener salesman from the AfD became the first far‑right state premier in post‑war Germany after the election.",
+     "urgent": false
+    },
+    {
+     "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+     "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T19:15:56+00:00",
+     "summary": "Comic book creator Frank Miller, known for Sin City and 300, died at 69 from a cardiovascular‑related condition, according to his family.",
+     "urgent": false
+    },
+    {
+     "title": "Prince William serves beers at Christmas market in Birmingham",
+     "url": "https://www.bbc.co.uk/news/videos/ck62pdv97z9eo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T20:21:34+00:00",
+     "summary": "Prince William handed out pints at Birmingham’s Frankfurt Christmas Market during a visit on Tuesday.",
+     "urgent": false
+    },
+    {
+     "title": "Louise Minchin says she had toe amputations after Arctic challenge",
+     "url": "https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T22:15:19+00:00",
+     "summary": "Broadcaster Louise Minchin had toe amputations after severe frostbite from an Arctic challenge, leaving her unable to perform simple tasks for weeks.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ohio-columbus",
+   "name": "Ohio & Columbus",
+   "emoji": "🏙️",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Two dead in shooting near Columbus elementary school",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/two-injured-in-shooting-near-columbus-elementary-school/",
+     "source": "nbc4i.com",
+     "published": "2026-12-08T20:20:40+00:00",
+     "summary": "Two people were killed in a shooting that occurred near a Columbus elementary school on Tuesday afternoon.",
+     "urgent": false
+    },
+    {
+     "title": "Residents set to decide fate of data centers in western Licking County",
+     "url": "https://www.nbc4i.com/news/local-news/licking-county/residents-set-to-decide-fate-of-data-centers-in-western-licking-county/",
+     "source": "nbc4i.com",
+     "published": "2026-12-08T23:00:00+00:00",
+     "summary": "Johnstown residents began early voting on a special election to decide whether to ban construction of hyperscale data centers using over 25 megawatts of power in the city.",
+     "urgent": false
+    },
+    {
+     "title": "Family of slain Columbus mother, child plead for justice",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/family-of-slain-columbus-mother-child-plead-for-justice/",
+     "source": "nbc4i.com",
+     "published": "2026-12-08T22:45:34+00:00",
+     "summary": "The family of a pregnant mother and her two‑year‑old son, slain in North Linden, is urging the still‑at‑large suspect to surrender.",
+     "urgent": false
+    },
+    {
+     "title": "Ohio State receiver Jeremiah Smith wins multiple Big Ten awards, 12 players named All-Big Ten",
+     "url": "https://www.nbc4i.com/sports/buckeyes/ohio-state-receiver-jeremiah-smith-wins-multiple-big-ten-awards/",
+     "source": "nbc4i.com",
+     "published": "2026-12-08T17:06:21+00:00",
+     "summary": "Ohio State wide receiver Jeremiah Smith received multiple Big Ten awards, and 12 Buckeyes were named All‑Big Ten.",
+     "urgent": false
+    },
+    {
+     "title": "Ohio State rises in national research funding rankings",
+     "url": "https://www.nbc4i.com/news/local-news/ohio-state-university/ohio-state-rises-in-national-research-funding-rankings/",
+     "source": "nbc4i.com",
+     "published": "2026-12-08T17:00:00+00:00",
+     "summary": "Ohio State rose to 11th nationally in research spending, improved its industry‑sponsored research ranking, and stayed third among public universities for industry research.",
+     "urgent": false
+    },
+    {
+     "title": "Butter-focused restaurant concept to open in Grandview Heights",
+     "url": "https://www.nbc4i.com/news/local-news/grandview-heights/butter-focused-restaurant-concept-to-open-in-grandview-heights/",
+     "source": "nbc4i.com",
+     "published": "2026-12-08T16:00:00+00:00",
+     "summary": "Butter Room 1295, a butter‑centric restaurant, will open in Grandview Heights on Dec. 29, replacing the former Agave & Rye location.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ethiopia-horn-of-africa",
+   "name": "Ethiopia & Horn of Africa",
+   "emoji": "🇪🇹",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Fuel queues return to Addis amid fears of price increases",
+     "url": "https://www.ethiopiaobserver.com/2026/12/08/fuel-queues-return-to-addis-amid-fears-of-price-increases/",
+     "source": "ethiopiaobserver.com",
+     "published": "2026-12-08T10:41:57+00:00",
+     "summary": "Long queues have reappeared at petrol stations in Addis Ababa as several outlets run out of petrol and diesel, prompting fears of a month‑end fuel price increase and causing delays and higher informal market prices.",
+     "urgent": false
+    },
+    {
+     "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+     "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T16:42:33+00:00",
+     "summary": "Twenty‑year‑old Frehiwot Gesese, who won bronze in the 3,000m steeplechase at the 2024 World Athletics U‑20 Championships in Peru, was found dead at her home.",
+     "urgent": false
+    },
+    {
+     "title": "Ethiopian athlete, 20, dies with husband named as suspect",
+     "url": "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-africa-8291-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-08T12:10:00+00:00",
+     "summary": "Frehiwot Gesese, a 20‑year‑old Ethiopian steeplechaser, died with her husband identified as a suspect, raising concerns over the killing of female athletes in East Africa.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "tech-ai-trends",
+   "name": "Tech & AI Trends",
+   "emoji": "💻",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+     "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+     "source": "wired.com",
+     "published": "2026-12-08T17:00:00+00:00",
+     "summary": "Google hired former iPhone camera designer Johnnie Manzari at DeepMind and launched a new interface aimed at producing higher-quality AI-generated images beyond text prompts.",
+     "urgent": false
+    },
+    {
+     "title": "Commodore Callback 8020 Review: Nostalgic Charm, Real Friction",
+     "url": "https://www.wired.com/review/commodore-callback-8020/",
+     "source": "wired.com",
+     "published": "2026-12-08T13:00:00+00:00",
+     "summary": "The Commodore Callback 8020 review notes its strong 90s nostalgia and Android app support but criticizes clunky software and short battery life.",
+     "urgent": false
+    },
+    {
+     "title": "Hinge’s CEO Wants You to Get Offline",
+     "url": "https://www.wired.com/story/the-big-interview-podcast-jackie-jantos-hinge/",
+     "source": "wired.com",
+     "published": "2026-12-08T11:30:00+00:00",
+     "summary": "Hinge CEO Jackie Jantos discusses the dating recession, AI shortcomings, and encourages offline effort in a Big Interview.",
+     "urgent": false
+    },
+    {
+     "title": "The US Needs Rare Earth Minerals. This Startup Has a Cleaner Way to Get Them",
+     "url": "https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+     "source": "wired.com",
+     "published": "2026-12-08T11:30:00+00:00",
+     "summary": "Colorado startup Alta claims it can efficiently extract rare‑earth minerals from e‑waste for use in magnets and plans to scale the process.",
+     "urgent": false
+    },
+    {
+     "title": "A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial",
+     "url": "https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/",
+     "source": "wired.com",
+     "published": "2026-12-08T10:30:00+00:00",
+     "summary": "Special forces soldier Gannon Ken Van Dyke faces a jury trial over alleged insider trading for betting on a Maduro raid via Polymarket.",
+     "urgent": false
+    },
+    {
+     "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+     "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+     "source": "wired.com",
+     "published": "2026-12-08T08:53:06+00:00",
+     "summary": "Former Anthropic researcher Denis Shilov argues current AI safety testing is superficial and has created an alternative testing framework.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-economics",
+   "name": "US Economics",
+   "emoji": "💵",
+   "breaking": false,
+   "items": [
+    {
+     "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+     "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-08T22:20:00+00:00",
+     "summary": "The DOJ has charged three individuals with illegally exporting Nvidia chips to China, despite none being employees of Nvidia.",
+     "urgent": false
+    },
+    {
+     "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+     "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-08T22:16:00+00:00",
+     "summary": "Excluding Nvidia and other weak tech stocks, the S&P 500 appears stable for the quarter, though the broader tech sector has fallen amid AI‑related scrutiny.",
+     "urgent": false
+    },
+    {
+     "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+     "url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-08T22:06:00+00:00",
+     "summary": "Stocks rose on Tuesday, but underlying data suggest the rally is fragile as investors await the Federal Reserve’s upcoming rate decision.",
+     "urgent": false
+    },
+    {
+     "title": "Has inflation peaked? This bond giant says yes.",
+     "url": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-08T21:56:00+00:00",
+     "summary": "Pimco argues that inflation has peaked, presenting a contrarian view that investors should weigh carefully.",
+     "urgent": false
+    },
+    {
+     "title": "India to release bulk whisky held in trade tariff row",
+     "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T11:13:22+00:00",
+     "summary": "India plans to release bulk whisky held in a trade dispute over whether it should face higher tariffs than bottled whisky.",
+     "urgent": false
+    },
+    {
+     "title": "Peterson: Why this could be the last boring Fed meeting",
+     "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+     "source": "cnbc.com",
+     "published": "2026-12-08T16:05:05+00:00",
+     "summary": "New Fed chair aims to overhaul the committee’s debate and communication processes, but faces strong internal resistance, possibly making this the last uneventful meeting.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-foreign-policy",
+   "name": "US Foreign Policy",
+   "emoji": "🦅",
+   "breaking": false,
+   "items": [
+    {
+     "title": "What AOC's Senate run could mean for her political future",
+     "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T21:24:03+00:00",
+     "summary": "Alexandria Ocasio‑Cortez announced a 2028 Senate campaign, ending speculation about a 2024 presidential bid.",
+     "urgent": false
+    },
+    {
+     "title": "Canada's Conservatives suffer another tough loss, but Carney faces warning signs",
+     "url": "https://www.bbc.co.uk/news/articles/cm2d923dpn64o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T18:04:33+00:00",
+     "summary": "Mark Carney acknowledged his party’s defeat in a Montreal special election, where the seat was taken by the NDP.",
+     "urgent": false
+    },
+    {
+     "title": "Steven Cheung to step down as Trump's White House communications director",
+     "url": "https://www.bbc.co.uk/news/articles/c6e3dp9qpqjlo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T22:03:43+00:00",
+     "summary": "Steven Cheung will leave his role as White House communications director, a tenure noted for a combative press relationship praised by Trump supporters.",
+     "urgent": false
+    },
+    {
+     "title": "There’s No Time to Mourn President AOC",
+     "url": "https://theintercept.com/2026/12/08/aoc-senate-2028-democrats-president/",
+     "source": "theintercept.com",
+     "published": "2026-12-08T21:09:52+00:00",
+     "summary": "An opinion piece urges the left to capitalize on Alexandria Ocasio‑Cortez’s Senate run as a rare strategic moment.",
+     "urgent": false
+    },
+    {
+     "title": "NYC Museum Backs Out Last Minute From Event for Book About Israel Lobby",
+     "url": "https://theintercept.com/2026/12/08/museum-city-new-york-israel-lobby-book/",
+     "source": "theintercept.com",
+     "published": "2026-12-08T18:27:21+00:00",
+     "summary": "The Museum of the City of New York cancelled a planned event for a book about the Israel lobby, citing it fell outside its programming scope despite hosting pro‑Israel events before.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "global-economics",
+   "name": "Global Economics",
+   "emoji": "🌐",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+     "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html",
+     "source": "cnbc.com",
+     "published": "2026-12-08T13:35:52+00:00",
+     "summary": "The S&P 500's annualized total return so far this year is 7.1%, slightly below the century‑average return of 8%.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "breaking-general-developments",
+   "name": "Breaking & General Developments",
+   "emoji": "🚨",
+   "breaking": true,
+   "items": [
+    {
+     "title": "Serbia: Muted presidential race after a political earthquake",
+     "url": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-08T14:36:00+00:00",
+     "summary": "Serbia is preparing for a presidential election weeks after the Student List's sweeping parliamentary victory, but the campaign lacks the excitement of the October poll.",
+     "urgent": false
+    },
+    {
+     "title": "Pakistan attacks Afghan site after terror attack on mine project",
+     "url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-08T12:49:00+00:00",
+     "summary": "Pakistan reported killing dozens of militants in an overnight strike in Afghanistan's Nimroz province, retaliating for a mining site attack in Balochistan blamed on Afghanistan-based militants.",
+     "urgent": true
+    }
+   ]
+  }
+ ],
+ "count": 47
+}
