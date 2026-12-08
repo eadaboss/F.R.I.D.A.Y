@@ -1,0 +1,448 @@
+{
+ "version": 1,
+ "date": "2026-12-07",
+ "generated": "2026-12-07T20:39:03-05:00",
+ "sections": [
+  {
+   "id": "geopolitics",
+   "name": "Geopolitics",
+   "emoji": "🌍",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+     "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-07T10:49:32+00:00",
+     "summary": "A US F-16 was accidentally shot down by another US aircraft near Hormuz; the pilot ejected and was rescued by a drone‑operated boat.",
+     "urgent": false
+    },
+    {
+     "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+     "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-07T07:11:13+00:00",
+     "summary": "Senegalese protesters are demanding that the government pressure the EU to simplify and make visa procedures more transparent after a migrant boat disaster.",
+     "urgent": false
+    },
+    {
+     "title": "Germany-China diplomacy stuck on trade tensions, Russia support",
+     "url": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-07T13:09:00+00:00",
+     "summary": "Germany’s foreign minister’s visit to Beijing focuses on trade imbalances, rare‑earth access and China’s backing of Russia, highlighting diplomatic friction.",
+     "urgent": false
+    },
+    {
+     "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-08T00:00:00+00:00",
+     "summary": "Iran’s chief diplomat urges a ‘real peace’ agreement and warns Tehran is ready to respond forcefully, while a missile was intercepted over Riyadh.",
+     "urgent": false
+    },
+    {
+     "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
+     "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-07T23:28:56+00:00",
+     "summary": "At a Jordan conference, 133 states, excluding Myanmar and Israel, pledged to uphold the rules of war.",
+     "urgent": false
+    },
+    {
+     "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+     "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-07T22:59:50+00:00",
+     "summary": "President Trump threatens to cut Ukraine aid and shift military spending amid a budget dispute with Democrats who may withhold Iran‑war funding.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "brics-emerging-powers",
+   "name": "BRICS & Emerging Powers",
+   "emoji": "🧱",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Former South African football star found murdered in Johannesburg",
+     "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-07T17:16:57+00:00",
+     "summary": "Former South African football star Mngomeni was found murdered in Johannesburg after his wife reported his disappearance when she could not reach him.",
+     "urgent": false
+    },
+    {
+     "title": "South Africa's ports face fresh disruption after cyber threat",
+     "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-07T08:37:10+00:00",
+     "summary": "South Africa's ports experienced a fresh disruption due to a cyber threat that has been contained but is expected to increase pressure on the already struggling port network.",
+     "urgent": false
+    },
+    {
+     "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+     "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-07T11:11:22+00:00",
+     "summary": "Pakistan accused India's spy agency of orchestrating a copper mine attack that killed eight people, a claim India rejected as baseless.",
+     "urgent": false
+    },
+    {
+     "title": "Trump's Iran war in strategic limbo: US military still figuring what 'victory' means",
+     "url": "https://timesofindia.indiatimes.com/world/us/trumps-iran-war-in-strategic-limbo-us-military-still-figuring-what-victory-means/articleshow/136545074.cms",
+     "source": "timesofindia.indiatimes.com",
+     "published": "2026-12-08T00:59:26+00:00",
+     "summary": "The US military is working to define what victory looks like in the ongoing conflict with Iran, amid uncertainty about President Trump's strategic direction.",
+     "urgent": false
+    },
+    {
+     "title": "Road to Doomsday Watch Party: Marvel announces 15 films; viewers revisit stories before Avengers: Doomsday",
+     "url": "https://timesofindia.indiatimes.com/world/us-streamers/kai-cenat-gets-unexpected-access-to-avengers-headquarters-as-marvel-drops-a-wild-avengers-doomsday-promotional-surprise/articleshow/136544417.cms",
+     "source": "timesofindia.indiatimes.com",
+     "published": "2026-12-07T22:57:26+00:00",
+     "summary": "Marvel Studios announced a promotional video for Avengers: Doomsday featuring streamer Kai Cenat seeking entry to Avengers headquarters and witnessing Thor's Mjolnir crash.",
+     "urgent": false
+    },
+    {
+     "title": "Bangladesh unhappy with India’s reply on Ganga treaty",
+     "url": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-unhappy-with-indias-reply-on-ganga-treaty/articleshow/136541683.cms",
+     "source": "timesofindia.indiatimes.com",
+     "published": "2026-12-07T21:02:24+00:00",
+     "summary": "Bangladesh expressed dissatisfaction with India's response to negotiations on the Ganga Water Sharing Treaty, which is set to expire on December 12.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "mainstream-media-watch",
+   "name": "Mainstream Media Watch",
+   "emoji": "📰",
+   "breaking": false,
+   "items": [
+    {
+     "title": "UK social media ban for under-16s to start on 26 May",
+     "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-07T22:30:03+00:00",
+     "summary": "The UK government plans to ban under‑16s from about 200 social media services, including YouTube, Facebook, Instagram, Snapchat and TikTok, starting 26 May.",
+     "urgent": false
+    },
+    {
+     "title": "Watch: What we know about UK's under-16s social media ban",
+     "url": "https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-07T22:27:46+00:00",
+     "summary": "BBC technology editor Zoe Kleinman explains the mechanics of the under‑16s social media ban that will be enforced in May 2027.",
+     "urgent": false
+    },
+    {
+     "title": "Girl awarded George Cross for heroism during Southport attack",
+     "url": "https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T00:56:17+00:00",
+     "summary": "A girl has been awarded the George Cross, becoming the second child to receive the UK's highest peacetime bravery award for her actions during the Southport attack.",
+     "urgent": false
+    },
+    {
+     "title": "Has Burnham's pledge to end homelessness by Christmas hit a rough patch?",
+     "url": "https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-08T01:23:26+00:00",
+     "summary": "With just over two weeks left to Andy Burnham's self‑imposed deadline, councils and charities report difficulties in meeting his pledge to end homelessness by Christmas.",
+     "urgent": false
+    },
+    {
+     "title": "AI told the BBC how to build and detonate a bomb",
+     "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-07T22:59:23+00:00",
+     "summary": "A BBC investigation found that AI provided step‑by‑step instructions for building and detonating a pipe bomb.",
+     "urgent": false
+    },
+    {
+     "title": "Stars of Avengers: Doomsday keep it spoiler-free at UK fan event",
+     "url": "https://www.bbc.co.uk/news/articles/cqy4j193jz18o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-07T23:30:17+00:00",
+     "summary": "Actors Florence Pugh, Robert Downey Jr and Pedro Pascal avoided spoilers while appearing at a UK fan event for Avengers: Doomsday.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ohio-columbus",
+   "name": "Ohio & Columbus",
+   "emoji": "🏙️",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Ohio State receiver Jeremiah Smith named a finalist for the Heisman Trophy",
+     "url": "https://www.nbc4i.com/sports/buckeyes/ohio-state-receiver-jeremiah-smith-named-a-finalist-for-the-heisman-trophy/",
+     "source": "nbc4i.com",
+     "published": "2026-12-07T23:58:21+00:00",
+     "summary": "Ohio State receiver Jeremiah Smith has been nominated as a finalist for the Heisman Trophy.",
+     "urgent": false
+    },
+    {
+     "title": "Snow in Columbus: What's keeping us from seeing flakes so far in December",
+     "url": "https://www.nbc4i.com/weather/snow-in-columbus-whats-keeping-us-from-seeing-flakes-so-far-in-december/",
+     "source": "nbc4i.com",
+     "published": "2026-12-07T11:30:00+00:00",
+     "summary": "December’s first half in Columbus has been unusually mild and wet, linked to a strong El Niño pattern affecting Pacific water temperatures.",
+     "urgent": false
+    },
+    {
+     "title": "Ohio brewery, dog rescue hold annual can photo contest",
+     "url": "https://www.nbc4i.com/news/local-news/ohio-brewery-dog-rescue-hold-annual-can-photo-contest/",
+     "source": "nbc4i.com",
+     "published": "2026-12-08T01:30:00+00:00",
+     "summary": "Rescued Ohio and Seventh Son Brewing Company are again hosting an annual dog‑and‑beer can photo contest in Columbus, inviting owners to submit and vote on pictures.",
+     "urgent": false
+    },
+    {
+     "title": "Ohio farmers seek relief as costs outpace sales",
+     "url": "https://www.nbc4i.com/news/politics/ohio-farmers-seek-relief-as-costs-outpace-sales/",
+     "source": "nbc4i.com",
+     "published": "2026-12-08T01:00:00+00:00",
+     "summary": "Ohio farmers report rising operational costs outpacing crop sales revenue, prompting calls for policy changes to support farm viability.",
+     "urgent": false
+    },
+    {
+     "title": "Ohio lawmakers want to address affordable housing before year's end",
+     "url": "https://www.nbc4i.com/news/politics/ohio-lawmakers-want-to-address-affordable-housing-before-years-end/",
+     "source": "nbc4i.com",
+     "published": "2026-12-07T23:30:00+00:00",
+     "summary": "Ohio legislators are nearing approval of new legislation aimed at tackling the state’s affordable housing shortage before year‑end.",
+     "urgent": false
+    },
+    {
+     "title": "Ohio man indicted in fatal shooting of woman that stemmed from argument about food",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/ohio-man-indicted-in-fatal-shooting-of-woman-that-stemmed-from-argument-about-food/",
+     "source": "nbc4i.com",
+     "published": "2026-12-07T23:02:48+00:00",
+     "summary": "A Columbus man, Derek Pearson, 26, has been indicted on multiple charges including murder after allegedly shooting a woman during a food‑related argument.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ethiopia-horn-of-africa",
+   "name": "Ethiopia & Horn of Africa",
+   "emoji": "🇪🇹",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Renowned author and translator reflects on his life’s work",
+     "url": "https://www.ethiopiaobserver.com/2026/12/07/renowned-author-and-translator-reflects-on-his-lifes-work/",
+     "source": "ethiopiaobserver.com",
+     "published": "2026-12-07T13:49:54+00:00",
+     "summary": "Sahle‑Sellassie Berhane Mariam, born in 1936 in the Gurage region, has spent over six decades shaping modern Ethiopian literature through novels, translations, essays, criticism and memoirs.",
+     "urgent": false
+    },
+    {
+     "title": "Dozens reported killed in second day of clashes in Somalia",
+     "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-07T19:13:29+00:00",
+     "summary": "Intense fighting in southwestern Somalia has resulted in at least 20 deaths, though casualty numbers are disputed.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "tech-ai-trends",
+   "name": "Tech & AI Trends",
+   "emoji": "💻",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
+     "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
+     "source": "wired.com",
+     "published": "2026-12-08T00:15:08+00:00",
+     "summary": "Tim Teter’s congressional testimony presented a more cautious view than Nvidia CEO Jensen Huang regarding the company’s compliance with U.S. export controls.",
+     "urgent": false
+    },
+    {
+     "title": "Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months",
+     "url": "https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/",
+     "source": "wired.com",
+     "published": "2026-12-07T19:39:53+00:00",
+     "summary": "The DOJ kept the specifics of its TikTok settlement secret, revealing them only through a quietly updated press release, according to WIRED.",
+     "urgent": false
+    },
+    {
+     "title": "How a Secret Longevity Project in Bhutan Fell Apart",
+     "url": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
+     "source": "wired.com",
+     "published": "2026-12-07T12:00:00+00:00",
+     "summary": "The Gelephu Frontier project in Bhutan, intended as a low‑regulation hub for anti‑aging startups, failed to launch.",
+     "urgent": false
+    },
+    {
+     "title": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
+     "url": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
+     "source": "wired.com",
+     "published": "2026-12-07T11:30:00+00:00",
+     "summary": "Astronomers compiled 1.5 trillion observations into the most detailed 3‑D map of the Milky Way, identifying thousands of new exoplanets, dozens of black holes, and millions of stars.",
+     "urgent": false
+    },
+    {
+     "title": "The Potential Case—Sorry, Cases—Against Jensen Huang",
+     "url": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
+     "source": "wired.com",
+     "published": "2026-12-07T11:00:00+00:00",
+     "summary": "New information from Jensen Huang’s testimony and a recent SEC filing suggests significant legal exposure for the Nvidia CEO, according to WIRED.",
+     "urgent": false
+    },
+    {
+     "title": "ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening",
+     "url": "https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/",
+     "source": "wired.com",
+     "published": "2026-12-07T11:00:00+00:00",
+     "summary": "ICE confirmed that a training program for new officers, previously claimed to be ongoing, was actually paused at the time of the congressional testimony.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-economics",
+   "name": "US Economics",
+   "emoji": "💵",
+   "breaking": false,
+   "items": [
+    {
+     "title": "New 23-hour-a-day Wall Street trading kicks off",
+     "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-07T11:56:44+00:00",
+     "summary": "Wall Street has launched a 23‑hour trading schedule, allowing investors in major Asian markets to trade U.S. equities during their regular business hours.",
+     "urgent": false
+    },
+    {
+     "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+     "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+     "source": "cnbc.com",
+     "published": "2026-12-07T20:42:19+00:00",
+     "summary": "The Federal Reserve may find raising rates the easier task, with upcoming policy decisions after the hike expected to be more challenging.",
+     "urgent": false
+    },
+    {
+     "title": "Bitcoin volatility surpasses FTX collapse turmoil",
+     "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
+     "source": "cnbc.com",
+     "published": "2026-12-07T19:53:26+00:00",
+     "summary": "Bitcoin's price volatility has exceeded the turmoil seen during the FTX collapse, prompting major traders to speculate on its next direction.",
+     "urgent": false
+    },
+    {
+     "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+     "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+     "source": "cnbc.com",
+     "published": "2026-12-07T14:51:53+00:00",
+     "summary": "Retail investors are approaching the possibility of 24‑hour stock trading, but the shift brings new risks for those who trade around the clock.",
+     "urgent": false
+    },
+    {
+     "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+     "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+     "source": "cnbc.com",
+     "published": "2026-12-07T18:39:32+00:00",
+     "summary": "The Fed is projected to raise its benchmark interest rate by 0.25 percentage points at the December 9 meeting, affecting borrowers nationwide.",
+     "urgent": false
+    },
+    {
+     "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
+     "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
+     "source": "cnbc.com",
+     "published": "2026-12-07T23:43:32+00:00",
+     "summary": "Founders of Uncle Nearest whiskey, Fawn Weaver and Keith Weaver, have been charged with a $250 million fraud for fabricating revenue to meet forecasts.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-foreign-policy",
+   "name": "US Foreign Policy",
+   "emoji": "🦅",
+   "breaking": false,
+   "items": [
+    {
+     "title": "White House uses $300m in settlement funds for Trump's DC projects",
+     "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-07T20:59:09+00:00",
+     "summary": "The White House plans to allocate $300 million from settlement funds toward projects in Washington, D.C., a move defended by Vice President JD Vance but questioned by some experts.",
+     "urgent": false
+    },
+    {
+     "title": "National Menorah lit outside White House to mark Hanukkah",
+     "url": "https://www.bbc.co.uk/news/videos/cmqx5ldrd3e2o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-07T15:16:41+00:00",
+     "summary": "A national Menorah was lit on the White House Ellipse on the third night of Hanukkah, continuing a tradition that began in 1979.",
+     "urgent": false
+    },
+    {
+     "title": "Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians",
+     "url": "https://theintercept.com/2026/12/07/boat-strike-250-deaths/",
+     "source": "theintercept.com",
+     "published": "2026-12-07T17:25:21+00:00",
+     "summary": "A defense official condemned Hegseth’s Boat Strike Campaign as criminal, noting it has killed over 250 civilians and warning that Hegseth will eventually be held accountable.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "global-economics",
+   "name": "Global Economics",
+   "emoji": "🌐",
+   "breaking": false,
+   "items": [
+    {
+     "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+     "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+     "source": "cnbc.com",
+     "published": "2026-12-07T19:34:51+00:00",
+     "summary": "AMD is facing scrutiny over its revenue from China amid heightened attention to the chip supply chain following Nvidia CEO Jensen Huang's testimony, but analysts argue the situation differs from Nvidia's challenges.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "breaking-general-developments",
+   "name": "Breaking & General Developments",
+   "emoji": "🚨",
+   "breaking": true,
+   "items": [
+    {
+     "title": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
+     "url": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-07T20:47:43+00:00",
+     "summary": "A Canadian pilot who dropped leaflets over Cuba evaded authorities and crash‑landed twice in Florida within days.",
+     "urgent": false
+    },
+    {
+     "title": "Is Pakistan able to stem rising security threats in Balochistan?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/7/is-pakistan-struggling-to-contain-the-worsening-security?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-07T20:07:33+00:00",
+     "summary": "Balochistan's capacity to prevent separatist violence is questioned after an attack on a major mining project.",
+     "urgent": false
+    },
+    {
+     "title": "Will Balochistan militancy harm Pakistan's foreign investment push?",
+     "url": "https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-07T15:54:00+00:00",
+     "summary": "Pakistan seeks to attract foreign investors to mining and infrastructure, but a recent militant attack highlights security risks.",
+     "urgent": false
+    }
+   ]
+  }
+ ],
+ "count": 45
+}
