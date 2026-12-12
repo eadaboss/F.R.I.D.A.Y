@@ -1,0 +1,496 @@
+{
+ "version": 1,
+ "date": "2026-12-12",
+ "generated": "2026-12-12T00:32:47-05:00",
+ "sections": [
+  {
+   "id": "geopolitics",
+   "name": "Geopolitics",
+   "emoji": "🌍",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-11T22:08:16+00:00",
+     "summary": "Putin and Zelensky each spoke with Trump about a planned prisoner swap and ceasefire proposals for the Christmas and New Year period.",
+     "urgent": false
+    },
+    {
+     "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+     "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-11T22:21:56+00:00",
+     "summary": "A Russian strike on a bus in Ukraine killed at least 25 people, adding to attacks that have killed 29, following the death of three senior Ukrainian military figures in a Kyiv car explosion.",
+     "urgent": false
+    },
+    {
+     "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+     "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-11T16:43:48+00:00",
+     "summary": "Four people were killed in a targeted car bomb attack in Kyiv, as reported by correspondent Dan Johnson.",
+     "urgent": false
+    },
+    {
+     "title": "Eritreans flee to the mountains as military call-up intensifies",
+     "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-11T18:56:18+00:00",
+     "summary": "Eritrean authorities are intensifying a military call-up, targeting school dropouts and men in their 70s, prompting many to flee to the mountains.",
+     "urgent": false
+    },
+    {
+     "title": "Cubans' mental health at breaking point as US blockade bites",
+     "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-11T06:03:06+00:00",
+     "summary": "The U.S. “maximum pressure” policy on Cuba has deepened an existing energy crisis, pushing Cuban mental health to a breaking point.",
+     "urgent": false
+    },
+    {
+     "title": "How strong is Hamas in Gaza after years of war?",
+     "url": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-11T13:57:00+00:00",
+     "summary": "Three years after the October 7 attacks, Hamas has lost much of its leadership and suffered heavy losses but remains armed and retains control over parts of Gaza.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "brics-emerging-powers",
+   "name": "BRICS & Emerging Powers",
+   "emoji": "🧱",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Why some Sikhs say Modi isn’t welcome in Canada",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/why-some-sikhs-say-modi-isnt-welcome-in-canada?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-11T23:49:15+00:00",
+     "summary": "Indian Prime Minister Narendra Modi is visiting Canada, but activists claim his presence is unwelcome following the 2023 killing of a Sikh leader.",
+     "urgent": false
+    },
+    {
+     "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-11T21:15:44+00:00",
+     "summary": "A Russian strike on a municipal bus in Ukraine's Zaporizhzhia resulted in 20 fatalities.",
+     "urgent": false
+    },
+    {
+     "title": "Why India’s Modi visit to Canada is dividing the diaspora",
+     "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-11T20:58:33+00:00",
+     "summary": "Modi's arrival in Canada has split the diaspora, with some communities welcoming him and others protesting his visit.",
+     "urgent": false
+    },
+    {
+     "title": "How Indian migration patterns are shaped by gender",
+     "url": "https://www.dw.com/en/how-indian-migration-patterns-are-shaped-by-gender/a-80202034?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-11T14:26:00+00:00",
+     "summary": "Data analysis shows Indian men predominantly migrate to Gulf nations, while Indian women more often move to Western countries, highlighting gender-based migration patterns.",
+     "urgent": false
+    },
+    {
+     "title": "What does China want to achieve at Trump's G20 summit?",
+     "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-11T13:29:00+00:00",
+     "summary": "At the upcoming Miami G20 summit, China will use its platform to promote its vision for the future global economic order.",
+     "urgent": false
+    },
+    {
+     "title": "Trust Transfer Ruling: Court upholds full $2 million transfer; other property issues remain pending",
+     "url": "https://timesofindia.indiatimes.com/world/us/a-mississippi-widow-was-promised-1-5-million-in-cash-under-a-2011-marriage-agreement-her-late-husbands-children-challenged-an-additional-2-million-trust-provision-but-appeals-judges-upheld-it/articleshow/136633232.cms",
+     "source": "timesofindia.indiatimes.com",
+     "published": "2026-12-12T04:31:29+00:00",
+     "summary": "The Mississippi Court of Appeals upheld a $2 million transfer to Dottye Graham's marital trust in an inheritance dispute, while other property issues remain unresolved.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "mainstream-media-watch",
+   "name": "Mainstream Media Watch",
+   "emoji": "📰",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+     "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-12T03:07:50+00:00",
+     "summary": "The prime minister says his dealings with Manchester City were proper, as Burnham releases a list of 54 related events.",
+     "urgent": false
+    },
+    {
+     "title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
+     "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-12T00:11:39+00:00",
+     "summary": "NHS guidelines now allow patients to sip water up to surgery time, replacing the previous rule of no fluids two hours prior.",
+     "urgent": false
+    },
+    {
+     "title": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
+     "url": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-12T04:32:38+00:00",
+     "summary": "Anthony Joshua outpoints a subdued Tyson Fury to claim a third heavyweight world title in an anticlimactic Cardiff bout.",
+     "urgent": false
+    },
+    {
+     "title": "Who is 'ethical hacker' behind apparent passport details leak?",
+     "url": "https://www.bbc.co.uk/news/videos/cr15eyep7l25o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-11T18:21:46+00:00",
+     "summary": "A leak of passport details linked to the Duke and Duchess of Sussex, French President Macron, former UK PM Boris Johnson and others is traced to an alleged 'ethical hacker'.",
+     "urgent": false
+    },
+    {
+     "title": "Temperatures could reach 17C as exceptionally mild weather heads for the UK",
+     "url": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-12T01:03:27+00:00",
+     "summary": "Temperatures are forecast to reach 17 °C, bringing exceptionally mild weather to the UK after a recent cold snap, according to Simon King.",
+     "urgent": false
+    },
+    {
+     "title": "Ryanair reports data breach, affecting half a million passengers",
+     "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-12T00:28:04+00:00",
+     "summary": "Ryanair confirms a data breach affecting about 500,000 passengers, while UK platform Gumtree reports a separate cyber‑security incident compromising private customer data.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ohio-columbus",
+   "name": "Ohio & Columbus",
+   "emoji": "🏙️",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Man wanted in north Columbus double homicide turns himself in",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/man-wanted-in-north-columbus-double-homicide-turns-himself-in/",
+     "source": "nbc4i.com",
+     "published": "2026-12-12T00:43:43+00:00",
+     "summary": "Malique Simmons, 21, turned himself in after being wanted for the shooting deaths of a pregnant woman and her 2‑year‑old son in Columbus' Linden neighborhood.",
+     "urgent": false
+    },
+    {
+     "title": "Gov. Mike DeWine vetoes gun rights expansion bill",
+     "url": "https://www.nbc4i.com/news/politics/ohio-freedom-carry-act-debate/",
+     "source": "nbc4i.com",
+     "published": "2026-12-11T10:30:00+00:00",
+     "summary": "Governor Mike DeWine faces a decision on whether to veto or sign a gun‑control bill that has drawn renewed outrage after the shooting deaths of two young girls.",
+     "urgent": false
+    },
+    {
+     "title": "What Ohio’s proposed DEI ban would mean for public schools",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/what-ohios-proposed-dei-ban-would-mean-for-public-schools/",
+     "source": "nbc4i.com",
+     "published": "2026-12-11T12:00:00+00:00",
+     "summary": "A proposed Ohio bill would require public schools to eliminate diversity, equity and inclusion offices and cease DEI training, following its first hearing in the state House.",
+     "urgent": false
+    },
+    {
+     "title": "Matt Patricia will not return as Ohio State defensive coordinator",
+     "url": "https://www.nbc4i.com/sports/buckeyes/matt-patricia-will-not-return-as-ohio-state-defensive-coordinator/",
+     "source": "nbc4i.com",
+     "published": "2026-12-11T15:00:43+00:00",
+     "summary": "Ohio State announced that defensive coordinator Matt Patricia has resigned and will not return to the Buckeyes staff.",
+     "urgent": false
+    },
+    {
+     "title": "Zora's House celebrates Joyfest amid grief of Weinland Park losses",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/zoras-house-celebrates-joyfest-amid-grief-of-weinland-park-losses/",
+     "source": "nbc4i.com",
+     "published": "2026-12-12T04:30:00+00:00",
+     "summary": "Zora’s House is holding its annual Winter JoyFest in Weinland Park to provide community gathering and comfort after the recent shooting deaths of two teenage girls.",
+     "urgent": false
+    },
+    {
+     "title": "College football awards: What did Ohio State's Jeremiah Smith win?",
+     "url": "https://www.nbc4i.com/sports/buckeyes/college-football-awards-what-did-ohio-states-jeremiah-smith-win/",
+     "source": "nbc4i.com",
+     "published": "2026-12-12T01:10:06+00:00",
+     "summary": "Ohio State wide receiver Jeremiah Smith received awards at the college football awards ceremony ahead of the upcoming Heisman Trophy event.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ethiopia-horn-of-africa",
+   "name": "Ethiopia & Horn of Africa",
+   "emoji": "🇪🇹",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Drought devastates pastoralists in Shinile, killing large numbers of livestock",
+     "url": "https://www.ethiopiaobserver.com/2026/12/11/drought-devastates-pastoralists-in-shinile-killing-large-numbers-of-livestock/",
+     "source": "ethiopiaobserver.com",
+     "published": "2026-12-11T09:32:03+00:00",
+     "summary": "A prolonged drought in Shinile, Ethiopia’s Sitti Zone, has killed large numbers of livestock, prompting an Issa elder to call for aid for the affected pastoralists.",
+     "urgent": false
+    },
+    {
+     "title": "South African teen bypasses airport travel checks to board flight to Hong Kong",
+     "url": "https://www.bbc.co.uk/news/articles/cwm2jrp3383ko?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-11T05:17:04+00:00",
+     "summary": "A South African teenager evaded airport travel checks and boarded a flight to Hong Kong.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "tech-ai-trends",
+   "name": "Tech & AI Trends",
+   "emoji": "💻",
+   "breaking": false,
+   "items": [
+    {
+     "title": "What Counts As a Measles Death?",
+     "url": "https://www.wired.com/story/what-counts-as-a-measles-death/",
+     "source": "wired.com",
+     "published": "2026-12-11T17:23:37+00:00",
+     "summary": "Current and former employees say Nvidia's internal processes are messy and outdated despite its multitrillion‑dollar valuation.",
+     "urgent": false
+    },
+    {
+     "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
+     "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
+     "source": "wired.com",
+     "published": "2026-12-11T16:50:02+00:00",
+     "summary": "Aura’s digital photo frames are highlighted as a reliable last‑minute holiday gift option.",
+     "urgent": false
+    },
+    {
+     "title": "Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift",
+     "url": "https://www.wired.com/story/aura-frames-holiday-sale-12-2026/",
+     "source": "wired.com",
+     "published": "2026-12-11T14:26:56+00:00",
+     "summary": "AirDoctor promo codes for 2026 offer up to $400 savings on air purifiers and filters.",
+     "urgent": false
+    },
+    {
+     "title": "AirDoctor Coupon Codes: 40% Off | December 2026",
+     "url": "https://www.wired.com/story/airdoctor-coupon-code/",
+     "source": "wired.com",
+     "published": "2026-12-11T06:00:00+00:00",
+     "summary": "Western Digital provides a 15% discount on first orders when customers register their email.",
+     "urgent": false
+    },
+    {
+     "title": "Western Digital Promo Code: 15% Off",
+     "url": "https://www.wired.com/story/western-digital-promo-code/",
+     "source": "wired.com",
+     "published": "2026-12-11T06:00:00+00:00",
+     "summary": "Get 15% off your first order at Western Digital when you register your email.",
+     "urgent": false
+    },
+    {
+     "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+     "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+     "source": "arstechnica.com",
+     "published": "2026-12-11T22:44:19+00:00",
+     "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-economics",
+   "name": "US Economics",
+   "emoji": "💵",
+   "breaking": false,
+   "items": [
+    {
+     "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+     "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-12T02:01:00+00:00",
+     "summary": "A 69‑year‑old with a $4,000 monthly income reports $146,000 in debt despite $164,000 home equity and $60,000 land value, seeking ways to reduce the debt burden.",
+     "urgent": false
+    },
+    {
+     "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+     "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-11T22:27:00+00:00",
+     "summary": "Nvidia plans to tighten control over chip distribution to prevent diversion, which an analyst expects will cause a modest revenue impact in fiscal year 2028.",
+     "urgent": false
+    },
+    {
+     "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+     "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-11T22:23:00+00:00",
+     "summary": "A cyber‑security breach at Principal Financial has locked thousands of employees out of their 401(k) accounts for nine days, affecting users of companies such as American Express.",
+     "urgent": false
+    },
+    {
+     "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+     "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-11T22:08:00+00:00",
+     "summary": "Since the launch of overnight trading on May 23, the five most‑traded S&P 500 stocks have seen higher volumes, primarily driven by Asian‑based investors.",
+     "urgent": false
+    },
+    {
+     "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+     "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-11T21:41:00+00:00",
+     "summary": "The 10‑year Treasury yield has dropped below its September level, indicating investors believe the rate may have peaked after the Fed’s first rate hike in three years.",
+     "urgent": false
+    },
+    {
+     "title": "UK economy stalls in October but overall growth robust",
+     "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-11T10:07:51+00:00",
+     "summary": "UK economic data shows no growth in October, falling short of analyst expectations, though overall growth remains robust.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-foreign-policy",
+   "name": "US Foreign Policy",
+   "emoji": "🦅",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Trump Is Turning the Screws on Japan (Again)",
+     "url": "https://foreignpolicy.com/2026/12/11/japan-us-trump-takaichi-defense-spending-trade-alliance-china/",
+     "source": "foreignpolicy.com",
+     "published": "2026-12-11T18:28:20+00:00",
+     "summary": "The article argues that the White House is pressuring Japan, urging Tokyo to negotiate more aggressively.",
+     "urgent": false
+    },
+    {
+     "title": "Senate passes funding bill to avert US government shutdown",
+     "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-12T03:54:14+00:00",
+     "summary": "The Senate approved a spending bill to prevent a government shutdown and sent it to President Trump for signature.",
+     "urgent": false
+    },
+    {
+     "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+     "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-11T23:37:14+00:00",
+     "summary": "Canada’s Prime Minister Carney and India’s Prime Minister Modi prioritized trade during Modi’s first official visit to Canada in over a decade, seeking to repair strained relations.",
+     "urgent": false
+    },
+    {
+     "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-11T11:40:39+00:00",
+     "summary": "President Trump congratulated Israel’s new Prime Minister Gadi Eisenkot and invited him to the White House, while former PM Netanyahu pledged continued opposition.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "global-economics",
+   "name": "Global Economics",
+   "emoji": "🌐",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+     "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-11T13:53:36+00:00",
+     "summary": "Benchmark oil prices fell to their lowest level since August as events in the US and Israel sparked hopes of reduced Middle East hostilities.",
+     "urgent": false
+    },
+    {
+     "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+     "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+     "source": "cnbc.com",
+     "published": "2026-12-11T20:23:20+00:00",
+     "summary": "A potential US naval blockade of Iran could escalate tensions, threatening oil revenue for Tehran and undermining recent crude price declines.",
+     "urgent": false
+    },
+    {
+     "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+     "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+     "source": "cnbc.com",
+     "published": "2026-12-11T19:58:33+00:00",
+     "summary": "Oil prices dropped 6% on Friday following political developments in the US and Israel that increased expectations of a de‑escalation in the Iran conflict.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "breaking-general-developments",
+   "name": "Breaking & General Developments",
+   "emoji": "🚨",
+   "breaking": true,
+   "items": [
+    {
+     "title": "Milwaukee mosque shooting: What to know about gunman",
+     "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-12T03:41:25+00:00",
+     "summary": "A 19‑year‑old named Kaiden Fitterer was identified by US media as the gunman in the Milwaukee mosque shooting.",
+     "urgent": true
+    },
+    {
+     "title": "Maryland declares State of Emergency over cyberattacks",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-12T03:14:14+00:00",
+     "summary": "Governor Wes Moore declared a state of emergency in Maryland after cyberattacks disabled multiple government websites.",
+     "urgent": true
+    },
+    {
+     "title": "Ryanair confirms data breach affecting 500,000 customers",
+     "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-12T02:05:27+00:00",
+     "summary": "Ryanair confirmed a data breach that exposed personal information of about 500,000 customers, though payment details were not compromised.",
+     "urgent": false
+    },
+    {
+     "title": "Eyewitness recounts surviving the Milwaukee mosque shooting",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-12T01:35:57+00:00",
+     "summary": "An eyewitness described how rapid gunfire interrupted his prayer during the attack at the Milwaukee Islamic Dawah Center.",
+     "urgent": false
+    },
+    {
+     "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-12T00:12:08+00:00",
+     "summary": "Police labeled the Milwaukee mosque shooting a targeted attack on the Muslim community, resulting in one fatality.",
+     "urgent": true
+    },
+    {
+     "title": "At least one killed in shooting at Milwaukee Islamic centre",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-11T23:04:02+00:00",
+     "summary": "At least one person was killed in a shooting at the Islamic Dawah Center in Milwaukee, Wisconsin.",
+     "urgent": true
+    }
+   ]
+  }
+ ],
+ "count": 51
+}
