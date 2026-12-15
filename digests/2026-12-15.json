@@ -1,0 +1,456 @@
+{
+ "version": 1,
+ "date": "2026-12-15",
+ "generated": "2026-12-15T04:50:08-05:00",
+ "sections": [
+  {
+   "id": "geopolitics",
+   "name": "Geopolitics",
+   "emoji": "🌍",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T08:08:27+00:00",
+     "summary": "President Trump said ending the war in Ukraine requires cooperation from both sides, responding to European criticism of Putin at the G20 summit in Miami.",
+     "urgent": false
+    },
+    {
+     "title": "Diplomacy and Trump branding collide at G20 summit",
+     "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-14T21:38:18+00:00",
+     "summary": "The G20 summit is being held at Trump National Dolar Miami, where diplomatic discussions intersect with President Trump's branding efforts.",
+     "urgent": false
+    },
+    {
+     "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+     "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-14T23:27:58+00:00",
+     "summary": "Billionaire Warren Buffett's will allocates $100 million to his wife and $20 million to each of his three children, totaling less than 1% of his estimated wealth.",
+     "urgent": false
+    },
+    {
+     "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+     "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T02:18:29+00:00",
+     "summary": "UN Secretary‑General António Guterres, departing at month’s end, warned of increasing conflict and division, noting no successor has been chosen.",
+     "urgent": false
+    },
+    {
+     "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+     "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-14T16:23:19+00:00",
+     "summary": "Russia confirmed ceasefires for Christmas and New Year in Ukraine, which would give the country six days of respite if observed.",
+     "urgent": false
+    },
+    {
+     "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+     "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-14T18:06:30+00:00",
+     "summary": "A report ranks Nigeria as the world’s second‑deadliest conflict nation after Ukraine, with rising violence raising concerns ahead of the January 2027 presidential election.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "brics-emerging-powers",
+   "name": "BRICS & Emerging Powers",
+   "emoji": "🧱",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Thousands displaced by earthquake in northwest China face extreme cold",
+     "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-15T09:18:09+00:00",
+     "summary": "Temperatures in Gansu fell below freezing, worsening conditions for families displaced by Monday's deadly earthquake in northwest China.",
+     "urgent": false
+    },
+    {
+     "title": "African Union says South Africa’s absence hurts G20 bloc",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/african-union-says-south-africas-absence-hurts-g20-bloc?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-15T07:58:30+00:00",
+     "summary": "The African Union criticized the exclusion of South Africa, a founding member, from the G20 summit, saying it harms the bloc.",
+     "urgent": false
+    },
+    {
+     "title": "Trump-Xi meeting, regulation of AI in focus on final day of G20 summit",
+     "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-15T05:57:44+00:00",
+     "summary": "At the final day of the G20 summit, discussions will focus on AI regulation and energy production as Trump and Xi meet for a private dinner.",
+     "urgent": false
+    },
+    {
+     "title": "India and US sign $500bn trade deal",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-15T04:58:19+00:00",
+     "summary": "The United States and India signed a trade agreement valued at $500 billion, overseen by Donald Trump and Narendra Modi.",
+     "urgent": false
+    },
+    {
+     "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+     "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-14T21:34:00+00:00",
+     "summary": "Indigenous Amazonian leader Raoni Metuktire, aged about 94, died after a lifetime of opposing deforestation and defending Indigenous lands.",
+     "urgent": false
+    },
+    {
+     "title": "India's young traders are betting on quick money, big risks",
+     "url": "https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-14T14:30:00+00:00",
+     "summary": "Young Indian traders are increasingly entering high‑risk derivatives markets, often facing significant losses as they seek quick profits.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "mainstream-media-watch",
+   "name": "Mainstream Media Watch",
+   "emoji": "📰",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Car finance compensation delay fears after key scheme is abandoned",
+     "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T09:37:23+00:00",
+     "summary": "Drivers must now seek compensation from individual lenders after the central car finance compensation scheme was abandoned, raising concerns about delays.",
+     "urgent": false
+    },
+    {
+     "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
+     "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T09:37:25+00:00",
+     "summary": "Baroness Casey's interim independent report warns of severe failures in England's social care system and urges radical reform.",
+     "urgent": false
+    },
+    {
+     "title": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
+     "url": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T05:50:23+00:00",
+     "summary": "BBC political editor Chris Mason highlights a dispute between the current and former UK prime ministers over a two-word phrase concerning the nation's stance on Ukraine.",
+     "urgent": false
+    },
+    {
+     "title": "'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time",
+     "url": "https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-14T18:03:33+00:00",
+     "summary": "Gisèle Pelicot and Joanne Young, introduced by BBC Newsnight in Paris, share their experiences of being drugged and abused by their husbands without their knowledge.",
+     "urgent": false
+    },
+    {
+     "title": "Town's police force resigns after 70-year-old woman tasered in traffic stop",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T00:25:06+00:00",
+     "summary": "A small Oklahoma town faces controversy after a 70‑year‑old woman was pepper‑sprayed and tasered during a traffic stop, prompting the police force to resign.",
+     "urgent": false
+    },
+    {
+     "title": "UK 2030 electric vehicle sales target to be cut by government",
+     "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T09:31:02+00:00",
+     "summary": "The UK government plans to lower its 2030 electric vehicle sales target, maintaining the phase‑out of new petrol and diesel cars by 2030 and requiring all new cars to be zero‑emission by 2035.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ohio-columbus",
+   "name": "Ohio & Columbus",
+   "emoji": "🏙️",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Fairfield County, Ohio community weighs adding a data center",
+     "url": "https://www.nbc4i.com/news/local-news/fairfield-county/fairfield-county-ohio-community-weighs-adding-a-data-center/",
+     "source": "nbc4i.com",
+     "published": "2026-12-14T23:30:00+00:00",
+     "summary": "Violet Township in Fairfield County is considering new zoning overlays to create an Innovation Employment zone that would permit data center development.",
+     "urgent": false
+    },
+    {
+     "title": "This Columbus restaurant was just recognized as one of Ohio's best",
+     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/ohio-restaurant-awards-winners-columbus/",
+     "source": "nbc4i.com",
+     "published": "2026-12-14T13:00:00+00:00",
+     "summary": "A German Village restaurant in Columbus has been named one of Ohio's top restaurants, joining other well‑known local eateries and breweries in statewide recognition.",
+     "urgent": false
+    },
+    {
+     "title": "Campaign launches urging Ohio to sue to block Kroger-Giant Eagle merger",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/campaign-launches-urging-ohio-to-sue-to-block-kroger-giant-eagle-merger/",
+     "source": "nbc4i.com",
+     "published": "2026-12-14T10:30:00+00:00",
+     "summary": "Three economic advocacy groups have launched a campaign urging Ohio’s Attorney General‑elect and Pennsylvania’s Attorney General to sue to block Kroger’s multi‑billion‑dollar acquisition of Giant Eagle.",
+     "urgent": false
+    },
+    {
+     "title": "Sandy Hook anniversary shines light on central Ohio gun violence",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/sandy-hook-anniversary-shines-light-on-central-ohio-gun-violence/",
+     "source": "nbc4i.com",
+     "published": "2026-12-15T04:10:22+00:00",
+     "summary": "The 14th anniversary of the Sandy Hook Elementary School shooting was marked, drawing attention to ongoing gun violence issues in central Ohio.",
+     "urgent": false
+    },
+    {
+     "title": "Reports: OSU to hire Baker as defensive coordinator",
+     "url": "https://www.nbc4i.com/sports/buckeyes/reports-osu-to-hire-baker-as-defensive-coordinator/",
+     "source": "nbc4i.com",
+     "published": "2026-12-15T03:40:57+00:00",
+     "summary": "Reports indicate Ohio State University will hire LSU defensive coordinator Blake Baker to replace Matt Patricia as the Buckeyes’ defensive coordinator.",
+     "urgent": false
+    },
+    {
+     "title": "Columbus approves safety changes to retention ponds",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-approves-safety-changes-to-retention-ponds/",
+     "source": "nbc4i.com",
+     "published": "2026-12-15T00:00:00+00:00",
+     "summary": "Columbus City Council approved new safety regulations for retention ponds after two toddlers died in such ponds.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ethiopia-horn-of-africa",
+   "name": "Ethiopia & Horn of Africa",
+   "emoji": "🇪🇹",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Ethiopian migrants drown crossing Zambia's Zambezi River",
+     "url": "https://www.bbc.co.uk/news/articles/cj3vgql02452o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T09:15:53+00:00",
+     "summary": "Ethiopian migrants drowned while attempting to cross Zambia's Zambezi River; authorities do not know their intended destination, though Zambia lies on a major migration corridor to southern Africa.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "tech-ai-trends",
+   "name": "Tech & AI Trends",
+   "emoji": "💻",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Valvoline Coupons and Promo Codes for December 2026",
+     "url": "https://www.wired.com/story/valvoline-coupons/",
+     "source": "wired.com",
+     "published": "2026-12-15T06:00:00+00:00",
+     "summary": "Valvoline offers December 2026 coupons and promo codes for full synthetic oil changes and other maintenance services.",
+     "urgent": false
+    },
+    {
+     "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It",
+     "url": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/",
+     "source": "wired.com",
+     "published": "2026-12-14T23:36:08+00:00",
+     "summary": "Chipotle abandoned a new clamshell grill design after public backlash, a design previously used by McDonald’s, Chili’s, and other chains.",
+     "urgent": false
+    },
+    {
+     "title": "MultiPail’s Creator Has Big Plans for His Viral Bucket",
+     "url": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/",
+     "source": "wired.com",
+     "published": "2026-12-14T18:03:33+00:00",
+     "summary": "The creator of the viral blue 5‑gallon MultiPail discussed its popularity and future plans in an interview with WIRED.",
+     "urgent": false
+    },
+    {
+     "title": "Mexican Cattle Ranchers Are Using Kalshi to Hedge Against Screwworms",
+     "url": "https://www.wired.com/story/mexican-cattle-ranchers-are-using-kalshi-to-hedge-against-screwworms/",
+     "source": "wired.com",
+     "published": "2026-12-14T17:03:51+00:00",
+     "summary": "Mexican cattle ranchers are using the Kalshi platform to bet on the timing of livestock sales to the U.S. amid a screwworm parasite outbreak.",
+     "urgent": false
+    },
+    {
+     "title": "Google Takes on Meta’s Muse With Gemini Agent",
+     "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+     "source": "wired.com",
+     "published": "2026-12-14T17:01:57+00:00",
+     "summary": "Google introduced Gemini Agent, a free AI that operates in a continuous thread and proactively engages users, signaling a shift from traditional chatbots.",
+     "urgent": false
+    },
+    {
+     "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+     "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+     "source": "wired.com",
+     "published": "2026-12-14T12:00:00+00:00",
+     "summary": "The anti‑Trump AI video account is operated by Forbidden Clothes, a far‑right merch brand that also spreads racist and homophobic content.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-economics",
+   "name": "US Economics",
+   "emoji": "💵",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
+     "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-15T09:34:00+00:00",
+     "summary": "Oracle’s second‑quarter earnings beat expectations, showing rapid execution in building and activating data centers, which could boost sentiment for AI‑related stocks.",
+     "urgent": false
+    },
+    {
+     "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+     "url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-14T21:52:00+00:00",
+     "summary": "U.S. stock indexes, including the S&P 500 and Nasdaq Composite, fell to a critical threshold, signaling a deepening sell‑off with little sign of an immediate rebound.",
+     "urgent": false
+    },
+    {
+     "title": "Trade wars, real wars and the economics of the G20",
+     "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-14T15:44:55+00:00",
+     "summary": "BBC analyst Faisal Islam discusses how trade wars, actual conflicts, and AI risks are shaping the agenda at the G20 summit.",
+     "urgent": false
+    },
+    {
+     "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+     "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+     "source": "cnbc.com",
+     "published": "2026-12-15T08:33:48+00:00",
+     "summary": "Former President Trump highlighted a proposed $500 billion India‑U.S. trade deal as one of the largest ever, though specific details remain limited.",
+     "urgent": false
+    },
+    {
+     "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+     "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+     "source": "cnbc.com",
+     "published": "2026-12-15T08:58:13+00:00",
+     "summary": "The G20 meeting examined the increasingly strained U.S.–China relationship, noting that a trade truce set to expire on Jan. 10 is approaching.",
+     "urgent": false
+    },
+    {
+     "title": "Treasury yields steady as traders brace for wholesale inflation data",
+     "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+     "source": "cnbc.com",
+     "published": "2026-12-15T07:26:04+00:00",
+     "summary": "Treasury yields held steady as markets awaited the upcoming November producer price inflation data.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-foreign-policy",
+   "name": "US Foreign Policy",
+   "emoji": "🦅",
+   "breaking": false,
+   "items": [
+    {
+     "title": "How Corporate America Is Checking Trump’s Foreign Policy",
+     "url": "https://foreignpolicy.com/2026/12/14/trump-putin-russia-corruption-diesel-deal/",
+     "source": "foreignpolicy.com",
+     "published": "2026-12-14T13:06:24+00:00",
+     "summary": "Corporate America is publicly challenging President Trump's foreign policy, asserting that U.S. companies have a clearer view of the nation's adversaries than the White House.",
+     "urgent": false
+    },
+    {
+     "title": "Why even AI's creators don't fully understand it",
+     "url": "https://www.bbc.co.uk/news/videos/cjn50d9k45z2o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-14T17:06:29+00:00",
+     "summary": "Anthropic CEO Dario Amodei admits he does not fully understand how AI models work, and the BBC explains why AI creators often lack insight into their systems' decision processes.",
+     "urgent": false
+    },
+    {
+     "title": "ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training",
+     "url": "https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/",
+     "source": "theintercept.com",
+     "published": "2026-12-14T10:00:00+00:00",
+     "summary": "ICE officials allege that DHS chief Markwayne Mullin gave false sworn testimony to Congress, contradicting his claim that all surge hires had been retrained or removed.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "global-economics",
+   "name": "Global Economics",
+   "emoji": "🌐",
+   "breaking": false,
+   "items": [
+    {
+     "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+     "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-14T12:31:22+00:00",
+     "summary": "BP has agreed to a $3.6 billion deal to sell its North Sea assets, ending a 60‑year presence and prompting renewed debate over the UK’s energy strategy and oil‑gas future.",
+     "urgent": false
+    },
+    {
+     "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+     "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+     "source": "cnbc.com",
+     "published": "2026-12-15T09:41:20+00:00",
+     "summary": "At the G20 summit hosted by Trump, Western leaders confronted Russian President Putin over the Ukraine war, with President Zelenskyy thanking European leaders and urging the U.S. to intensify pressure on Moscow.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "breaking-general-developments",
+   "name": "Breaking & General Developments",
+   "emoji": "🚨",
+   "breaking": true,
+   "items": [
+    {
+     "title": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
+     "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-15T08:34:38+00:00",
+     "summary": "A Qatar Gas Transport LNG carrier was struck by an unidentified object in the Strait of Hormuz; the crew reported no injuries.",
+     "urgent": true
+    },
+    {
+     "title": "Colombia plans to extradite four suspects to US over plot against president",
+     "url": "https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-15T05:14:38+00:00",
+     "summary": "Colombia will extradite four suspects, linked to a rebel group designated as a terrorist organization by the U.S., to the United States over a plot against its president.",
+     "urgent": false
+    },
+    {
+     "title": "‘Our hero’: Sister remembers David Alston, slain in Milwaukee mosque attack",
+     "url": "https://www.aljazeera.com/news/2026/12/15/our-hero-sister-remembers-david-alston-slain-in-milwaukee-mosque-attack?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-15T02:46:39+00:00",
+     "summary": "Sherita Alston reminisces about her brother David Alston, killed in the Milwaukee mosque attack, describing him as an aspiring veterinarian who supported her café dreams.",
+     "urgent": false
+    },
+    {
+     "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+     "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-15T02:22:15+00:00",
+     "summary": "Israel launched strikes in eastern Lebanon, its first under the new Eisenkot government, claiming the attacks were intended to stop weapons production.",
+     "urgent": true
+    }
+   ]
+  }
+ ],
+ "count": 46
+}
