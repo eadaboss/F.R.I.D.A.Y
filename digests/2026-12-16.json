@@ -1,0 +1,430 @@
+{
+ "version": 1,
+ "date": "2026-12-16",
+ "generated": "2026-12-16T00:45:57-05:00",
+ "sections": [
+  {
+   "id": "geopolitics",
+   "name": "Geopolitics",
+   "emoji": "🌍",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+     "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-16T04:49:00+00:00",
+     "summary": "The G20 summit at Trump’s Miami resort concluded with Ukraine’s war dominating talks, while little progress was made on AI regulation, and Trump claimed Putin seeks a deal that Zelensky rejects.",
+     "urgent": false
+    },
+    {
+     "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T21:32:38+00:00",
+     "summary": "Russia and Ukraine carried out the war’s largest prisoner exchange, beginning in Belarus after an agreement reached in Abu Dhabi.",
+     "urgent": false
+    },
+    {
+     "title": "Israel and EU's top diplomats promise to repair strained relations",
+     "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T14:46:47+00:00",
+     "summary": "EU foreign policy chief and Israel’s foreign minister discussed the Gaza war and West Bank settler violence, pledging to mend strained relations.",
+     "urgent": false
+    },
+    {
+     "title": "Venezuela pardons more than 1,000 people detained over political protests",
+     "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T11:21:45+00:00",
+     "summary": "Venezuela issued a pardon freeing over 1,000 detainees, including 141 political prisoners arrested during protest crackdowns.",
+     "urgent": false
+    },
+    {
+     "title": "US star Dionne Warwick, 86, announces retirement from performing",
+     "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T11:08:09+00:00",
+     "summary": "American singer Dionne Warwick, 86, announced her retirement, citing fatigue after a 66‑year performing career.",
+     "urgent": false
+    },
+    {
+     "title": "South Africa's poet laureate Wally Serote dies aged 82",
+     "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T11:19:06+00:00",
+     "summary": "South Africa’s poet laureate Wally Serote died at 82, recognized for his literary awards and anti‑apartheid activism.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "brics-emerging-powers",
+   "name": "BRICS & Emerging Powers",
+   "emoji": "🧱",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+     "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-16T05:09:41+00:00",
+     "summary": "India and the EU are preparing to sign a trade agreement that began negotiations in 2007 but faced multiple disagreements causing delays.",
+     "urgent": false
+    },
+    {
+     "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-16T02:09:22+00:00",
+     "summary": "Russian air strikes on Kyiv killed at least 12 people, including three children, and seriously injured nine others amid a prisoner exchange.",
+     "urgent": false
+    },
+    {
+     "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-16T01:35:40+00:00",
+     "summary": "President Donald Trump concluded the G20 summit by accusing Ukraine of obstructing peace efforts with Russia and discussed China’s AI developments.",
+     "urgent": false
+    },
+    {
+     "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+     "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-15T23:24:19+00:00",
+     "summary": "The final day of G20 talks in Miami highlighted Ukraine, artificial intelligence, and energy security despite Ukraine’s exclusion from the two‑day summit.",
+     "urgent": false
+    },
+    {
+     "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+     "url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-15T22:40:47+00:00",
+     "summary": "Kazakhstan, Uzbekistan and Turkey have joined the US‑backed TRIPP trade corridor, which aims to route commerce between Asia and Europe while bypassing Russia and Iran.",
+     "urgent": false
+    },
+    {
+     "title": "India-EU trade deal: The real test begins for Indian firms",
+     "url": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-15T13:22:00+00:00",
+     "summary": "Prime Minister Narendra Modi is set to sign a historic India‑EU trade deal that could reshape business relations, though Indian firms must now capitalize on the opportunity.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "mainstream-media-watch",
+   "name": "Mainstream Media Watch",
+   "emoji": "📰",
+   "breaking": false,
+   "items": [
+    {
+     "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+     "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T22:00:03+00:00",
+     "summary": "West Ham co-owner David Sullivan is accused by twelve women of sexual abuse and predatory behaviour, allegations he denies.",
+     "urgent": false
+    },
+    {
+     "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+     "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T22:17:57+00:00",
+     "summary": "The UK government has opened an inquiry after The Times reported a leaked memo from the US ambassador to Prime Minister Andy Burnham concerning Trump.",
+     "urgent": false
+    },
+    {
+     "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+     "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T18:22:58+00:00",
+     "summary": "Former President Trump will be deposed under oath in a BBC defamation lawsuit starting 19 January after lawyers reached an agreement.",
+     "urgent": false
+    },
+    {
+     "title": "US immigration agent charged with murder over Alex Pretti shooting",
+     "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-16T00:07:01+00:00",
+     "summary": "Border Patrol agent Jesus Ochoa has been charged with two counts of murder for the shooting death of US citizen Alex Pretti, an incident that sparked nationwide protests.",
+     "urgent": false
+    },
+    {
+     "title": "Tesco plans grocery deliveries by drone",
+     "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-16T00:16:03+00:00",
+     "summary": "Tesco is testing drone deliveries for groceries, and approval of the trial could advance broader drone delivery use.",
+     "urgent": false
+    },
+    {
+     "title": "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
+     "url": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T22:01:19+00:00",
+     "summary": "Harry and Meghan released a Christmas card featuring their children Archie and Lilibet, photographed by Chris Allerton at their new UK home.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ohio-columbus",
+   "name": "Ohio & Columbus",
+   "emoji": "🏙️",
+   "breaking": false,
+   "items": [
+    {
+     "title": "DeWine signs Charlie Kirk Act, bill critics label a 'drag ban' into law",
+     "url": "https://www.nbc4i.com/news/politics/dewine-signs-charlie-kirk-act-bill-critics-label-a-drag-ban-into-law/",
+     "source": "nbc4i.com",
+     "published": "2026-12-15T22:31:03+00:00",
+     "summary": "Governor Mike DeWine signed the \"Charlie Kirk\" act and a bill criticized as a drag ban into law in Ohio.",
+     "urgent": false
+    },
+    {
+     "title": "Columbus schools closes buildings, cuts transportation to cover $50 million budget deficit",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-schools-closes-buildings-cuts-transportation-to-cover-50-million-budget-deficit/",
+     "source": "nbc4i.com",
+     "published": "2026-12-16T04:12:28+00:00",
+     "summary": "Columbus City Schools approved budget cuts to eliminate $50 million, including closing 10 schools and reducing transportation services.",
+     "urgent": false
+    },
+    {
+     "title": "After fire, Columbus community center set to reopen two years later",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/after-fire-columbus-community-center-set-to-reopen-two-years-later/",
+     "source": "nbc4i.com",
+     "published": "2026-12-16T02:00:00+00:00",
+     "summary": "The Bridge at Beatty Center, a Columbus community recreation facility closed after an August fire, is set to reopen after more than two years with renovations.",
+     "urgent": false
+    },
+    {
+     "title": "Worthington City Schools working to restore Wi-Fi after network disruption",
+     "url": "https://www.nbc4i.com/news/local-news/worthington/worthington-city-schools-working-to-restore-wi-fi-after-network-disruption/",
+     "source": "nbc4i.com",
+     "published": "2026-12-16T00:30:00+00:00",
+     "summary": "Worthington City Schools are working to restore Wi‑Fi after a network disruption triggered by suspicious activity detected on Dec. 10.",
+     "urgent": false
+    },
+    {
+     "title": "Ohio food banks benefit from $1 billion donation from MacKenzie Scott",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/ohio-food-banks-benefit-from-1-billion-donation-from-mackenzie-scott/",
+     "source": "nbc4i.com",
+     "published": "2026-12-16T00:00:00+00:00",
+     "summary": "Ohio food banks will receive portions of a $1 billion donation from philanthropist MacKenzie Scott.",
+     "urgent": false
+    },
+    {
+     "title": "Ohio lawmakers make final push for data center legislation",
+     "url": "https://www.nbc4i.com/news/politics/ohio-lawmakers-make-final-push-for-data-center-legislation/",
+     "source": "nbc4i.com",
+     "published": "2026-12-15T23:30:00+00:00",
+     "summary": "Ohio legislators are making a final effort to pass data center legislation before the year ends.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ethiopia-horn-of-africa",
+   "name": "Ethiopia & Horn of Africa",
+   "emoji": "🇪🇹",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Drone strike on health center in North Wollo kills six, wounds seven",
+     "url": "https://www.ethiopiaobserver.com/2026/12/15/drone-strike-on-health-center-in-north-wollo-kills-six-wounds-seven/",
+     "source": "ethiopiaobserver.com",
+     "published": "2026-12-15T11:23:57+00:00",
+     "summary": "A drone strike on Girana Health Center in Harbu Woreda, North Wollo Zone, killed six civilians and wounded seven; the reason for targeting the clinic is unclear.",
+     "urgent": false
+    },
+    {
+     "title": "Ethiopian migrants drown crossing Zambia's Zambezi River",
+     "url": "https://www.bbc.co.uk/news/articles/cj3vgql02452o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T11:37:02+00:00",
+     "summary": "A group of Ethiopian migrants drowned while attempting to cross Zambia's Zambezi River, with their intended destination unknown as Zambia lies on a major migration route to southern Africa.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "tech-ai-trends",
+   "name": "Tech & AI Trends",
+   "emoji": "💻",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
+     "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
+     "source": "wired.com",
+     "published": "2026-12-15T20:01:22+00:00",
+     "summary": "Science Corp. is developing a brain implant that combines living neural cells with electronics to treat Parkinson's disease.",
+     "urgent": false
+    },
+    {
+     "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+     "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
+     "source": "wired.com",
+     "published": "2026-12-15T16:42:22+00:00",
+     "summary": "A review of over 30 models identified the top 3-in-1 Apple charging stations that simultaneously charge iPhone, Apple Watch, and AirPods.",
+     "urgent": false
+    },
+    {
+     "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
+     "url": "https://www.wired.com/story/science-corp-living-brain-implant/",
+     "source": "wired.com",
+     "published": "2026-12-15T16:00:00+00:00",
+     "summary": "Google's Nano Banana 3 AI model enables users to edit selfies, including removing clothing, without typing any prompts.",
+     "urgent": false
+    },
+    {
+     "title": "The Best 3-in-1 Apple Charging Stations After Testing 30+ Models",
+     "url": "https://www.wired.com/gallery/best-apple-3-in-1-wireless-chargers/",
+     "source": "wired.com",
+     "published": "2026-12-15T10:15:00+00:00",
+     "summary": "I tried all the top models to find the best 3-in-1 Apple charging stations, pads, and more. Keep your iPhone, Apple Watch, and AirPods topped up with these WIRED-tested docking systems.",
+     "urgent": false
+    },
+    {
+     "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+     "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+     "source": "wired.com",
+     "published": "2026-12-15T10:00:00+00:00",
+     "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+     "urgent": false
+    },
+    {
+     "title": "Valvoline Coupons and Promo Codes for December 2026",
+     "url": "https://www.wired.com/story/valvoline-coupons/",
+     "source": "wired.com",
+     "published": "2026-12-15T06:00:00+00:00",
+     "summary": "We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-economics",
+   "name": "US Economics",
+   "emoji": "💵",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+     "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T08:44:20+00:00",
+     "summary": "Regular earnings grew 3.4% in the three months to October, marking the first time pay growth failed to exceed price increases in over three years after adjusting for inflation.",
+     "urgent": false
+    },
+    {
+     "title": "US signs trade deals with Vietnam and India at G20",
+     "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-15T04:05:57+00:00",
+     "summary": "The United States signed trade agreements with Vietnam and India at the G20, which President Trump said will lower tariffs on U.S. exports and benefit agriculture, defense, and aerospace sectors.",
+     "urgent": false
+    },
+    {
+     "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+     "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+     "source": "cnbc.com",
+     "published": "2026-12-16T02:54:29+00:00",
+     "summary": "President Trump claimed he discussed allegations against Nvidia CEO Jensen Huang with Chinese President Xi Jinping, stating the controversy is harming the U.S. economy.",
+     "urgent": false
+    },
+    {
+     "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+     "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+     "source": "cnbc.com",
+     "published": "2026-12-16T01:16:48+00:00",
+     "summary": "A Border Patrol agent has been charged with the murder of Alex Pretti in Minneapolis, a shooting that occurred during the Trump administration's immigration enforcement surge in Minnesota.",
+     "urgent": false
+    },
+    {
+     "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+     "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+     "source": "cnbc.com",
+     "published": "2026-12-15T12:45:08+00:00",
+     "summary": "The Reserve Bank of Australia sold nearly half of its gold reserves, its first gold divestment in almost 30 years, as a strong U.S. dollar impacted its holdings.",
+     "urgent": false
+    },
+    {
+     "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+     "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+     "source": "cnbc.com",
+     "published": "2026-12-15T20:34:26+00:00",
+     "summary": "New York Fed President John Williams indicated that further rate hikes are likely, citing confidence that inflation will keep falling but noting the need to continue tightening, and mentioned AI's impact.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-foreign-policy",
+   "name": "US Foreign Policy",
+   "emoji": "🦅",
+   "breaking": false,
+   "items": []
+  },
+  {
+   "id": "global-economics",
+   "name": "Global Economics",
+   "emoji": "🌐",
+   "breaking": false,
+   "items": []
+  },
+  {
+   "id": "breaking-general-developments",
+   "name": "Breaking & General Developments",
+   "emoji": "🚨",
+   "breaking": true,
+   "items": [
+    {
+     "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+     "url": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-16T04:44:00+00:00",
+     "summary": "Police seek extradition of an unnamed suspect arrested abroad, facing 29 manslaughter charges linked to the 2010 New Zealand mine disaster.",
+     "urgent": true
+    },
+    {
+     "title": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
+     "url": "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-16T03:06:25+00:00",
+     "summary": "Muslim Congresswoman Ilhan Omar says the Milwaukee mosque shooter sent her death threats, prompting US lawmakers to condemn colleagues' Islamophobic remarks.",
+     "urgent": false
+    },
+    {
+     "title": "Barcelona team bus attacked by Zaragoza fans",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/barcelona-team-bus-attacked-by-zaragoza-fans?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-16T02:37:15+00:00",
+     "summary": "Real Zaragoza fans threw bottles and cans at FC Barcelona’s team bus ahead of a Copa del Rey match in Spain.",
+     "urgent": false
+    },
+    {
+     "title": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
+     "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-16T01:56:16+00:00",
+     "summary": "Separatists attacked a highway in Pakistan’s Balochistan, killing 10 civilians, two weeks after an assault on a major mining project.",
+     "urgent": true
+    },
+    {
+     "title": "Serbia deals with aftermath of Baric disaster in a power vacuum",
+     "url": "https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-15T13:59:00+00:00",
+     "summary": "A deadly blast in Baric exposed Serbia’s defense‑industry vulnerabilities and left the nation in a power vacuum as new leaders await office.",
+     "urgent": true
+    }
+   ]
+  }
+ ],
+ "count": 43
+}
