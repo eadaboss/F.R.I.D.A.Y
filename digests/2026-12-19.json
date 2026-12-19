@@ -1,0 +1,446 @@
+{
+ "version": 1,
+ "date": "2026-12-19",
+ "generated": "2026-12-19T11:47:50-05:00",
+ "sections": [
+  {
+   "id": "geopolitics",
+   "name": "Geopolitics",
+   "emoji": "🌍",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-19T16:20:25+00:00",
+     "summary": "Romania alleges Russia attacked three cargo ships in its waters, raising concerns across Europe about Russian actions against Ukraine supporters.",
+     "urgent": false
+    },
+    {
+     "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+     "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-19T03:10:23+00:00",
+     "summary": "Japan approved a major defence spending increase, citing China as its greatest strategic challenge, prompting Beijing to accuse Tokyo of threatening regional peace.",
+     "urgent": false
+    },
+    {
+     "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+     "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-18T17:33:00+00:00",
+     "summary": "Germany urged the creation of safe sea routes, with Foreign Minister Johann Wadephul convening an eight‑nation summit to address navigation disruptions in the Black Sea, Strait of Hormuz, and Bab el‑Mandeb.",
+     "urgent": false
+    },
+    {
+     "title": "China warns Japan to 'stop crossing the line' on Taiwan",
+     "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-18T14:51:00+00:00",
+     "summary": "China warned Japan to stop crossing the line on Taiwan after Japanese PM Sanae Takaichi warned of a Chinese attack, amid a new Japan‑Taiwan trade deal that heightens tensions.",
+     "urgent": false
+    },
+    {
+     "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+     "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-19T13:33:31+00:00",
+     "summary": "Israel is accused of funding five Palestinian armed groups with money, intelligence, equipment, and drones to combat Hamas, raising war‑crime allegations.",
+     "urgent": false
+    },
+    {
+     "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
+     "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-19T13:26:57+00:00",
+     "summary": "France deployed 70,000 police officers nationwide as the Interior Ministry banned protests in major cities following October 17 clashes and looting.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "brics-emerging-powers",
+   "name": "BRICS & Emerging Powers",
+   "emoji": "🧱",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-19T14:07:34+00:00",
+     "summary": "A Russian strike in Zaporizhzhia resulted in the death of a child.",
+     "urgent": false
+    },
+    {
+     "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
+     "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-19T13:21:25+00:00",
+     "summary": "Russian attacks on Zaporizhzhia killed one person and injured three, while Ukrainian drone strikes hit Russia's Rostov region and damaged power lines.",
+     "urgent": false
+    },
+    {
+     "title": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
+     "url": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-19T12:58:43+00:00",
+     "summary": "Coach Ponting said Jansen's decision to quit the IPL left Punjab Kings \"in the lurch\" after the South African player withdrew despite being retained.",
+     "urgent": false
+    },
+    {
+     "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
+     "url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-19T11:55:53+00:00",
+     "summary": "Mourinho dismissed rumors that Endrick would leave Real Madrid, noting the Brazilian's concerns about playing time.",
+     "urgent": false
+    },
+    {
+     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-19T05:13:33+00:00",
+     "summary": "Ukraine struck a bridge to Crimea; Russia temporarily halted train services, but the damage extent remains unclear.",
+     "urgent": false
+    },
+    {
+     "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-19T12:37:58+00:00",
+     "summary": "The distributor of \"Dune\" apologized after a costume designer's remarks, following the cancellation of the film's China premiere and removal of advance screenings in several cities.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "mainstream-media-watch",
+   "name": "Mainstream Media Watch",
+   "emoji": "📰",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+     "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-19T14:49:15+00:00",
+     "summary": "Labour peer Lord Chris Smith denies allegations of inappropriate staff‑student relationships after a university investigation.",
+     "urgent": false
+    },
+    {
+     "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+     "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-19T16:21:38+00:00",
+     "summary": "A 44‑year‑old woman remains in hospital with life‑threatening injuries after a ride accident at Glasgow's Irn‑Bru Carnival, described as “like watching a car crash”.",
+     "urgent": false
+    },
+    {
+     "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+     "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-19T10:21:20+00:00",
+     "summary": "Sir Ranulph Fiennes's stepson told the BBC that many people are desperate to see him after a court ruling and expects any reunion to be emotionally overwhelming.",
+     "urgent": false
+    },
+    {
+     "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+     "url": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-19T13:17:05+00:00",
+     "summary": "Naga Munchetty, after 17 years on BBC Breakfast, held back tears and paid tribute to co‑presenter Charlie Stayt in her final broadcast.",
+     "urgent": false
+    },
+    {
+     "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
+     "url": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-19T00:00:00+00:00",
+     "summary": "A guide to 2026’s best albums and songs highlights artists such as Olivia Rodrigo, Boards of Canada, Phoebe Bridgers and Fontaines D.C.",
+     "urgent": false
+    },
+    {
+     "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
+     "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-19T05:57:02+00:00",
+     "summary": "103‑year‑old Paola Del Din told the BBC she smuggled secrets past the Nazis during WWII and warns that the lessons of the war are being forgotten.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ohio-columbus",
+   "name": "Ohio & Columbus",
+   "emoji": "🏙️",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Gov. DeWine reflects on Republican Party and Ohio's future",
+     "url": "https://www.nbc4i.com/news/politics/gov-dewine-reflects-on-republican-party-and-ohios-future/",
+     "source": "nbc4i.com",
+     "published": "2026-12-19T12:30:00+00:00",
+     "summary": "Gov. Mike DeWine, after five decades in public service, is counting down to his final day in office as Ohio governor.",
+     "urgent": false
+    },
+    {
+     "title": "Columbus man tied to dog shootings after gun found during crash investigation",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-man-tied-to-dog-shootings-after-gun-found-during-crash-investigation/",
+     "source": "nbc4i.com",
+     "published": "2026-12-19T14:00:00+00:00",
+     "summary": "A Columbus man was arrested weeks after two dogs were allegedly shot, claiming self‑defense after a gun was found during a crash investigation.",
+     "urgent": false
+    },
+    {
+     "title": "Ohio man sentenced for trafficking methamphetamine, steroids and Adderall",
+     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/ohio-man-sentenced-for-trafficking-methamphetamine-steroids-and-adderall/",
+     "source": "nbc4i.com",
+     "published": "2026-12-19T13:00:00+00:00",
+     "summary": "A Logan County man received a sentence of over eight years for trafficking more than 500 g of methamphetamine, steroids and Adderall with his wife.",
+     "urgent": false
+    },
+    {
+     "title": "Greek restaurant in Hilliard closes after 11 years as owner faces health problems",
+     "url": "https://www.nbc4i.com/news/local-news/hilliard/greek-restaurant-in-hilliard-closes-after-11-years-as-owner-faces-health-problems/",
+     "source": "nbc4i.com",
+     "published": "2026-12-19T12:00:00+00:00",
+     "summary": "Crazzy Greek II, a Greek restaurant in Hilliard, closed permanently after 11 years because owner Bishoy Botros faced health problems.",
+     "urgent": false
+    },
+    {
+     "title": "Lawsuit seeks to stop fracking in Ohio's only national forest",
+     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/lawsuit-seeks-to-stop-fracking-in-ohios-only-national-forest/",
+     "source": "nbc4i.com",
+     "published": "2026-12-19T11:30:00+00:00",
+     "summary": "Environmental groups have sued the Bureau of Land Management, alleging the agency illegally approved fracking on 2,777 acres of Wayne National Forest.",
+     "urgent": false
+    },
+    {
+     "title": "Three hospitalized in northeast Columbus apartment fire",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/three-hospitalized-in-northeast-columbus-apartment-fire/",
+     "source": "nbc4i.com",
+     "published": "2026-12-19T11:18:58+00:00",
+     "summary": "Three people, including a Columbus police officer, were hospitalized after a fire broke out in a three‑story apartment building on Northtowne Boulevard.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ethiopia-horn-of-africa",
+   "name": "Ethiopia & Horn of Africa",
+   "emoji": "🇪🇹",
+   "breaking": false,
+   "items": []
+  },
+  {
+   "id": "tech-ai-trends",
+   "name": "Tech & AI Trends",
+   "emoji": "💻",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Best AT&T Plan (2026): From Value to Elite",
+     "url": "https://www.wired.com/story/best-atandt-plan/",
+     "source": "wired.com",
+     "published": "2026-12-19T11:30:00+00:00",
+     "summary": "The article outlines AT&T's 2026 plan lineup, comparing options and recommending the best choices for various user needs.",
+     "urgent": false
+    },
+    {
+     "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+     "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+     "source": "wired.com",
+     "published": "2026-12-19T11:00:00+00:00",
+     "summary": "It discusses how Frank Herbert's Dune series bans thinking machines and suggests modern society consider similar restrictions on AI weapons.",
+     "urgent": false
+    },
+    {
+     "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
+     "url": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
+     "source": "wired.com",
+     "published": "2026-12-19T10:00:00+00:00",
+     "summary": "A 20-year cosmological survey revealed results that conflict with the prevailing central theory, prompting expert debate about missing elements.",
+     "urgent": false
+    },
+    {
+     "title": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
+     "url": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/",
+     "source": "wired.com",
+     "published": "2026-12-19T10:00:00+00:00",
+     "summary": "The author recounts three months using Strutt’s smart wheelchair after a broken leg, highlighting real-world accessibility experiences.",
+     "urgent": false
+    },
+    {
+     "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+     "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+     "source": "wired.com",
+     "published": "2026-12-18T16:00:00+00:00",
+     "summary": "The piece reports a US proposal to mandate a kill switch that would disable AI chips in prohibited regions, a plan criticized by security experts and Nvidia.",
+     "urgent": false
+    },
+    {
+     "title": "Trump aims to cement lax methane rules for oil and gas",
+     "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+     "source": "arstechnica.com",
+     "published": "2026-12-19T12:15:32+00:00",
+     "summary": "It notes the Trump administration's effort to solidify relaxed methane regulations for oil and gas, aiming to end ongoing emissions disputes.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-economics",
+   "name": "US Economics",
+   "emoji": "💵",
+   "breaking": false,
+   "items": [
+    {
+     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+     "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-19T15:00:00+00:00",
+     "summary": "A retiree who amassed $5 million by age 45 and has no debt says they can only justify spending on business‑class travel, citing difficulty understanding other expenditures.",
+     "urgent": false
+    },
+    {
+     "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+     "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-19T14:00:00+00:00",
+     "summary": "The economy faces high inflation, rising interest rates, and AI‑related anxiety, which together create obstacles to growth as the new year approaches.",
+     "urgent": false
+    },
+    {
+     "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+     "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-19T13:31:00+00:00",
+     "summary": "A bond‑market indicator shows credit spreads remain wider than needed, suggesting further downside risk for the S&P 500.",
+     "urgent": false
+    },
+    {
+     "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
+     "url": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-19T13:20:00+00:00",
+     "summary": "The ‘chipdollar’ theory links recent U.S. dollar strength to AI and semiconductor commerce rather than oil, but analysts identify a critical flaw in the argument.",
+     "urgent": false
+    },
+    {
+     "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+     "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+     "source": "cnbc.com",
+     "published": "2026-12-19T12:00:01+00:00",
+     "summary": "Analysts say Disney’s ‘One Disney’ strategy, highlighted by the ‘Avengers: Doomsday’ release, relies on franchise‑driven revenue and engagement, though content remains the core driver.",
+     "urgent": false
+    },
+    {
+     "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+     "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+     "source": "cnbc.com",
+     "published": "2026-12-19T04:28:46+00:00",
+     "summary": "U.S. soldier Gannon Ken Van Dyke was convicted of wire fraud related to Polymarket bets tied to a Maduro raid, after being acquitted of four other trade‑related charges.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-foreign-policy",
+   "name": "US Foreign Policy",
+   "emoji": "🦅",
+   "breaking": false,
+   "items": [
+    {
+     "title": "How Sonia Gandhi Chose India",
+     "url": "https://foreignpolicy.com/2026/12/18/sonia-gandhi-memoir-india-congress-party-politics-belonging/",
+     "source": "foreignpolicy.com",
+     "published": "2026-12-18T19:00:51+00:00",
+     "summary": "Sonia Gandhi's memoir examines her Italian origins and the politics of belonging within India's Congress party.",
+     "urgent": false
+    },
+    {
+     "title": "What Is the Future of GOP Foreign Policy?",
+     "url": "https://foreignpolicy.com/2026/12/18/trump-vance-rubio-iran-republican-future/",
+     "source": "foreignpolicy.com",
+     "published": "2026-12-18T17:28:45+00:00",
+     "summary": "The article discusses how the next Republican president will shape the future direction of U.S. foreign policy.",
+     "urgent": false
+    },
+    {
+     "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-18T16:43:38+00:00",
+     "summary": "Trump claimed he has nothing to hide after Congress overrode his veto of a bill concerning Epstein files, arguing the legislation threatened victims' privacy and exposed officials to legal attacks.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "global-economics",
+   "name": "Global Economics",
+   "emoji": "🌐",
+   "breaking": false,
+   "items": []
+  },
+  {
+   "id": "breaking-general-developments",
+   "name": "Breaking & General Developments",
+   "emoji": "🚨",
+   "breaking": true,
+   "items": [
+    {
+     "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-19T16:46:55+00:00",
+     "summary": "Protesters gathered outside Israel's London embassy to oppose the country's amended death penalty law for Palestinian prisoners.",
+     "urgent": false
+    },
+    {
+     "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+     "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-19T15:45:05+00:00",
+     "summary": "An Israeli strike in southern Lebanon killed two people as UN peacekeepers prepare to withdraw from the occupied area.",
+     "urgent": true
+    },
+    {
+     "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+     "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-19T12:27:30+00:00",
+     "summary": "Nepal's foreign minister, on a visit to Damascus and Tel Aviv, demanded accountability for the killing of four Nepali peacekeepers in an Israeli strike.",
+     "urgent": true
+    },
+    {
+     "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-19T11:20:58+00:00",
+     "summary": "Al Jazeera reviews UNIFIL's 48-year history in Lebanon as the mission prepares to withdraw, highlighting its deadliest attacks.",
+     "urgent": false
+    },
+    {
+     "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+     "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-19T10:35:14+00:00",
+     "summary": "An Israeli air attack in central Gaza killed a mother and her teenage daughter amid worsening humanitarian conditions.",
+     "urgent": true
+    },
+    {
+     "title": "Powerful floods leave 11 dead and more missing in Ecuador",
+     "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-19T10:17:20+00:00",
+     "summary": "Intense flooding linked to El Niño storms in western Ecuador's San Vicente and Manta towns left 11 dead and many missing.",
+     "urgent": false
+    }
+   ]
+  }
+ ],
+ "count": 45
+}
