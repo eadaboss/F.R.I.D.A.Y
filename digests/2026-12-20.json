@@ -1,0 +1,430 @@
+{
+ "version": 1,
+ "date": "2026-12-20",
+ "generated": "2026-12-20T12:04:09-05:00",
+ "sections": [
+  {
+   "id": "geopolitics",
+   "name": "Geopolitics",
+   "emoji": "🌍",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-20T15:59:49+00:00",
+     "summary": "Hezbollah supporters staged a mass protest in central Beirut, marking the worst confrontation with the Lebanese state in nearly two decades.",
+     "urgent": false
+    },
+    {
+     "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-20T11:14:22+00:00",
+     "summary": "Israeli Prime Minister Gadi Eisenkot declared the government will not surrender as protests in Tel Aviv turned violent after calls from former Prime Minister Benjamin Netanyahu.",
+     "urgent": false
+    },
+    {
+     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-19T17:22:40+00:00",
+     "summary": "Romania accused Russia of attacking three cargo ships in NATO-member waters, heightening European concerns over Russian actions against Ukraine supporters.",
+     "urgent": false
+    },
+    {
+     "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+     "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-20T00:16:54+00:00",
+     "summary": "Thousands gathered in Tel Aviv after ousted Prime Minister Benjamin Netanyahu urged nationwide protests to topple newly elected leader Gadi Eisenkot.",
+     "urgent": false
+    },
+    {
+     "title": "Sudan war still world's largest humanitarian crisis",
+     "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-19T16:49:00+00:00",
+     "summary": "The war in Sudan remains the world’s largest humanitarian crisis, with peace prospects dim and foreign actors deepening the conflict by backing opposing sides.",
+     "urgent": false
+    },
+    {
+     "title": "Fourth baby dies from severe cold in Gaza",
+     "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-20T16:02:09+00:00",
+     "summary": "A fourth infant died from severe cold in Gaza, as NGOs blame Israel’s blockage of humanitarian aid for endangering children and families.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "brics-emerging-powers",
+   "name": "BRICS & Emerging Powers",
+   "emoji": "🧱",
+   "breaking": false,
+   "items": [
+    {
+     "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+     "url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-20T15:38:12+00:00",
+     "summary": "England defeated South Africa by 218 runs in the first Test, with Gus Atkinson taking 4-51 on day four.",
+     "urgent": false
+    },
+    {
+     "title": "Fire kills furniture factory workers in India",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-20T14:04:24+00:00",
+     "summary": "A fire at a furniture factory in India resulted in multiple worker deaths.",
+     "urgent": false
+    },
+    {
+     "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+     "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-20T13:05:44+00:00",
+     "summary": "Russian attacks in Zaporizhzhia killed four people, and Ukraine launched another strike on the Crimea bridge, while Zelenskyy reported strikes in seven regions including Nikopol's railway.",
+     "urgent": false
+    },
+    {
+     "title": "India cricket board says funds recovered after bank cyberattack",
+     "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-20T13:01:20+00:00",
+     "summary": "The Board of Control for Cricket in India announced that 39.2 million rupees were recovered after a cyberattack on the Bank of Maharashtra.",
+     "urgent": false
+    },
+    {
+     "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+     "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-19T20:47:00+00:00",
+     "summary": "Despite power outages and harsh winter, Ukrainians are celebrating Christmas, seeking hope and community amid ongoing Russian bombardment.",
+     "urgent": false
+    },
+    {
+     "title": "Serbia seeks international help to investigate factory explosion",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-20T02:00:53+00:00",
+     "summary": "Serbia is requesting international assistance to investigate a factory explosion that killed 16 people, with speculation that Russian spies may be involved.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "mainstream-media-watch",
+   "name": "Mainstream Media Watch",
+   "emoji": "📰",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Briefings against King over Lords plan must stop, says No 10",
+     "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-20T16:20:24+00:00",
+     "summary": "The Conservatives demanded an investigation after an unnamed government source criticized the monarch, prompting No 10 to say briefings against the King over the Lords plan must stop.",
+     "urgent": false
+    },
+    {
+     "title": "William drags Christmas tree as family laugh in festive photos",
+     "url": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-20T13:33:23+00:00",
+     "summary": "Prince William is shown dragging a Christmas tree while his family laughs in one of six festive photos taken as they prepare for the holidays.",
+     "urgent": false
+    },
+    {
+     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-20T15:50:30+00:00",
+     "summary": "Ukraine reports that fresh strikes on Putin's Crimean Bridge have halted rail traffic, with services suspended while officials inspect the structure for damage.",
+     "urgent": false
+    },
+    {
+     "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
+     "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-20T15:29:13+00:00",
+     "summary": "Vice‑president Vance rebuked a heckler after being booed during a speech at AmericaFest, an event organized by Turning Point USA, whose former leader Charlie Kirk was killed in 2025.",
+     "urgent": false
+    },
+    {
+     "title": "Snow is on the way - but will it last until Christmas?",
+     "url": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-20T13:34:53+00:00",
+     "summary": "Meteorologists forecast wintry conditions to begin early next week but expect milder air to arrive before Christmas, raising doubts about a lasting snow cover.",
+     "urgent": false
+    },
+    {
+     "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+     "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-20T13:11:23+00:00",
+     "summary": "The Maldives released documents dating to the 16th century that it says demonstrate a historic claim to the Chagos Islands.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ohio-columbus",
+   "name": "Ohio & Columbus",
+   "emoji": "🏙️",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Columbus area home sales hit 11-year low",
+     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/columbus-area-home-sales-hit-11-year-low/",
+     "source": "nbc4i.com",
+     "published": "2026-12-20T11:30:00+00:00",
+     "summary": "Ohio home sales fell to their lowest level in November in 11 years, marking a slowdown in the Columbus area market.",
+     "urgent": false
+    },
+    {
+     "title": "Sunday Briefing: General Assembly wraps; Brown returns to Senate",
+     "url": "https://www.nbc4i.com/news/sunday-briefing/sunday-briefing-general-assembly-wraps-brown-returns-to-senate/",
+     "source": "nbc4i.com",
+     "published": "2026-12-20T15:00:00+00:00",
+     "summary": "Senator Brown, after losing a race, returned to the Ohio Senate and discussed bipartisan plans with Sen. Bernie Moreno.",
+     "urgent": false
+    },
+    {
+     "title": "Six-time convicted felon guilty on federal robbery charges in Columbus area",
+     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/six-time-convicted-felon-guilty-on-federal-robbery-charges-in-columbus-area/",
+     "source": "nbc4i.com",
+     "published": "2026-12-20T14:00:00+00:00",
+     "summary": "A man accused of five armed robberies over six days in January was convicted on 14 federal felony robbery charges in the Columbus area.",
+     "urgent": false
+    },
+    {
+     "title": "Columbus man who engaged in deadly car theft, police shootout sentenced",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-man-who-engaged-in-deadly-car-theft-police-shootout-sentenced-separately/",
+     "source": "nbc4i.com",
+     "published": "2026-12-20T13:00:00+00:00",
+     "summary": "A Columbus man who killed a driver during a vehicle theft and later engaged in a police shootout pleaded guilty to reduced charges and was sentenced.",
+     "urgent": false
+    },
+    {
+     "title": "Vegetarian Indian restaurant to open first Ohio location at Polaris Fashion Place",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/vegetarian-indian-restaurant-to-open-first-ohio-location-at-polaris-fashion-place/",
+     "source": "nbc4i.com",
+     "published": "2026-12-20T12:00:00+00:00",
+     "summary": "A vegetarian Indian restaurant praised by The New York Times will open its first Ohio location at Polaris Fashion Place.",
+     "urgent": false
+    },
+    {
+     "title": "More than 500,000 Columbus airport travelers expected this holiday travel season",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/more-than-500000-airport-travelers-expected-this-holiday-travel-season/",
+     "source": "nbc4i.com",
+     "published": "2026-12-20T04:10:00+00:00",
+     "summary": "More than 500,000 travelers are expected to pass through John Glenn Columbus International Airport during the holiday travel season, causing some delays.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ethiopia-horn-of-africa",
+   "name": "Ethiopia & Horn of Africa",
+   "emoji": "🇪🇹",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+     "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-20T12:33:11+00:00",
+     "summary": "A drone strike on a displacement camp football field in Nyala killed 13 civilians, with Emergency Lawyers attributing the attack to Sudan’s army.",
+     "urgent": false
+    },
+    {
+     "title": "Sudan war still world's largest humanitarian crisis",
+     "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-africa-8291-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-19T16:49:00+00:00",
+     "summary": "The war in Sudan remains the world’s largest humanitarian crisis, with no peace prospects and foreign actors worsening the situation.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "tech-ai-trends",
+   "name": "Tech & AI Trends",
+   "emoji": "💻",
+   "breaking": false,
+   "items": [
+    {
+     "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+     "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
+     "source": "wired.com",
+     "published": "2026-12-20T12:00:00+00:00",
+     "summary": "Rolling Square’s Await camera captures grainy, screen‑free photos and includes built‑in printing automation, offering an alternative to AI‑enhanced smartphone images.",
+     "urgent": false
+    },
+    {
+     "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+     "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+     "source": "wired.com",
+     "published": "2026-12-20T10:30:00+00:00",
+     "summary": "OpenAI’s Skydive desktop agent performed tasks like playing Candy Crush, responding to TikTok DMs, and negotiating a discount on Doc Martens, demonstrating rapid, multitasking capability on an iPhone.",
+     "urgent": false
+    },
+    {
+     "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+     "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+     "source": "arstechnica.com",
+     "published": "2026-12-20T12:05:36+00:00",
+     "summary": "June 2026 saw global average surface air temperature exceed 2 °C above normal for a month, contributing to extreme heat and storm activity, with El Niño identified as only part of the cause.",
+     "urgent": false
+    },
+    {
+     "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+     "source": "theverge.com",
+     "published": "2026-12-20T11:59:15+00:00",
+     "summary": "OpenAI claims to have solved a Millennium Prize problem, a long‑standing open mathematics challenge, marking another high‑profile AI breakthrough if the result is verified.",
+     "urgent": false
+    },
+    {
+     "title": "A 'Dirty' 8-year-old Linux Bug Just Got a Working Root Exploit",
+     "url": "https://linux.slashdot.org/story/26/12/20/0852220/a-dirty-8-year-old-linux-bug-just-got-a-working-root-exploit?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+     "source": "linux.slashdot.org",
+     "published": "2026-12-20T15:34:00+00:00",
+     "summary": "A Linux kernel vulnerability dubbed “Dirty Wrap,” present since December 2018, allows unprivileged local users to gain root access, prompting a new exploit release.",
+     "urgent": false
+    },
+    {
+     "title": "First Radial Plate Manufactured For Proxima Stellarator Fusion Power Plant",
+     "url": "https://hardware.slashdot.org/story/26/12/20/0643233/first-radial-plate-manufactured-for-proxima-stellarator-fusion-power-plant?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+     "source": "hardware.slashdot.org",
+     "published": "2026-12-20T12:34:00+00:00",
+     "summary": "World Nuclear News reports the first radial plate for the Proxima stellarator fusion plant, a non‑planar component essential for the quasi‑isodynamic design of figure‑eight fusion reactors.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-economics",
+   "name": "US Economics",
+   "emoji": "💵",
+   "breaking": false,
+   "items": [
+    {
+     "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+     "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-20T14:00:00+00:00",
+     "summary": "A retiree with $5 million and no debt questions why they only feel comfortable spending on business‑class travel, citing difficulty understanding personal spending decisions.",
+     "urgent": false
+    },
+    {
+     "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+     "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-19T23:00:00+00:00",
+     "summary": "A parent seeks strategies to protect a $300,000 lawsuit settlement for their son, who currently rents and carries $30,000 in typical debt, from IRS taxation.",
+     "urgent": false
+    },
+    {
+     "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+     "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-19T19:31:00+00:00",
+     "summary": "Bank of America analysts label cybersecurity stocks as a ‘contra‑AI trade’ that should perform regardless of AI spending trends because attackers will always need advanced models.",
+     "urgent": false
+    },
+    {
+     "title": "Running shoes are booming. Wall Street isn't sold",
+     "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+     "source": "cnbc.com",
+     "published": "2026-12-20T13:00:01+00:00",
+     "summary": "Running‑shoe sales are strong, yet Wall Street remains skeptical as the stocks of companies benefiting from the trend have underperformed this year.",
+     "urgent": false
+    },
+    {
+     "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
+     "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
+     "source": "cnbc.com",
+     "published": "2026-12-20T14:30:01+00:00",
+     "summary": "Federal student loan borrowers must enroll in autopay by Dec 31 to receive a temporary one‑percentage‑point interest‑rate discount.",
+     "urgent": false
+    },
+    {
+     "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+     "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+     "source": "cnbc.com",
+     "published": "2026-12-19T18:19:58+00:00",
+     "summary": "A recent market rally after a volatile week highlighted the advantage of holding ample cash and deploying it strategically when others sell.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-foreign-policy",
+   "name": "US Foreign Policy",
+   "emoji": "🦅",
+   "breaking": false,
+   "items": []
+  },
+  {
+   "id": "global-economics",
+   "name": "Global Economics",
+   "emoji": "🌐",
+   "breaking": false,
+   "items": []
+  },
+  {
+   "id": "breaking-general-developments",
+   "name": "Breaking & General Developments",
+   "emoji": "🚨",
+   "breaking": true,
+   "items": [
+    {
+     "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+     "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-20T16:17:54+00:00",
+     "summary": "Israeli tanks advanced into Deir el‑Balah, killing four Palestinians as the military continues Netanyahu’s policies.",
+     "urgent": true
+    },
+    {
+     "title": "Explosion near Tehran kills two in suspected assassination",
+     "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-20T14:58:40+00:00",
+     "summary": "A blast near Tehran killed a senior expert and his driver; Iran’s judiciary has opened an inquiry into the suspected assassination.",
+     "urgent": true
+    },
+    {
+     "title": "Algerian goalkeeper praised for helping collapsed opponent",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-20T12:31:29+00:00",
+     "summary": "An Algerian goalkeeper was praised for assisting a collapsed opponent during a match.",
+     "urgent": false
+    },
+    {
+     "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+     "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-20T11:22:57+00:00",
+     "summary": "Hezbollah Secretary‑General Naim Qassem addressed 75,000 supporters near the government headquarters, intensifying Lebanon’s power struggle.",
+     "urgent": true
+    },
+    {
+     "title": "New Zealand eye drought-breaking victory in second Test against Australia",
+     "url": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-20T10:59:25+00:00",
+     "summary": "New Zealand aims to secure a drought‑breaking win in the second Test against Australia, which would need a record 351‑run chase to win.",
+     "urgent": false
+    }
+   ]
+  }
+ ],
+ "count": 43
+}
