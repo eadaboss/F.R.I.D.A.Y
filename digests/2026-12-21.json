@@ -1,0 +1,431 @@
+{
+ "version": 1,
+ "date": "2026-12-21",
+ "generated": "2026-12-21T15:57:39-05:00",
+ "sections": [
+  {
+   "id": "geopolitics",
+   "name": "Geopolitics",
+   "emoji": "🌍",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+     "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-21T13:01:36+00:00",
+     "summary": "Actor Lance Henriksen, known for roles including the 1977 film Close Encounters of the Third Kind, died at age 86.",
+     "urgent": false
+    },
+    {
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-21T03:20:39+00:00",
+     "summary": "Hezbollah supporters staged a mass protest in central Beirut, marking the group's most severe confrontation with the Lebanese state in nearly twenty years.",
+     "urgent": false
+    },
+    {
+     "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+     "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-21T09:28:34+00:00",
+     "summary": "The UK warned Saudi diplomats that they must obey British law after reports that two fled the country amid rape allegations in London.",
+     "urgent": false
+    },
+    {
+     "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+     "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-21T18:26:21+00:00",
+     "summary": "President Trump claimed Iran received a ‘hope certificate’ after Democrats blocked a $1.1 trillion Pentagon funding bill, accusing them of limiting war efforts against Iran.",
+     "urgent": false
+    },
+    {
+     "title": "Russia accused of involvement in deadly Serbia factory blasts",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-21T17:08:05+00:00",
+     "summary": "U.S. intelligence alleges Russia’s military intelligence agency was involved in the deadly factory explosions in Serbia.",
+     "urgent": false
+    },
+    {
+     "title": "Rory Stewart: The United States may no longer be on our side",
+     "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-21T17:00:00+00:00",
+     "summary": "Rory Stewart warned that the United States may no longer be a reliable ally for middle powers, urging them to adjust their expectations.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "brics-emerging-powers",
+   "name": "BRICS & Emerging Powers",
+   "emoji": "🧱",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+     "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-21T14:34:22+00:00",
+     "summary": "Russia denied involvement in the Baric factory blast as EU investigators begin a probe, despite US intelligence suggesting Moscow's role.",
+     "urgent": false
+    },
+    {
+     "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+     "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-21T13:24:24+00:00",
+     "summary": "Serbia is calling for an investigation into the blasts, with accusations pointing to Russia based on its alleged involvement in recent European sabotage incidents.",
+     "urgent": false
+    },
+    {
+     "title": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
+     "url": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-21T12:49:40+00:00",
+     "summary": "India will host Sri Lanka for a three‑match T20 cricket series to conclude the year, with details on schedule, teams, and livestreaming provided.",
+     "urgent": false
+    },
+    {
+     "title": "Why Asia continues to struggle with deadly mining accidents",
+     "url": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-21T13:44:00+00:00",
+     "summary": "DW examines why mining accidents remain deadly across Asia, highlighting safety and oversight shortcomings in countries such as India, Pakistan, and Indonesia.",
+     "urgent": false
+    },
+    {
+     "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+     "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-20T19:04:00+00:00",
+     "summary": "Ukraine claims its latest strikes have completely severed transport links on the Crimean Bridge, disrupting connections between Russia and occupied Crimea.",
+     "urgent": false
+    },
+    {
+     "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+     "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-21T18:35:49+00:00",
+     "summary": "Residents of Zaporizhzhia describe life under intense Russian strikes, noting a sharp rise in attacks in the city closest to the front line.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "mainstream-media-watch",
+   "name": "Mainstream Media Watch",
+   "emoji": "📰",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
+     "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-21T19:25:27+00:00",
+     "summary": "Judge called Joanne Young a 'hero of our time' as her ex‑husband Philip Young received a minimum 25‑year sentence for drugging and raping her, with four other men also jailed.",
+     "urgent": false
+    },
+    {
+     "title": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
+     "url": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-21T17:07:34+00:00",
+     "summary": "Joanne Young addressed the court after her husband and four accomplices were sentenced for drugging and raping her.",
+     "urgent": false
+    },
+    {
+     "title": "PM vows to take action after anonymous briefings against the King",
+     "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-21T12:58:47+00:00",
+     "summary": "The Prime Minister pledged action after an unnamed government official criticized the King for intervening in plans to abolish the House of Lords.",
+     "urgent": false
+    },
+    {
+     "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
+     "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-21T18:17:47+00:00",
+     "summary": "Andrew Mountbatten‑Windsor described a man who ran toward his car as a 'hostile threat' while the accused, Alex Jenkinson, denies the charges.",
+     "urgent": false
+    },
+    {
+     "title": "Listen: Andrew heard in background of 'hostile threat' 999 call",
+     "url": "https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-21T17:55:02+00:00",
+     "summary": "A 999 call recorded by Andrew Mountbatten‑Windsor's security captured background audio of the alleged 'hostile threat' near his Sandringham Estate home.",
+     "urgent": false
+    },
+    {
+     "title": "Two rides shut down by inspectors day before Glasgow carnival accident",
+     "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-21T17:15:26+00:00",
+     "summary": "The Health and Safety Executive shut down the Lifting Cyclone Twist and XS Miami rides after identifying safety concerns, a day before a Glasgow carnival accident.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ohio-columbus",
+   "name": "Ohio & Columbus",
+   "emoji": "🏙️",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Ohio city selected for $350 million aerospace facility to support U.S. military",
+     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/ohio-city-selected-for-350-million-aerospace-facility-to-support-u-s-military/",
+     "source": "nbc4i.com",
+     "published": "2026-12-21T15:30:00+00:00",
+     "summary": "GE Aerospace will build a $350 million manufacturing facility in Washington Court House, Ohio, projected to create 250 jobs and support U.S. military engine production.",
+     "urgent": false
+    },
+    {
+     "title": "Snow this Christmas? Columbus-area travel forecast for 2026",
+     "url": "https://www.nbc4i.com/weather/snow-this-christmas-columbus-area-travel-forecast-for-2026/",
+     "source": "nbc4i.com",
+     "published": "2026-12-21T11:30:00+00:00",
+     "summary": "A warm-up ahead of a strong midweek rainy cold front will affect travel, with light flurries expected near Christmas in the Columbus area.",
+     "urgent": false
+    },
+    {
+     "title": "Ohio attorney general, 23 other states to sue over sports betting rule",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/ohio-attorney-general-23-other-states-to-sue-over-sports-betting-rule/",
+     "source": "nbc4i.com",
+     "published": "2026-12-21T17:00:00+00:00",
+     "summary": "Ohio Attorney General Andy Wilson and 23 other state attorneys general filed a lawsuit on Dec. 14 to block a CFTC rule governing sports betting on prediction markets.",
+     "urgent": false
+    },
+    {
+     "title": "Man charged with breaking into Columbus-area cafe appears in court",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/man-charged-with-breaking-into-columbus-area-cafe-appears-in-court/",
+     "source": "nbc4i.com",
+     "published": "2026-12-21T16:30:00+00:00",
+     "summary": "A Columbus man charged with breaking into The Thurman Cafe in German Village appeared in court on Monday, according to court records.",
+     "urgent": false
+    },
+    {
+     "title": "How the Protect College Sports Act fails to protect college sports: Jerod Smalley commentary",
+     "url": "https://www.nbc4i.com/news/local-news/how-the-protect-college-sports-act-fails-to-protect-college-sports-jerod-smalley-commentary/",
+     "source": "nbc4i.com",
+     "published": "2026-12-21T16:00:00+00:00",
+     "summary": "Jerod Smalley critiques the Protect College Sports Act, arguing it does not actually protect college sports despite praise from the NCAA, Power 4 conferences, Ohio State, and the National Football Foundation.",
+     "urgent": false
+    },
+    {
+     "title": "Woman charged in east Columbus crash that killed motorcyclist pleads guilty",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/woman-charged-in-east-columbus-crash-that-killed-motorcyclist-pleads-guilty/",
+     "source": "nbc4i.com",
+     "published": "2026-12-21T14:30:00+00:00",
+     "summary": "A woman charged with causing a fatal crash that killed a motorcyclist in east Columbus has entered a guilty plea.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ethiopia-horn-of-africa",
+   "name": "Ethiopia & Horn of Africa",
+   "emoji": "🇪🇹",
+   "breaking": false,
+   "items": [
+    {
+     "title": "The son of an Ethiopian refugee behind Denmark’s “zero refugees” policy",
+     "url": "https://www.ethiopiaobserver.com/2026/12/21/the-son-of-an-ethiopian-refugee-behind-denmarks-zero-refugees-policy/",
+     "source": "ethiopiaobserver.com",
+     "published": "2026-12-21T11:25:00+00:00",
+     "summary": "Denmark, known for a strict immigration system, is supporting a EU plan to create a \"return hub\" in Rwanda for rejected asylum seekers, a policy championed by the son of an Ethiopian refugee.",
+     "urgent": false
+    },
+    {
+     "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+     "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-21T19:35:52+00:00",
+     "summary": "Investigations in Sudan’s al‑Hilaliya town have found evidence that water was deliberately poisoned, leading to deaths and prompting survivor returns.",
+     "urgent": false
+    },
+    {
+     "title": "Sudan gold mine collapse kills at least 30 people",
+     "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-21T17:32:06+00:00",
+     "summary": "A collapse at a Sudanese gold mine, caused by a broken ladder inside the shaft, killed at least 30 people according to the Mineral Resources Company.",
+     "urgent": false
+    },
+    {
+     "title": "Sudan drone attack kills more than 40 civilians, says MSF",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-21T15:48:12+00:00",
+     "summary": "Médecins Sans Frontières reports that a drone strike in Sudan killed more than 40 civilians.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "tech-ai-trends",
+   "name": "Tech & AI Trends",
+   "emoji": "💻",
+   "breaking": false,
+   "items": [
+    {
+     "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+     "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+     "source": "wired.com",
+     "published": "2026-12-21T18:11:26+00:00",
+     "summary": "At Turning Point USA’s annual gathering in Phoenix, members booed JD Vance and supported former Trump aide John McEntee as a potential 2028 candidate.",
+     "urgent": false
+    },
+    {
+     "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+     "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+     "source": "wired.com",
+     "published": "2026-12-21T16:23:31+00:00",
+     "summary": "Dutch prosecutors allege a member of the ShinyHunters cybercrime group hired someone to murder Google researcher Austin Larsen, who was investigating the hackers.",
+     "urgent": false
+    },
+    {
+     "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+     "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+     "source": "wired.com",
+     "published": "2026-12-21T12:00:00+00:00",
+     "summary": "The film ‘Artificial’ portrays OpenAI CEO Sam Altman and other AI leaders with contempt, warning of reckless behavior and potential dangers of AI.",
+     "urgent": false
+    },
+    {
+     "title": "Why People Hate Data Centers This Time Around",
+     "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+     "source": "wired.com",
+     "published": "2026-12-21T11:00:00+00:00",
+     "summary": "Public opposition to data centers has shifted from concerns about water and electricity use to criticism of the AI capabilities they enable, dubbed the “AI gods.”",
+     "urgent": false
+    },
+    {
+     "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+     "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+     "source": "wired.com",
+     "published": "2026-12-21T10:45:00+00:00",
+     "summary": "Huawei’s Atlas 950 represents China’s most advanced AI hardware effort, paired with a custom AI model aimed at helping companies adopt the technology.",
+     "urgent": false
+    },
+    {
+     "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+     "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+     "source": "arstechnica.com",
+     "published": "2026-12-21T19:11:18+00:00",
+     "summary": "NASA officials stress the agency must retain command and control over lunar missions as private companies prepare to land astronauts on the Moon.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-economics",
+   "name": "US Economics",
+   "emoji": "💵",
+   "breaking": false,
+   "items": [
+    {
+     "title": "We're optimistic about the new Spanish government",
+     "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-21T00:27:51+00:00",
+     "summary": "The new Spanish government is viewed optimistically by some for its potential economic benefits, though others criticize it as too right‑wing.",
+     "urgent": false
+    },
+    {
+     "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+     "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+     "source": "cnbc.com",
+     "published": "2026-12-21T19:17:13+00:00",
+     "summary": "U.S. 10‑year Treasury yields rose back to 5% as investors anticipate a key inflation report and a shortened trading week due to holidays.",
+     "urgent": false
+    },
+    {
+     "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+     "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+     "source": "cnbc.com",
+     "published": "2026-12-21T15:09:00+00:00",
+     "summary": "A trader who earned $300 million by timing the March market low is now planning a larger S&P 500 position that could yield a billion‑dollar profit.",
+     "urgent": false
+    },
+    {
+     "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+     "url": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+     "source": "cnbc.com",
+     "published": "2026-12-21T19:52:12+00:00",
+     "summary": "Abbott Laboratories saw double its average daily call volume ahead of its Jan. 22 earnings, indicating strong investor interest in the stock.",
+     "urgent": false
+    },
+    {
+     "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+     "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+     "source": "cnbc.com",
+     "published": "2026-12-21T10:29:41+00:00",
+     "summary": "Bond managers argue that higher yields could increase income by 2027, favoring five‑ to seven‑year bonds and expecting inflation easing to boost prices.",
+     "urgent": false
+    },
+    {
+     "title": "How wealthy investors use stock market volatility to save on taxes",
+     "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+     "source": "cnbc.com",
+     "published": "2026-12-21T19:09:18+00:00",
+     "summary": "Wealthy investors can use market volatility to harvest losses, reducing tax liabilities.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-foreign-policy",
+   "name": "US Foreign Policy",
+   "emoji": "🦅",
+   "breaking": false,
+   "items": [
+    {
+     "title": "The Last Time a President Testified Before Congress",
+     "url": "https://foreignpolicy.com/2026/12/21/ford-nixon-pardon-congress-investigation/",
+     "source": "foreignpolicy.com",
+     "published": "2026-12-21T11:00:58+00:00",
+     "summary": "The article notes that the last time a president testified before Congress was in 1974 and questions whether Democratic lawmakers will again adopt an anti‑establishment approach.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "global-economics",
+   "name": "Global Economics",
+   "emoji": "🌐",
+   "breaking": false,
+   "items": []
+  },
+  {
+   "id": "breaking-general-developments",
+   "name": "Breaking & General Developments",
+   "emoji": "🚨",
+   "breaking": true,
+   "items": [
+    {
+     "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+     "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-21T20:27:31+00:00",
+     "summary": "Spain’s traffic authority suffered a cyberattack that disrupted its services, though it says citizens' personal information remains protected, occurring days after a similar attack on the national rail operator.",
+     "urgent": false
+    },
+    {
+     "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+     "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-20T19:05:00+00:00",
+     "summary": "Ukrainian Holodomor survivor Mykhailo Rudenko, now 102, recounts the famine that killed nearly 4 million people and the loss of his family members during that tragedy.",
+     "urgent": false
+    }
+   ]
+  }
+ ],
+ "count": 43
+}
