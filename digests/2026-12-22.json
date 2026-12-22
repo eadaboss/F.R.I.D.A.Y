@@ -1,0 +1,455 @@
+{
+ "version": 1,
+ "date": "2026-12-22",
+ "generated": "2026-12-22T14:00:00-05:00",
+ "sections": [
+  {
+   "id": "geopolitics",
+   "name": "Geopolitics",
+   "emoji": "🌍",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+     "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-22T15:18:27+00:00",
+     "summary": "Russia and Ukraine intensified bridge attacks as Ukraine announced a successful launch of a new domestically produced ballistic missile.",
+     "urgent": false
+    },
+    {
+     "title": "China and EU criticise US move to restrict AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-22T14:38:28+00:00",
+     "summary": "China and the EU criticized the United States for moving to restrict AI chip exports, with Beijing warning of countermeasures if the U.S. proceeds.",
+     "urgent": false
+    },
+    {
+     "title": "Houthis and Yemen government trade blame after strike kills 17",
+     "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-22T17:11:51+00:00",
+     "summary": "The Houthis and Yemen's government exchanged blame for a strike that killed 17, with the Houthis accusing Saudi aircraft and the government attributing it to a Houthi ballistic missile.",
+     "urgent": false
+    },
+    {
+     "title": "Iran blames US for deadly drone strike in Iraq",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-22T12:47:13+00:00",
+     "summary": "Iran accused the United States of conducting a drone strike in southern Iraq that killed three Iranians and an Iraqi, a claim the U.S. has not commented on.",
+     "urgent": false
+    },
+    {
+     "title": "India bans foreigners from joining anti-government protests",
+     "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-22T07:46:08+00:00",
+     "summary": "India issued a ban on foreigners participating in anti-government protests, following the expulsion of Bollywood actor Imran Khan after his protest involvement.",
+     "urgent": false
+    },
+    {
+     "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+     "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-21T17:38:19+00:00",
+     "summary": "A judge handling the Beirut port blast case issued new arrest warrants for former senior officials, adding to the thirty individuals already summoned, including a former prime minister.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "brics-emerging-powers",
+   "name": "BRICS & Emerging Powers",
+   "emoji": "🧱",
+   "breaking": false,
+   "items": [
+    {
+     "title": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
+     "url": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-22T17:30:41+00:00",
+     "summary": "India defeated Sri Lanka by five wickets, with Abhishek Sharma scoring 48 runs, a 57-run opening partnership with Vaibhav Sooryavanshi, and Axar Patel taking 4‑26.",
+     "urgent": false
+    },
+    {
+     "title": "India’s coal mine disaster: Families clash with government over delays",
+     "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-22T15:55:13+00:00",
+     "summary": "A coal mine explosion in India left 58 people missing and 36 bodies recovered, prompting renewed calls to end private‑sector involvement.",
+     "urgent": false
+    },
+    {
+     "title": "Grieving families receive bodies of miners killed in India blast",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-22T14:58:17+00:00",
+     "summary": "Families received the bodies of miners killed in the December 13 explosion at India's Chinakuri coal mine.",
+     "urgent": false
+    },
+    {
+     "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+     "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-22T12:58:29+00:00",
+     "summary": "The death toll from blasts near Serbia's capital rose to 20, while the Kremlin denied any Russian involvement.",
+     "urgent": false
+    },
+    {
+     "title": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
+     "url": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-22T12:15:24+00:00",
+     "summary": "Former England all‑rounder Ben Stokes was appointed captain of the Kolkata Knight Riders for the 2027 IPL season, marking his return to the league since 2023.",
+     "urgent": false
+    },
+    {
+     "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-22T12:57:35+00:00",
+     "summary": "Serbian officials have not excluded sabotage in the blast that killed 20 people, and Russia called accusations of its involvement baseless.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "mainstream-media-watch",
+   "name": "Mainstream Media Watch",
+   "emoji": "📰",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Police hunt seventh suspect in Joanne Young case",
+     "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-22T18:03:44+00:00",
+     "summary": "Police continue searching for an unidentified seventh suspect in the Joanne Young investigation.",
+     "urgent": false
+    },
+    {
+     "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
+     "url": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-22T16:02:27+00:00",
+     "summary": "Alex Jenkinson, 39, was convicted after sprinting toward former prince Andrew's car in a balaclava near Sandringham Estate.",
+     "urgent": false
+    },
+    {
+     "title": "Six members of Maradona's medical team guilty of contributing to his death",
+     "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-22T17:58:06+00:00",
+     "summary": "Six members of Diego Maradona's medical team were found guilty of contributing to his death following brain surgery for a blood clot.",
+     "urgent": false
+    },
+    {
+     "title": "Pair jailed for stealing cars worth £2.6m to ship to UAE",
+     "url": "https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-22T17:41:51+00:00",
+     "summary": "Youcef Zourdani and Bilal Owaid were jailed for stealing £2.6 million of cars, mainly Land Rovers, Toyotas and Lexus, to export to the UAE.",
+     "urgent": false
+    },
+    {
+     "title": "Festive 1p supermarket veg sale causes farmer fury",
+     "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-22T15:02:11+00:00",
+     "summary": "Farmers expressed anger over supermarkets selling vegetable bags for 1 p amid rising production costs.",
+     "urgent": false
+    },
+    {
+     "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
+     "url": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-22T12:51:13+00:00",
+     "summary": "A post‑credits scene for Avengers: Doomsday was added to all screenings after viewers protested its limited showing on Disney premium formats.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ohio-columbus",
+   "name": "Ohio & Columbus",
+   "emoji": "🏙️",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Ohio State finalizes $99 million settlement with 277 Strauss survivors",
+     "url": "https://www.nbc4i.com/news/local-news/ohio-state-university/ohio-state-finalizes-99-million-settlement-with-277-strauss-survivors/",
+     "source": "nbc4i.com",
+     "published": "2026-12-22T16:53:17+00:00",
+     "summary": "Ohio State University finalized a $99 million settlement with 277 of the 280 Richard Strauss abuse survivors still in litigation.",
+     "urgent": false
+    },
+    {
+     "title": "See how much Ohioans spent on cannabis in 2026",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/see-how-much-ohioans-spent-on-cannabis-in-2026/",
+     "source": "nbc4i.com",
+     "published": "2026-12-22T11:30:00+00:00",
+     "summary": "Ohio residents spent $1.26 billion on cannabis in 2026, over $1 billion on recreational use and $169.8 million on medical marijuana.",
+     "urgent": false
+    },
+    {
+     "title": "Ohio Republican Jon Husted files to return to U.S. Senate in 2028",
+     "url": "https://www.nbc4i.com/news/your-local-election-hq/ohio-republican-jon-husted-files-to-return-to-u-s-senate-in-2028/",
+     "source": "nbc4i.com",
+     "published": "2026-12-22T18:47:21+00:00",
+     "summary": "Republican Jon Husted filed to run for the U.S. Senate in 2028, seeking a rematch after losing his seat to Democrat Sherrod Brown, who also filed for 2028.",
+     "urgent": false
+    },
+    {
+     "title": "Columbus to start working on community plan for Franklinton, Southwest Side",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-to-start-working-on-community-plan-for-franklinton-southwest-side/",
+     "source": "nbc4i.com",
+     "published": "2026-12-22T16:00:00+00:00",
+     "summary": "Columbus will begin work early next year on a community plan for Franklinton and the Southwest Side, allowing residents input on investment and housing affordability.",
+     "urgent": false
+    },
+    {
+     "title": "Unsolved Ohio: A look back at cases covered in 2026 and what’s coming in 2027",
+     "url": "https://www.nbc4i.com/news/unsolved-ohio/unsolved-ohio-a-look-back-at-cases-covered-in-2026-and-whats-coming-in-2027/",
+     "source": "nbc4i.com",
+     "published": "2026-12-22T12:00:00+00:00",
+     "summary": "Unsolved Ohio reviewed its 2026 case coverage and previewed topics planned for 2027.",
+     "urgent": false
+    },
+    {
+     "title": "What Columbus City Schools families can expect from closures the next two years",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/what-columbus-city-schools-families-can-expect-from-closures-the-next-two-years/",
+     "source": "nbc4i.com",
+     "published": "2026-12-22T10:30:00+00:00",
+     "summary": "Columbus City Schools outlined upcoming changes for students over the next two years following a year of school closures and budget cuts.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ethiopia-horn-of-africa",
+   "name": "Ethiopia & Horn of Africa",
+   "emoji": "🇪🇹",
+   "breaking": false,
+   "items": [
+    {
+     "title": "U.S. senators raise concern over military buildup along Ethiopia-Sudan border",
+     "url": "https://www.ethiopiaobserver.com/2026/12/22/u-s-senators-raise-concern-over-military-buildup-along-ethiopia-sudan-border/",
+     "source": "ethiopiaobserver.com",
+     "published": "2026-12-22T11:24:28+00:00",
+     "summary": "U.S. Senators Jim Risch and Chris Coons issued a joint statement expressing deep concern about the military buildup along the Ethiopia‑Sudan border.",
+     "urgent": false
+    },
+    {
+     "title": "The “King of Tizita” plays on",
+     "url": "https://www.ethiopiaobserver.com/2026/12/22/the-king-of-tizita-plays-on/",
+     "source": "ethiopiaobserver.com",
+     "published": "2026-12-22T10:16:15+00:00",
+     "summary": "At 85, Ethiopian singer Mahmoud Ahmed released his 26th and reportedly final studio album, Le Tarik, fifteen years in the making, continuing his legacy as the “King of Tizita.”",
+     "urgent": false
+    },
+    {
+     "title": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
+     "url": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-africa-8291-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-22T16:42:00+00:00",
+     "summary": "Analysts warn that the conflict in Sudan could expand, pulling Ethiopia into a broader regional war on the Horn of Africa.",
+     "urgent": false
+    },
+    {
+     "title": "UN food agency scales up efforts to prevent famine in South Sudan",
+     "url": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-africa-8291-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-21T20:46:00+00:00",
+     "summary": "UN food security experts warn that famine could hit parts of South Sudan by the end of March, citing renewed fighting, aid access restrictions, and funding cuts.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "tech-ai-trends",
+   "name": "Tech & AI Trends",
+   "emoji": "💻",
+   "breaking": false,
+   "items": [
+    {
+     "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+     "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+     "source": "wired.com",
+     "published": "2026-12-22T18:00:43+00:00",
+     "summary": "Anthropic’s Claude is improving at generating software patches for vulnerabilities, but defenders remain overwhelmed by the volume of flaws.",
+     "urgent": false
+    },
+    {
+     "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+     "url": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+     "source": "wired.com",
+     "published": "2026-12-22T17:27:10+00:00",
+     "summary": "Intel executive Lip‑Bu Tan launched a venture capital firm with his son, describing it as a hobby.",
+     "urgent": false
+    },
+    {
+     "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
+     "url": "https://www.wired.com/story/the-best-android-tablets/",
+     "source": "wired.com",
+     "published": "2026-12-22T12:30:00+00:00",
+     "summary": "A roundup lists the top Android tablets for 2026, including models from Samsung, TCL, and Amazon, for entertainment and laptop‑replacement use.",
+     "urgent": false
+    },
+    {
+     "title": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
+     "url": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/",
+     "source": "wired.com",
+     "published": "2026-12-22T11:15:00+00:00",
+     "summary": "A judge temporarily blocked further online release of internal USAID records, with lawyers saying existing disclosures already damage the Trump administration’s claims.",
+     "urgent": false
+    },
+    {
+     "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+     "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+     "source": "wired.com",
+     "published": "2026-12-22T11:00:00+00:00",
+     "summary": "Recent box‑office hits like The Odyssey, Backrooms, and Dune: Part Three differ from AI‑generated social media content, prompting a call for Hollywood to heed audience preferences.",
+     "urgent": false
+    },
+    {
+     "title": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
+     "url": "https://www.wired.com/review/amflow-tl-carbon/",
+     "source": "wired.com",
+     "published": "2026-12-22T10:45:00+00:00",
+     "summary": "The Amflow TL Carbon electric mountain bike features an Avinox motor delivering natural power and a high level of premium, customizable components for its price.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-economics",
+   "name": "US Economics",
+   "emoji": "💵",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
+     "url": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-22T16:40:00+00:00",
+     "summary": "Cybersecurity is becoming a major AI-driven market as a surge in attacks pushes quantum‑resistance from research into investment reality.",
+     "urgent": false
+    },
+    {
+     "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+     "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+     "source": "cnbc.com",
+     "published": "2026-12-22T13:12:44+00:00",
+     "summary": "A 20‑year review of CNBC polls, covering 78 surveys and over 64,000 interviews, reveals how Americans’ views of the economy and themselves have evolved.",
+     "urgent": false
+    },
+    {
+     "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+     "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+     "source": "cnbc.com",
+     "published": "2026-12-22T18:18:48+00:00",
+     "summary": "The IRS and Treasury are limiting refunds for four refundable tax credits, including the child tax credit and earned income tax credit, potentially affecting up to 700,000 immigrant filers.",
+     "urgent": false
+    },
+    {
+     "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+     "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+     "source": "cnbc.com",
+     "published": "2026-12-22T18:40:49+00:00",
+     "summary": "U.S. 10‑year Treasury yields stayed above 5% as investors awaited a key inflation indicator during a holiday‑shortened trading week.",
+     "urgent": false
+    },
+    {
+     "title": "30-year-old helped grow his father’s Mexican ice pop company into a $2 million-a-year business",
+     "url": "https://www.cnbc.com/make-it/2026/12/22/father-and-son-ice-pop-company-brings-in-over-2-million-annually.html",
+     "source": "cnbc.com",
+     "published": "2026-12-22T16:54:39+00:00",
+     "summary": "At 30, Eduardo Garcia expanded his father’s Mexican ice‑pop brand, Helados La Azteca, into a five‑location operation generating roughly $2 million annually.",
+     "urgent": false
+    },
+    {
+     "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+     "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+     "source": "cnbc.com",
+     "published": "2026-12-22T16:32:32+00:00",
+     "summary": "SAP is pursuing a $3 billion acquisition of Pigment to accelerate its AI capabilities after heavy investment in its cloud portfolio.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-foreign-policy",
+   "name": "US Foreign Policy",
+   "emoji": "🦅",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Trump’s Spell Is Breaking Across Europe",
+     "url": "https://foreignpolicy.com/2026/12/22/trump-europe-ukraine-russia-leverage-war-nato-lame-duck/",
+     "source": "foreignpolicy.com",
+     "published": "2026-12-22T10:15:53+00:00",
+     "summary": "The White House’s influence in Europe is diminishing, reducing its ability to leverage diplomatic pressure.",
+     "urgent": false
+    },
+    {
+     "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+     "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-22T14:06:08+00:00",
+     "summary": "The incoming Senate Armed Services Committee chairman warned that a U.S. invasion of Cuba would likely lead to a costly occupation and disastrous outcomes.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "global-economics",
+   "name": "Global Economics",
+   "emoji": "🌐",
+   "breaking": false,
+   "items": []
+  },
+  {
+   "id": "breaking-general-developments",
+   "name": "Breaking & General Developments",
+   "emoji": "🚨",
+   "breaking": true,
+   "items": [
+    {
+     "title": "Israeli attacks kill five Palestinians across Gaza",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-22T17:15:14+00:00",
+     "summary": "Israeli fire and air strikes killed five Palestinians, including two women, and wounded 18 others in Gaza.",
+     "urgent": true
+    },
+    {
+     "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+     "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-22T16:35:18+00:00",
+     "summary": "A mystery drone attack resulted in the death of one Iraqi and three Iranians amid regional tensions involving Tehran and Washington.",
+     "urgent": false
+    },
+    {
+     "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
+     "url": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-22T13:31:45+00:00",
+     "summary": "Critics label French Foreign Minister's Gaza visit a media stunt aimed at whitewashing Israel's new government despite ongoing attacks.",
+     "urgent": false
+    },
+    {
+     "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+     "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-22T13:00:55+00:00",
+     "summary": "Israel's new prime minister refused to halt Gaza attacks as daily killings rise ahead of a meeting with U.S. President Trump in Florida.",
+     "urgent": true
+    }
+   ]
+  }
+ ],
+ "count": 46
+}
