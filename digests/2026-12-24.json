@@ -1,0 +1,431 @@
+{
+ "version": 1,
+ "date": "2026-12-24",
+ "generated": "2026-12-24T13:31:39-05:00",
+ "sections": [
+  {
+   "id": "geopolitics",
+   "name": "Geopolitics",
+   "emoji": "🌍",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-24T12:52:12+00:00",
+     "summary": "SpaceX limited satellite speeds over Ukraine, citing extensive unauthorized drone activity by Ukraine.",
+     "urgent": false
+    },
+    {
+     "title": "Belgium's king uses Christmas message to call for end to political crisis",
+     "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-24T16:58:08+00:00",
+     "summary": "Belgian King Philippe, in his Christmas message, urged an end to the political crisis, blaming partisan interests for overriding the common good after the prime minister's resignation.",
+     "urgent": false
+    },
+    {
+     "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+     "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-24T12:35:23+00:00",
+     "summary": "A 40-year-old Zimbabwean anti‑sanctions activist, who had recently become critical of Zimbabwe's president, was shot dead in South Africa.",
+     "urgent": false
+    },
+    {
+     "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+     "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-23T16:54:36+00:00",
+     "summary": "Finland reported shooting down an unmanned object, likely a drone or missile, after it crossed the eastern border from Russia, without confirming its origin.",
+     "urgent": false
+    },
+    {
+     "title": "Why talk of US military action against Cuba is growing",
+     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-24T15:55:15+00:00",
+     "summary": "BBC analyst Ione Wells outlines three factors driving increased speculation about possible US military action against Cuba.",
+     "urgent": false
+    },
+    {
+     "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+     "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-24T12:22:55+00:00",
+     "summary": "A two‑day Christmas ceasefire between Russia and Ukraine is reportedly holding, with Ukrainians expressing a wish it would last longer.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "brics-emerging-powers",
+   "name": "BRICS & Emerging Powers",
+   "emoji": "🧱",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+     "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-24T17:56:22+00:00",
+     "summary": "India posted 191-8, and Ishan Kishan scored 82 as they defeated Sri Lanka by 30 runs to clinch the T20 series 2-0.",
+     "urgent": false
+    },
+    {
+     "title": "Can India challenge China’s manufacturing dominance?",
+     "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-24T17:00:00+00:00",
+     "summary": "India’s trade agreements with the US, EU and Canada could expand markets, but industrial bottlenecks and reliance on Chinese inputs hinder its challenge to China’s manufacturing lead.",
+     "urgent": false
+    },
+    {
+     "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+     "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-24T14:39:19+00:00",
+     "summary": "Turkey is moving toward rejoining the F‑35 program, contingent on abandoning its Russian S‑400 systems, signaling a potential loss of market share for Russia.",
+     "urgent": false
+    },
+    {
+     "title": "Huge fire rips through hundreds of homes in Cape Town",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-24T13:18:14+00:00",
+     "summary": "A large fire devastated an informal settlement in Cape Town, South Africa, destroying hundreds of homes.",
+     "urgent": false
+    },
+    {
+     "title": "India beat Sri Lanka by 30 runs LIVE: Second T20 cricket international",
+     "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-24T11:32:38+00:00",
+     "summary": "Live coverage highlighted Ishan Kishan’s performance as India beat Sri Lanka by 30 runs in the second T20 international.",
+     "urgent": false
+    },
+    {
+     "title": "India and Pakistan close 2026 with old rows, new accusations",
+     "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-24T12:56:00+00:00",
+     "summary": "India and Pakistan renewed accusations over Balochistan and Punjab issues, reviving longstanding disputes that could flare again in 2027.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "mainstream-media-watch",
+   "name": "Mainstream Media Watch",
+   "emoji": "📰",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+     "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-24T12:08:05+00:00",
+     "summary": "Flu hospitalizations in England fell to just over 5,300 last week, while Covid admissions stood at about 2,000.",
+     "urgent": false
+    },
+    {
+     "title": "Who died in 2026? Notable deaths of the year",
+     "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-24T00:09:06+00:00",
+     "summary": "2026 saw the deaths of a country music superstar, a British cinema icon, and a US civil‑rights pioneer.",
+     "urgent": false
+    },
+    {
+     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-24T15:31:12+00:00",
+     "summary": "A suicide bombing at a funeral in Pakistan's Khyber Pakhtunkhwa province killed at least 19 people, with the death toll possibly rising.",
+     "urgent": false
+    },
+    {
+     "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+     "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-24T17:33:06+00:00",
+     "summary": "Australians posted videos of rare summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+     "urgent": false
+    },
+    {
+     "title": "Nasa shares image of 'Christmas Tree' star cluster",
+     "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-24T14:22:48+00:00",
+     "summary": "NASA released a Chandra Observatory image of a star cluster resembling a Christmas tree, with stars shining through a gas and dust cloud.",
+     "urgent": false
+    },
+    {
+     "title": "Drone restrictions introduced at over 150 UK defence sites",
+     "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-24T09:11:03+00:00",
+     "summary": "The UK imposed drone restrictions over more than 150 defence sites after several recent high‑profile incidents at military bases.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ohio-columbus",
+   "name": "Ohio & Columbus",
+   "emoji": "🏙️",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Ramaswamy loaned himself $65.4 million in Ohio governor's race",
+     "url": "https://www.nbc4i.com/news/your-local-election-hq/ramaswamy-loaned-himself-65-4-million-in-ohio-governors-race/",
+     "source": "nbc4i.com",
+     "published": "2026-12-24T10:30:00+00:00",
+     "summary": "Republican Vivek Ramaswamy loaned himself $65.4 million for his Ohio governor campaign, exceeding both his own fundraising and Democrat Amy Acton's total raised.",
+     "urgent": false
+    },
+    {
+     "title": "Columbus-area shopping hours for 2026: What's open and closed on Christmas",
+     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/retailer-christmas-hours-guide/",
+     "source": "nbc4i.com",
+     "published": "2026-12-24T12:00:00+00:00",
+     "summary": "Central Ohio retailers, including grocery stores and malls, will close early on Christmas Eve and remain closed on Christmas Day in 2026.",
+     "urgent": false
+    },
+    {
+     "title": "Did you feel it? Earthquake hits Ohio county",
+     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/did-you-feel-it-earthquake-hits-ross-county/",
+     "source": "nbc4i.com",
+     "published": "2026-12-24T12:30:00+00:00",
+     "summary": "An earthquake was detected near Greenfield, Ohio, about 22 miles west of Chillicothe, causing a brief rumble felt by residents on Wednesday night.",
+     "urgent": false
+    },
+    {
+     "title": "Roots Natural Kitchen will soon open Polaris location",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/roots-natural-kitchen-will-soon-open-polaris-location/",
+     "source": "nbc4i.com",
+     "published": "2026-12-24T13:00:00+00:00",
+     "summary": "Health‑focused fast‑casual chain Roots Natural Kitchen will open a new location at 2137 Polaris Parkway in north Columbus on Jan. 30, offering items like the El Jefe grain bowl.",
+     "urgent": false
+    },
+    {
+     "title": "Top central Ohio development projects completed in 2026",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/top-central-ohio-development-projects-completed-in-2026/",
+     "source": "nbc4i.com",
+     "published": "2026-12-24T11:30:00+00:00",
+     "summary": "Ten major development projects across central Ohio reached completion in 2026, highlighting the region’s ambitious growth.",
+     "urgent": false
+    },
+    {
+     "title": "Columbus-area first responders bring holiday cheer to children",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-area-first-responders-bring-holiday-cheer-to-children/",
+     "source": "nbc4i.com",
+     "published": "2026-12-24T04:00:00+00:00",
+     "summary": "Law enforcement and first responders in central Ohio are delivering holiday cheer to children as Christmas Eve approaches.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ethiopia-horn-of-africa",
+   "name": "Ethiopia & Horn of Africa",
+   "emoji": "🇪🇹",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Ethiopia and Sudan tensions rise amid fears of wider regional conflict",
+     "url": "https://www.ethiopiaobserver.com/2026/12/24/ethiopia-and-sudan-tensions-rise-amid-fears-of-wider-regional-conflict/",
+     "source": "ethiopiaobserver.com",
+     "published": "2026-12-24T15:02:24+00:00",
+     "summary": "Ethiopia and Sudan accuse each other of cross‑border military actions, including alleged drone attacks launched from Ethiopian soil, heightening fears of a direct confrontation.",
+     "urgent": false
+    },
+    {
+     "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+     "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-24T16:57:21+00:00",
+     "summary": "Ethiopia claims Egypt is blocking funding for Nile‑related water projects and is demanding compensation of $22.5 billion for the delay.",
+     "urgent": false
+    },
+    {
+     "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
+     "url": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-24T08:40:13+00:00",
+     "summary": "Boxer Ramla Ali became Somalia’s first female world champion in any sport in November, gaining fame while facing threats from al‑Shabab.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "tech-ai-trends",
+   "name": "Tech & AI Trends",
+   "emoji": "💻",
+   "breaking": false,
+   "items": [
+    {
+     "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
+     "url": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
+     "source": "wired.com",
+     "published": "2026-12-24T11:30:00+00:00",
+     "summary": "Wired evaluated prepaid phone plans from US Mobile, Boost, Google Fi and others as cheaper alternatives to postpaid contracts.",
+     "urgent": false
+    },
+    {
+     "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+     "source": "wired.com",
+     "published": "2026-12-24T11:00:00+00:00",
+     "summary": "Public attitudes have shifted to embrace AI‑generated memes and videos, raising cultural questions about fake content.",
+     "urgent": false
+    },
+    {
+     "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+     "source": "wired.com",
+     "published": "2026-12-24T11:00:00+00:00",
+     "summary": "Tech leaders are attending gatherings to discuss Pope Leo XIV’s encyclical warning about AI, reflecting a spiritual turn in Silicon Valley.",
+     "urgent": false
+    },
+    {
+     "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+     "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+     "source": "arstechnica.com",
+     "published": "2026-12-24T12:00:10+00:00",
+     "summary": "A review of 2026 spaceflight predictions shows that 14 of the 20 expected milestones have not yet occurred.",
+     "urgent": false
+    },
+    {
+     "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+     "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+     "source": "arstechnica.com",
+     "published": "2026-12-23T21:00:50+00:00",
+     "summary": "SpaceX disclosed that the U.S. Air Force approved its limits on Starlink usage for Ukrainian drone operations.",
+     "urgent": false
+    },
+    {
+     "title": "One of the most intricate planetary missions ever stung by its own complexity",
+     "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+     "source": "arstechnica.com",
+     "published": "2026-12-23T19:00:10+00:00",
+     "summary": "BepiColombo failed to jettison its sunshield, a complication that may reduce the mission’s scientific output.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-economics",
+   "name": "US Economics",
+   "emoji": "💵",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+     "url": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-24T17:59:00+00:00",
+     "summary": "U.S. diesel retail prices fell below $5 per gallon for the first time since summer, while gasoline prices rose and diesel inventories increased.",
+     "urgent": false
+    },
+    {
+     "title": "Cyberattacks are driving the next big AI trade",
+     "url": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-24T16:45:00+00:00",
+     "summary": "A weekend analysis notes that cyberattacks are spurring a new wave of AI-related trade, alongside topics on mortgage borrowers, insider buying stocks, and financial planning for children.",
+     "urgent": false
+    },
+    {
+     "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+     "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-24T15:28:06+00:00",
+     "summary": "Imperial Brands, the tobacco company behind Davidoff cigarettes and Blu Vapes, is set to be acquired in a £30 billion deal that would remove it from the FTSE 100.",
+     "urgent": false
+    },
+    {
+     "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+     "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+     "source": "cnbc.com",
+     "published": "2026-12-24T06:07:43+00:00",
+     "summary": "The Rosebank oil field project in the North Sea is becoming a focal point for the conflict between economic interests and climate change policies.",
+     "urgent": false
+    },
+    {
+     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+     "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+     "source": "cnbc.com",
+     "published": "2026-12-23T22:12:49+00:00",
+     "summary": "The United States and China have extended their trade truce until July 10, while President Trump considers a bill to tighten AI chip export controls.",
+     "urgent": false
+    },
+    {
+     "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+     "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+     "source": "cnbc.com",
+     "published": "2026-12-23T21:02:02+00:00",
+     "summary": "Bitcoin’s four‑year market cycle is projected to face a critical test in 2027 amid expectations of Federal Reserve rate hikes and concerns about quantum computing impacts on security.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-foreign-policy",
+   "name": "US Foreign Policy",
+   "emoji": "🦅",
+   "breaking": false,
+   "items": [
+    {
+     "title": "What we know about the deal to sell a historic property near the White House to Trump's foundation",
+     "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-23T18:47:59+00:00",
+     "summary": "The Trump administration's sale of the historic Red Cross headquarters near the White House to Trump's library foundation has sparked concerns over the deal.",
+     "urgent": false
+    },
+    {
+     "title": "“I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
+     "url": "https://theintercept.com/2026/12/24/fisa-fbi-surveillance-violations-trump-secret/",
+     "source": "theintercept.com",
+     "published": "2026-12-24T10:00:00+00:00",
+     "summary": "A secret court opinion revealed that the FBI repeatedly violated a privacy safeguard, and Trump refused to release it while advocating for an extension of the spy law.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "global-economics",
+   "name": "Global Economics",
+   "emoji": "🌐",
+   "breaking": false,
+   "items": []
+  },
+  {
+   "id": "breaking-general-developments",
+   "name": "Breaking & General Developments",
+   "emoji": "🚨",
+   "breaking": true,
+   "items": [
+    {
+     "title": "26 miners rescued from flooded gold mine in northern Bolivia",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-24T16:36:17+00:00",
+     "summary": "26 miners were rescued from a flooded gold mine in northern Bolivia after being trapped since Monday night.",
+     "urgent": false
+    },
+    {
+     "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+     "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-24T15:00:34+00:00",
+     "summary": "A car explosion in Damascus' Mezzeh district killed three people and injured seven, according to Syria's Internal Security Forces.",
+     "urgent": true
+    }
+   ]
+  }
+ ],
+ "count": 43
+}
