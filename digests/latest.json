@@ -1,7 +1,7 @@
 {
  "version": 1,
- "date": "2026-12-24",
- "generated": "2026-12-24T13:31:39-05:00",
+ "date": "2026-12-25",
+ "generated": "2026-12-25T13:33:10-05:00",
  "sections": [
   {
    "id": "geopolitics",
@@ -10,11 +10,43 @@
    "breaking": false,
    "items": [
     {
-     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-24T12:52:12+00:00",
-     "summary": "SpaceX limited satellite speeds over Ukraine, citing extensive unauthorized drone activity by Ukraine.",
+     "published": "2026-12-25T13:03:48+00:00",
+     "summary": "The Russia-Ukraine Christmas truce remained in effect despite mutual accusations of violations, with no major strikes reported during the second of three short ceasefires.",
+     "urgent": false
+    },
+    {
+     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+     "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-24T20:56:02+00:00",
+     "summary": "Ukrainian troops near Sumy warned they are on constant combat alert and will respond if Russian forces appear to be preparing an attack as the ceasefire starts.",
+     "urgent": false
+    },
+    {
+     "title": "China warns of global economic chaos over US chip law",
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-25T14:01:20+00:00",
+     "summary": "China warned that the U.S. chip legislation could trigger global economic chaos, citing the risk of a large‑scale trade war.",
+     "urgent": false
+    },
+    {
+     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+     "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-25T16:09:00+00:00",
+     "summary": "Pope Francis prayed for children in Ukraine, Gaza, and Sudan, highlighting the darkness of ongoing conflicts and the plight of the lonely and homeless.",
+     "urgent": false
+    },
+    {
+     "title": "Demand for cash jumps in Canada after cyber-attack warning",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-24T19:16:27+00:00",
+     "summary": "Following a government warning about potential cyber‑attacks, Canadians reported difficulties withdrawing cash as they were advised to keep physical money on hand.",
      "urgent": false
     },
     {
@@ -22,39 +54,7 @@
      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
      "published": "2026-12-24T16:58:08+00:00",
-     "summary": "Belgian King Philippe, in his Christmas message, urged an end to the political crisis, blaming partisan interests for overriding the common good after the prime minister's resignation.",
-     "urgent": false
-    },
-    {
-     "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-     "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-24T12:35:23+00:00",
-     "summary": "A 40-year-old Zimbabwean anti‑sanctions activist, who had recently become critical of Zimbabwe's president, was shot dead in South Africa.",
-     "urgent": false
-    },
-    {
-     "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-     "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-23T16:54:36+00:00",
-     "summary": "Finland reported shooting down an unmanned object, likely a drone or missile, after it crossed the eastern border from Russia, without confirming its origin.",
-     "urgent": false
-    },
-    {
-     "title": "Why talk of US military action against Cuba is growing",
-     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-24T15:55:15+00:00",
-     "summary": "BBC analyst Ione Wells outlines three factors driving increased speculation about possible US military action against Cuba.",
-     "urgent": false
-    },
-    {
-     "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-     "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-24T12:22:55+00:00",
-     "summary": "A two‑day Christmas ceasefire between Russia and Ukraine is reportedly holding, with Ukrainians expressing a wish it would last longer.",
+     "summary": "Belgian King Philippe used his Christmas address to call for an end to the political crisis, blaming partisan interests for overriding the common good after the prime minister’s resignation.",
      "urgent": false
     }
    ]
@@ -66,51 +66,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
-     "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
+     "title": "China launches remote-sensing satellites",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
      "source": "aljazeera.com",
-     "published": "2026-12-24T17:56:22+00:00",
-     "summary": "India posted 191-8, and Ishan Kishan scored 82 as they defeated Sri Lanka by 30 runs to clinch the T20 series 2-0.",
+     "published": "2026-12-25T14:28:11+00:00",
+     "summary": "China launched remote-sensing satellites, expanding its Earth observation capabilities.",
      "urgent": false
     },
     {
-     "title": "Can India challenge China’s manufacturing dominance?",
-     "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+     "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
      "source": "aljazeera.com",
-     "published": "2026-12-24T17:00:00+00:00",
-     "summary": "India’s trade agreements with the US, EU and Canada could expand markets, but industrial bottlenecks and reliance on Chinese inputs hinder its challenge to China’s manufacturing lead.",
+     "published": "2026-12-25T08:54:51+00:00",
+     "summary": "President Trump announced he will sign a comprehensive export‑control bill aimed at restricting AI chip sales to China, following the Nvidia scandal.",
      "urgent": false
     },
     {
-     "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-     "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-24T14:39:19+00:00",
-     "summary": "Turkey is moving toward rejoining the F‑35 program, contingent on abandoning its Russian S‑400 systems, signaling a potential loss of market share for Russia.",
+     "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+     "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-25T17:00:53+00:00",
+     "summary": "South African fitness influencer and reality‑TV star Sbahle Mpisane, 33, was found dead in Johannesburg after being stabbed, according to police.",
      "urgent": false
     },
     {
-     "title": "Huge fire rips through hundreds of homes in Cape Town",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-24T13:18:14+00:00",
-     "summary": "A large fire devastated an informal settlement in Cape Town, South Africa, destroying hundreds of homes.",
+     "title": "Canadian woman denied refund after VIP New Year's Eve party gift bag disappoints",
+     "url": "https://timesofindia.indiatimes.com/world/canada/a-canadian-woman-bought-eight-c195-vip-tickets-to-a-new-years-eve-party-promising-a-gift-bag-of-luxurious-surprises-she-got-a-chocolate-and-four-coupons-but-a-tribunal-has-refused-to-give-her-money-back/articleshow/137038825.cms",
+     "source": "timesofindia.indiatimes.com",
+     "published": "2026-12-25T18:25:00+00:00",
+     "summary": "A Vancouver woman was denied a refund after her VIP New Year’s Eve party gift bag contained only chocolate and discount coupons, despite paying C$1,560 for eight tickets.",
      "urgent": false
     },
     {
-     "title": "India beat Sri Lanka by 30 runs LIVE: Second T20 cricket international",
-     "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-24T11:32:38+00:00",
-     "summary": "Live coverage highlighted Ishan Kishan’s performance as India beat Sri Lanka by 30 runs in the second T20 international.",
+     "title": "Grandsons sell century-old Honus Wagner baseball card for $5.124 million",
+     "url": "https://timesofindia.indiatimes.com/world/us/an-american-collector-pulled-a-honus-wagner-baseball-card-out-of-a-cigarette-pack-around-1909-and-framed-it-with-his-other-cards-more-than-a-century-later-his-two-grandsons-sold-it-for-5-124-million/articleshow/137009245.cms",
+     "source": "timesofindia.indiatimes.com",
+     "published": "2026-12-25T18:22:00+00:00",
+     "summary": "The century‑old T206 Honus Wagner baseball card, held by the Shields family for 116 years, sold for $5.124 million.",
      "urgent": false
     },
     {
-     "title": "India and Pakistan close 2026 with old rows, new accusations",
-     "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-world-4025-xml-mrss",
-     "source": "dw.com",
-     "published": "2026-12-24T12:56:00+00:00",
-     "summary": "India and Pakistan renewed accusations over Balochistan and Punjab issues, reviving longstanding disputes that could flare again in 2027.",
+     "title": "Ron Perelman’s former NYC business headquarters sells for $12.75 million",
+     "url": "https://timesofindia.indiatimes.com/real-estate/news/a-new-york-townhouse-that-served-as-billionaire-ron-perelmans-business-headquarters-for-decades-has-sold-for-12-75-million-the-buyer-paid-46-75-million-for-the-mansion-next-door-and-reportedly-plans-to-join-them/articleshow/137009821.cms",
+     "source": "timesofindia.indiatimes.com",
+     "published": "2026-12-25T18:20:00+00:00",
+     "summary": "Ron Perelman’s former New York City townhouse at 38 East 63rd Street sold for $12.75 million, adding to a recent $46.75 million purchase of the neighboring property.",
      "urgent": false
     }
    ]
@@ -122,51 +122,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
-     "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+     "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+     "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-24T12:08:05+00:00",
-     "summary": "Flu hospitalizations in England fell to just over 5,300 last week, while Covid admissions stood at about 2,000.",
+     "published": "2026-12-25T15:33:54+00:00",
+     "summary": "King Charles III said technology must not eclipse humanity in his Christmas broadcast recorded at his private home.",
      "urgent": false
     },
     {
-     "title": "Who died in 2026? Notable deaths of the year",
-     "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+     "title": "Watch: The King's Christmas message in full",
+     "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-24T00:09:06+00:00",
-     "summary": "2026 saw the deaths of a country music superstar, a British cinema icon, and a US civil‑rights pioneer.",
+     "published": "2026-12-25T15:10:04+00:00",
+     "summary": "King Charles III delivered his annual Christmas Day message to the UK and Commonwealth.",
      "urgent": false
     },
     {
-     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+     "title": "Camilla misses traditional service at Sandringham due to flu",
+     "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-24T15:31:12+00:00",
-     "summary": "A suicide bombing at a funeral in Pakistan's Khyber Pakhtunkhwa province killed at least 19 people, with the death toll possibly rising.",
+     "published": "2026-12-25T14:18:05+00:00",
+     "summary": "Queen Camilla missed the traditional Sandringham service after doctors advised her to rest due to flu.",
      "urgent": false
     },
     {
-     "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-     "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+     "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+     "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-24T17:33:06+00:00",
-     "summary": "Australians posted videos of rare summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+     "published": "2026-12-25T15:19:36+00:00",
+     "summary": "Wham's \"Last Christmas\" reached number one, marking the 75th Christmas chart-topper and the 10th anniversary of George Michael's death.",
      "urgent": false
     },
     {
-     "title": "Nasa shares image of 'Christmas Tree' star cluster",
-     "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+     "title": "Harry Potter fans and critics give their verdicts on new TV show",
+     "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-24T14:22:48+00:00",
-     "summary": "NASA released a Chandra Observatory image of a star cluster resembling a Christmas tree, with stars shining through a gas and dust cloud.",
+     "published": "2026-12-25T17:42:42+00:00",
+     "summary": "The first two episodes of the new Harry Potter TV series have been released, prompting mixed reactions from fans and critics.",
      "urgent": false
     },
     {
-     "title": "Drone restrictions introduced at over 150 UK defence sites",
-     "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+     "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
+     "url": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-24T09:11:03+00:00",
-     "summary": "The UK imposed drone restrictions over more than 150 defence sites after several recent high‑profile incidents at military bases.",
+     "published": "2026-12-25T01:25:04+00:00",
+     "summary": "The Quiz of the Year 2026, Part 1 asks why a boxer lost his hair mid-fight, reviewing events from January to March 2026.",
      "urgent": false
     }
    ]
@@ -178,51 +178,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "Ramaswamy loaned himself $65.4 million in Ohio governor's race",
-     "url": "https://www.nbc4i.com/news/your-local-election-hq/ramaswamy-loaned-himself-65-4-million-in-ohio-governors-race/",
+     "title": "One dead, three injured in crash near southeast Columbus",
+     "url": "https://www.nbc4i.com/news/local-news/franklin-county/three-injured-in-crash-near-southeast-columbus/",
      "source": "nbc4i.com",
-     "published": "2026-12-24T10:30:00+00:00",
-     "summary": "Republican Vivek Ramaswamy loaned himself $65.4 million for his Ohio governor campaign, exceeding both his own fundraising and Democrat Amy Acton's total raised.",
+     "published": "2026-12-25T14:17:55+00:00",
+     "summary": "One person was killed and three injured in a crash at 8:36 a.m. on Friday at Winchester Pike and Schwartz Road in Madison Township, southeast Columbus, involving a Chevrolet with only the driver inside.",
      "urgent": false
     },
     {
-     "title": "Columbus-area shopping hours for 2026: What's open and closed on Christmas",
-     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/retailer-christmas-hours-guide/",
+     "title": "Ohio-themed smashburger concept opens in Columbus, coming to Delaware",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/ohio-themed-smashburger-concept-opens-in-columbus-coming-to-delaware/",
      "source": "nbc4i.com",
-     "published": "2026-12-24T12:00:00+00:00",
-     "summary": "Central Ohio retailers, including grocery stores and malls, will close early on Christmas Eve and remain closed on Christmas Day in 2026.",
+     "published": "2026-12-25T14:00:00+00:00",
+     "summary": "The Ohio-themed smashburger restaurant 614Burgers opened in northeast Columbus at 2171 E. Dublin Granville Road and plans to open a second location at 77 Lake St. in Delaware next week.",
      "urgent": false
     },
     {
-     "title": "Did you feel it? Earthquake hits Ohio county",
-     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/did-you-feel-it-earthquake-hits-ross-county/",
+     "title": "Columbus weekend events Dec. 25-27, 2026: Christmas edition",
+     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/columbus-christmas-weekend-activities/",
      "source": "nbc4i.com",
-     "published": "2026-12-24T12:30:00+00:00",
-     "summary": "An earthquake was detected near Greenfield, Ohio, about 22 miles west of Chillicothe, causing a brief rumble felt by residents on Wednesday night.",
+     "published": "2026-12-25T13:00:00+00:00",
+     "summary": "Columbus holiday events from Dec. 25‑27 include Wanderlights, Cirque Dreams Holidaze, and live music at Rumba Cafe.",
      "urgent": false
     },
     {
-     "title": "Roots Natural Kitchen will soon open Polaris location",
-     "url": "https://www.nbc4i.com/news/local-news/columbus/roots-natural-kitchen-will-soon-open-polaris-location/",
+     "title": "Can you recycle wrapping paper? What to know about being green on Christmas",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/can-you-recycle-wrapping-paper-what-to-know-about-being-green-on-christmas/",
      "source": "nbc4i.com",
-     "published": "2026-12-24T13:00:00+00:00",
-     "summary": "Health‑focused fast‑casual chain Roots Natural Kitchen will open a new location at 2137 Polaris Parkway in north Columbus on Jan. 30, offering items like the El Jefe grain bowl.",
+     "published": "2026-12-25T12:00:00+00:00",
+     "summary": "A guide explains which Christmas wrapping papers can be recycled in Columbus and Franklin County and where to dispose of non‑recyclable materials.",
      "urgent": false
     },
     {
-     "title": "Top central Ohio development projects completed in 2026",
-     "url": "https://www.nbc4i.com/news/local-news/columbus/top-central-ohio-development-projects-completed-in-2026/",
+     "title": "Ohio's claim to the first American Christmas tree",
+     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/ohios-claim-to-the-first-american-christmas-tree/",
      "source": "nbc4i.com",
-     "published": "2026-12-24T11:30:00+00:00",
-     "summary": "Ten major development projects across central Ohio reached completion in 2026, highlighting the region’s ambitious growth.",
+     "published": "2026-12-25T11:30:00+00:00",
+     "summary": "August Imgard, who died 122 years ago, is credited with establishing Ohio’s claim to the first American Christmas tree.",
      "urgent": false
     },
     {
-     "title": "Columbus-area first responders bring holiday cheer to children",
-     "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-area-first-responders-bring-holiday-cheer-to-children/",
+     "title": "Chef Hiro continues Christmas Day free meal tradition in Columbus",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/chef-hiro-continues-christmas-day-free-meal-tradition-in-columbus/",
      "source": "nbc4i.com",
-     "published": "2026-12-24T04:00:00+00:00",
-     "summary": "Law enforcement and first responders in central Ohio are delivering holiday cheer to children as Christmas Eve approaches.",
+     "published": "2026-12-25T04:00:00+00:00",
+     "summary": "Chef Hiro’s owner Jean‑Claude Ba served a free Christmas Day meal for the fifth year, this time from his food truck after closing his brick‑and‑mortar restaurant.",
      "urgent": false
     }
    ]
@@ -234,27 +234,43 @@
    "breaking": false,
    "items": [
     {
-     "title": "Ethiopia and Sudan tensions rise amid fears of wider regional conflict",
-     "url": "https://www.ethiopiaobserver.com/2026/12/24/ethiopia-and-sudan-tensions-rise-amid-fears-of-wider-regional-conflict/",
+     "title": "Sudan fighting prompts halt in activity in Metema",
+     "url": "https://www.ethiopiaobserver.com/2026/12/25/sudan-fighting-prompts-halt-in-activity-in-metema/",
      "source": "ethiopiaobserver.com",
-     "published": "2026-12-24T15:02:24+00:00",
-     "summary": "Ethiopia and Sudan accuse each other of cross‑border military actions, including alleged drone attacks launched from Ethiopian soil, heightening fears of a direct confrontation.",
+     "published": "2026-12-25T11:49:21+00:00",
+     "summary": "Fighting between Sudan's armed forces and the Rapid Support Forces in Gedaref State has forced residents to flee and halted activity in the border town of Metema Yohannes, with the crossing closed and heavy weapons fire heard since Friday morning.",
      "urgent": false
     },
     {
-     "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
-     "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
+     "title": "Sudanese army reports clashes with RSF fighters allegedly crossing border from Ethiopia",
+     "url": "https://www.ethiopiaobserver.com/2026/12/25/sudanese-army-reports-clashes-with-rsf-fighters-allegedly-crossing-border-from-ethiopia/",
+     "source": "ethiopiaobserver.com",
+     "published": "2026-12-25T11:05:37+00:00",
+     "summary": "The Sudanese army reported that Rapid Support Forces fighters crossed from Ethiopia into Sudan and engaged in clashes with government forces, which the army said it was dealing with decisively from dawn onward.",
+     "urgent": false
+    },
+    {
+     "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+     "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
      "source": "aljazeera.com",
-     "published": "2026-12-24T16:57:21+00:00",
-     "summary": "Ethiopia claims Egypt is blocking funding for Nile‑related water projects and is demanding compensation of $22.5 billion for the delay.",
+     "published": "2026-12-25T14:29:32+00:00",
+     "summary": "In his Christmas blessing, the pope expressed sorrow over suffering in Gaza, Sudan, and Ukraine, and warned against the threats of AI and a profit‑driven mindset.",
      "urgent": false
     },
     {
-     "title": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab",
-     "url": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-24T08:40:13+00:00",
-     "summary": "Boxer Ramla Ali became Somalia’s first female world champion in any sport in November, gaining fame while facing threats from al‑Shabab.",
+     "title": "Sudan accuses RSF of launching attacks from Ethiopia",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-25T12:05:27+00:00",
+     "summary": "Sudan's army accused the RSF of launching attacks on the Gadarif region after crossing from Ethiopian territory.",
+     "urgent": false
+    },
+    {
+     "title": "Sudan army says it repelled alleged RSF attacks from Ethiopia",
+     "url": "https://www.dw.com/en/sudan-army-says-it-repelled-alleged-rsf-attacks-from-ethiopia/a-80296295?maca=en-rss-en-africa-8291-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-25T17:49:00+00:00",
+     "summary": "Sudan's military said it repelled cross‑border attacks by RSF forces originating in Ethiopia and called for emergency regional meetings to prevent the civil war from spreading.",
      "urgent": false
     }
    ]
@@ -266,51 +282,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
-     "url": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
+     "title": "This Is What a Quantum Guitar Sounds Like",
+     "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
      "source": "wired.com",
-     "published": "2026-12-24T11:30:00+00:00",
-     "summary": "Wired evaluated prepaid phone plans from US Mobile, Boost, Google Fi and others as cheaper alternatives to postpaid contracts.",
+     "published": "2026-12-25T10:00:00+00:00",
+     "summary": "A metal musician and physics professor created a quantum guitar whose sound is controlled by a qubit in a synthesizer, demonstrating quantum manipulation of audio.",
      "urgent": false
     },
     {
-     "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-     "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-     "source": "wired.com",
-     "published": "2026-12-24T11:00:00+00:00",
-     "summary": "Public attitudes have shifted to embrace AI‑generated memes and videos, raising cultural questions about fake content.",
-     "urgent": false
-    },
-    {
-     "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-     "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-     "source": "wired.com",
-     "published": "2026-12-24T11:00:00+00:00",
-     "summary": "Tech leaders are attending gatherings to discuss Pope Leo XIV’s encyclical warning about AI, reflecting a spiritual turn in Silicon Valley.",
-     "urgent": false
-    },
-    {
-     "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-     "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+     "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+     "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
      "source": "arstechnica.com",
-     "published": "2026-12-24T12:00:10+00:00",
-     "summary": "A review of 2026 spaceflight predictions shows that 14 of the 20 expected milestones have not yet occurred.",
+     "published": "2026-12-25T11:00:28+00:00",
+     "summary": "The article advises buying repairable holiday gadgets, noting that expired smoke alarms are as unreliable as spoiled milk.",
      "urgent": false
     },
     {
-     "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-     "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-     "source": "arstechnica.com",
-     "published": "2026-12-23T21:00:50+00:00",
-     "summary": "SpaceX disclosed that the U.S. Air Force approved its limits on Starlink usage for Ukrainian drone operations.",
+     "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+     "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+     "source": "theverge.com",
+     "published": "2026-12-25T13:00:00+00:00",
+     "summary": "Adam Mosseri, Instagram's head, shared a $300 Negroni recipe that the author found exceptionally good after seeing it on Instagram stories.",
      "urgent": false
     },
     {
-     "title": "One of the most intricate planetary missions ever stung by its own complexity",
-     "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-     "source": "arstechnica.com",
-     "published": "2026-12-23T19:00:10+00:00",
-     "summary": "BepiColombo failed to jettison its sunshield, a complication that may reduce the mission’s scientific output.",
+     "title": "Jensen Huang and the dark side of the founder myth",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+     "source": "theverge.com",
+     "published": "2026-12-25T12:00:00+00:00",
+     "summary": "The piece critiques the decision to reinstall Jensen Huang as Nvidia's leader, describing it as a poorly justified move despite his willingness to return.",
+     "urgent": false
+    },
+    {
+     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+     "source": "theverge.com",
+     "published": "2026-12-24T18:00:00+00:00",
+     "summary": "Rabbit updated its R1 AI device with OS3, an \"agentic operating system\" previously released for macOS, Windows, and Linux, branding the upgrade a \"rebirth.\"",
+     "urgent": false
+    },
+    {
+     "title": "Sale of Meta smart glasses banned in Netherlands",
+     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-24T16:40:54+00:00",
+     "summary": "Meta announced it will appeal a Dutch ban on the sale of its smart glasses, claiming the decision stemmed from an incorrect assessment of privacy protections.",
      "urgent": false
     }
    ]
@@ -322,51 +338,11 @@
    "breaking": false,
    "items": [
     {
-     "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
-     "url": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
+     "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
+     "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
      "source": "marketwatch.com",
-     "published": "2026-12-24T17:59:00+00:00",
-     "summary": "U.S. diesel retail prices fell below $5 per gallon for the first time since summer, while gasoline prices rose and diesel inventories increased.",
-     "urgent": false
-    },
-    {
-     "title": "Cyberattacks are driving the next big AI trade",
-     "url": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
-     "source": "marketwatch.com",
-     "published": "2026-12-24T16:45:00+00:00",
-     "summary": "A weekend analysis notes that cyberattacks are spurring a new wave of AI-related trade, alongside topics on mortgage borrowers, insider buying stocks, and financial planning for children.",
-     "urgent": false
-    },
-    {
-     "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-     "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-24T15:28:06+00:00",
-     "summary": "Imperial Brands, the tobacco company behind Davidoff cigarettes and Blu Vapes, is set to be acquired in a £30 billion deal that would remove it from the FTSE 100.",
-     "urgent": false
-    },
-    {
-     "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-     "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-     "source": "cnbc.com",
-     "published": "2026-12-24T06:07:43+00:00",
-     "summary": "The Rosebank oil field project in the North Sea is becoming a focal point for the conflict between economic interests and climate change policies.",
-     "urgent": false
-    },
-    {
-     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-     "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-     "source": "cnbc.com",
-     "published": "2026-12-23T22:12:49+00:00",
-     "summary": "The United States and China have extended their trade truce until July 10, while President Trump considers a bill to tighten AI chip export controls.",
-     "urgent": false
-    },
-    {
-     "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-     "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-     "source": "cnbc.com",
-     "published": "2026-12-23T21:02:02+00:00",
-     "summary": "Bitcoin’s four‑year market cycle is projected to face a critical test in 2027 amid expectations of Federal Reserve rate hikes and concerns about quantum computing impacts on security.",
+     "published": "2026-12-24T21:00:00+00:00",
+     "summary": "On Friday Dec 25, U.S. stock exchanges, banks and the post office will be closed, so there will be no trading and no regular mail delivery.",
      "urgent": false
     }
    ]
@@ -378,19 +354,19 @@
    "breaking": false,
    "items": [
     {
-     "title": "What we know about the deal to sell a historic property near the White House to Trump's foundation",
-     "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-23T18:47:59+00:00",
-     "summary": "The Trump administration's sale of the historic Red Cross headquarters near the White House to Trump's library foundation has sparked concerns over the deal.",
+     "title": "Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office",
+     "url": "https://theintercept.com/2026/12/24/pete-hegseth-ryan-higgins-christian-nationalism-pentagon/",
+     "source": "theintercept.com",
+     "published": "2026-12-24T21:41:09+00:00",
+     "summary": "Hegseth appointed a loyalist who described abortion as “demonic human sacrifice” to lead the Pentagon’s religious office, highlighting far‑right Christian influence within the department.",
      "urgent": false
     },
     {
-     "title": "“I Just See Cover-Up Here”: Trump Kept FBI Surveillance Violations Secret While Pushing to Extend Spy Law",
-     "url": "https://theintercept.com/2026/12/24/fisa-fbi-surveillance-violations-trump-secret/",
+     "title": "Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages",
+     "url": "https://theintercept.com/2026/12/24/curtis-sliwa-nyc-mayor-lawsuit/",
      "source": "theintercept.com",
-     "published": "2026-12-24T10:00:00+00:00",
-     "summary": "A secret court opinion revealed that the FBI repeatedly violated a privacy safeguard, and Trump refused to release it while advocating for an extension of the spy law.",
+     "published": "2026-12-24T20:33:40+00:00",
+     "summary": "Former NYC mayoral candidate Curtis Sliwa faces a lawsuit from campaign workers alleging he owes them tens of thousands of dollars in back pay.",
      "urgent": false
     }
    ]
@@ -409,20 +385,44 @@
    "breaking": true,
    "items": [
     {
-     "title": "26 miners rescued from flooded gold mine in northern Bolivia",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+     "title": "Al Jazeera ‘condemns’ Pakistan decision to close its Islamabad bureau",
+     "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
      "source": "aljazeera.com",
-     "published": "2026-12-24T16:36:17+00:00",
-     "summary": "26 miners were rescued from a flooded gold mine in northern Bolivia after being trapped since Monday night.",
-     "urgent": false
+     "published": "2026-12-25T18:23:08+00:00",
+     "summary": "Al Jazeera condemned Pakistan's decision to close its Islamabad bureau, labeling it a breaking news development.",
+     "urgent": true
     },
     {
-     "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-     "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+     "title": "Stampede at Nigeria Christmas charity event kills 19",
+     "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
      "source": "aljazeera.com",
-     "published": "2026-12-24T15:00:34+00:00",
-     "summary": "A car explosion in Damascus' Mezzeh district killed three people and injured seven, according to Syria's Internal Security Forces.",
+     "published": "2026-12-25T17:57:12+00:00",
+     "summary": "A stampede at a Christmas charity event in Nigeria killed 19 people, prompting Amnesty Nigeria to call for an investigation amid rising poverty and food insecurity.",
      "urgent": true
+    },
+    {
+     "title": "Air attack kills two at Yemen fuel port",
+     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-25T17:51:58+00:00",
+     "summary": "An air attack by the Saudi-led coalition killed two people at a Yemen fuel port after destroying a Houthi drone bound for Riyadh, while thousands flee fighting in Taiz.",
+     "urgent": true
+    },
+    {
+     "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+     "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-25T12:38:55+00:00",
+     "summary": "Winter storms, heavy rain, snow, and strong winds are disrupting Christmas travel in the United States, causing flight cancellations and flooded roads.",
+     "urgent": true
+    },
+    {
+     "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+     "url": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-25T12:05:58+00:00",
+     "summary": "Palestinian widows in Gaza are coping with motherhood, trauma, and extensive responsibilities after surviving deadly Israeli attacks.",
+     "urgent": false
     }
    ]
   }
