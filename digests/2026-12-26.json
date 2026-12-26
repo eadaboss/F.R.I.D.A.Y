@@ -1,0 +1,406 @@
+{
+ "version": 1,
+ "date": "2026-12-26",
+ "generated": "2026-12-26T12:32:17-05:00",
+ "sections": [
+  {
+   "id": "geopolitics",
+   "name": "Geopolitics",
+   "emoji": "🌍",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-26T13:05:14+00:00",
+     "summary": "Russia resumed strikes across Ukraine after the ceasefire ended, killing one person and injuring 13 in Kyiv, with additional attacks reported in Zaporizhzhia and Odesa.",
+     "urgent": false
+    },
+    {
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-26T16:48:08+00:00",
+     "summary": "Finland accused Russia of a new airspace violation and launched an investigation, following a recent incident where a suspected missile was shot down.",
+     "urgent": false
+    },
+    {
+     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+     "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-25T16:09:00+00:00",
+     "summary": "Pope Leo prayed for children in Ukraine, Gaza, and Sudan during a Christmas blessing, highlighting the darkness of ongoing conflicts and the plight of the lonely and homeless.",
+     "urgent": false
+    },
+    {
+     "title": "Why are tensions high between the US and Cuba right now?",
+     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-26T17:10:46+00:00",
+     "summary": "U.S.-Cuba tensions have risen due to a series of economic sanctions and former President Trump's escalating threats of military action.",
+     "urgent": false
+    },
+    {
+     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+     "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-26T16:03:00+00:00",
+     "summary": "Russia is building high‑rise apartments in occupied Mariupol on sites of destroyed buildings, with Russians purchasing the new homes while former Ukrainian residents have been displaced.",
+     "urgent": false
+    },
+    {
+     "title": "Fact check: Did you fall for these viral fakes in 2026?",
+     "url": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-26T15:50:00+00:00",
+     "summary": "DW Fact Check reported debunking over 100 viral falsehoods in 2026, covering election interference, AI‑generated fakes, wartime propaganda, and heat‑wave myths.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "brics-emerging-powers",
+   "name": "BRICS & Emerging Powers",
+   "emoji": "🧱",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-26T15:13:38+00:00",
+     "summary": "Supporters of ousted Bangladeshi prime minister Sheikh Hasina rallied ahead of her expected return from India, with some protesters setting cars on fire.",
+     "urgent": false
+    },
+    {
+     "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-26T13:42:22+00:00",
+     "summary": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’, was discovered stabbed to death.",
+     "urgent": false
+    },
+    {
+     "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
+     "url": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-26T11:50:13+00:00",
+     "summary": "The Pakistan Super League’s overseas spending surge is attributed to market realities, amid intense competition with the Indian Premier League for top international players.",
+     "urgent": false
+    },
+    {
+     "title": "Falling birth rates: Russia's controversial anti-abortion drive",
+     "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-25T18:28:00+00:00",
+     "summary": "Russia’s birthrate has fallen to a two‑century low, prompting the government to invest millions of rubles in anti‑abortion initiatives.",
+     "urgent": false
+    },
+    {
+     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+     "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-26T12:10:29+00:00",
+     "summary": "A fire at a retirement home in Santa Catarina, Brazil, killed at least 14 elderly residents, while others were rescued.",
+     "urgent": false
+    },
+    {
+     "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+     "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-26T00:02:20+00:00",
+     "summary": "South Africa’s version of ‘Love Is Blind’ has sparked debate over the tradition of lobola, with opinions divided on whether it empowers or subjugates women.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "mainstream-media-watch",
+   "name": "Mainstream Media Watch",
+   "emoji": "📰",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+     "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-26T13:35:20+00:00",
+     "summary": "Police are probing new sexual assault allegations against Simon Levy, the double murderer who received a whole‑life sentence in August after killing two women and raping a third while on bail.",
+     "urgent": false
+    },
+    {
+     "title": "Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels",
+     "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-26T16:34:51+00:00",
+     "summary": "The Harry Potter series attracted 2.7 million viewers on its first streaming day, while the King’s Christmas message was watched by at least 5 million across multiple channels.",
+     "urgent": false
+    },
+    {
+     "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+     "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-26T16:45:35+00:00",
+     "summary": "BBC business reporter Ben King examines factors behind this year’s Boxing Day sales, noting weaker high‑street performance forecasts.",
+     "urgent": false
+    },
+    {
+     "title": "Rare 'wave clouds' captured along  Antrim coast on Christmas Day",
+     "url": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-26T13:18:48+00:00",
+     "summary": "Photographs captured rare ‘wave clouds’ along the Antrim coast on Christmas Day, showing curling sky formations that resemble ocean waves.",
+     "urgent": false
+    },
+    {
+     "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+     "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-26T00:00:29+00:00",
+     "summary": "The Quiz of the Year 2026, Part 2 asks readers to identify the masked singer who performed at the Met Gala, referencing events from April to June.",
+     "urgent": false
+    },
+    {
+     "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
+     "url": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-26T00:00:17+00:00",
+     "summary": "Ontario aims to double Niagara Falls tourism by adding luxury casinos, but faces challenges in attracting enough gamblers to become a northern Las Vegas.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ohio-columbus",
+   "name": "Ohio & Columbus",
+   "emoji": "🏙️",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Columbus-area man hits lottery jackpot worth millions with forgotten ticket",
+     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/six-million-dollar-lottery-win/",
+     "source": "nbc4i.com",
+     "published": "2026-12-26T12:00:00+00:00",
+     "summary": "A Marysville man won a multi‑million‑dollar prize in the Ohio Classic Loto after buying the ticket just before Thanksgiving.",
+     "urgent": false
+    },
+    {
+     "title": "One hospitalized in east Columbus shooting",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/one-hospitalized-in-east-columbus-shooting/",
+     "source": "nbc4i.com",
+     "published": "2026-12-26T17:21:25+00:00",
+     "summary": "One person was hospitalized after a shooting near Ambarwent Road and Tussing Road in east Columbus, prompting a temporary road closure on Brice Road.",
+     "urgent": false
+    },
+    {
+     "title": "List: Columbus-area restaurants that opened in 2026",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/list-columbus-area-restaurants-that-opened-in-2026/",
+     "source": "nbc4i.com",
+     "published": "2026-12-26T14:00:00+00:00",
+     "summary": "The Columbus area saw numerous restaurant openings in 2026, including the expansion of the Cava Mediterranean chain and various independent eateries.",
+     "urgent": false
+    },
+    {
+     "title": "One killed, four injured in south Columbus car crash",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/one-dead-three-others-injured-in-south-columbus-crash/",
+     "source": "nbc4i.com",
+     "published": "2026-12-26T02:15:16+00:00",
+     "summary": "A three‑vehicle crash at Groveport Road and Watkins Road in south Columbus killed 23‑year‑old Andrew Schoenfeldt and injured four others.",
+     "urgent": false
+    },
+    {
+     "title": "Ohio State's football season in photos: From heartbreak to a 45-0 finish",
+     "url": "https://www.cleveland.com/osu/2026/12/clevelandcom-photographer-david-petkiewiczs-favorite-photos-from-the-2026-ohio-state-football-season.html",
+     "source": "cleveland.com",
+     "published": "2026-12-26T15:00:00+00:00",
+     "summary": "Photographer David Petkiewicz captured Ohio State football’s 2026 season, highlighting Jeremiah Smith’s play and a 45‑0 victory over Michigan.",
+     "urgent": false
+    },
+    {
+     "title": "Traveling after Christmas? Rain, snow could move into Northeast Ohio on Sunday",
+     "url": "https://www.cleveland.com/news/2026/12/traveling-after-christmas-rain-snow-could-move-into-northeast-ohio-on-sunday.html",
+     "source": "cleveland.com",
+     "published": "2026-12-26T13:30:03+00:00",
+     "summary": "A low‑pressure system will bring rain and possible snow to Northeast Ohio on Sunday after dry weather on Saturday.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ethiopia-horn-of-africa",
+   "name": "Ethiopia & Horn of Africa",
+   "emoji": "🇪🇹",
+   "breaking": false,
+   "items": [
+    {
+     "title": "AU welcomes easing tensions between Ethiopia & Sudan",
+     "url": "https://www.ethiopiaobserver.com/2026/12/25/au-welcomes-easing-tensions-between-ethiopia-sudan/",
+     "source": "ethiopiaobserver.com",
+     "published": "2026-12-25T18:56:28+00:00",
+     "summary": "The African Union Commission Chairperson Mahmoud Ali Youssouf welcomed recent statements by Ethiopia and Sudan reaffirming good‑neighbourly relations and urged both sides to keep the easing of tensions momentum.",
+     "urgent": false
+    },
+    {
+     "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-26T15:04:20+00:00",
+     "summary": "A South Sudanese poet residing in one of the world’s largest refugee camps in Kenya was named ‘Poet of the Year.’",
+     "urgent": false
+    },
+    {
+     "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+     "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-africa-8291-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-26T10:10:00+00:00",
+     "summary": "Sudan’s army accused the Rapid Support Forces of launching attacks from Ethiopian territory, while artillery fire also struck Ethiopian towns, injuring dozens of civilians, with both sides claiming victory.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "tech-ai-trends",
+   "name": "Tech & AI Trends",
+   "emoji": "💻",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
+     "url": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
+     "source": "wired.com",
+     "published": "2026-12-26T11:00:00+00:00",
+     "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to produce convincing handwriting, but it is difficult to operate.",
+     "urgent": false
+    },
+    {
+     "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+     "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+     "source": "wired.com",
+     "published": "2026-12-26T10:30:00+00:00",
+     "summary": "Google Gemini AI Gems are now available as free Skills for all users, enhancing AI interactions without requiring a paid Gemini plan.",
+     "urgent": false
+    },
+    {
+     "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+     "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+     "source": "wired.com",
+     "published": "2026-12-26T10:30:00+00:00",
+     "summary": "Rachel Zaslow has spent two decades training midwives in East Africa, but rising temperatures are increasing maternal and newborn mortality in Uganda.",
+     "urgent": false
+    },
+    {
+     "title": "You’ll Need to Update Your Phone More Often Now",
+     "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+     "source": "wired.com",
+     "published": "2026-12-26T10:00:00+00:00",
+     "summary": "AI-driven discovery of software flaws is prompting Apple, Google, and other mobile OS makers to issue updates more frequently, potentially increasing user annoyance.",
+     "urgent": false
+    },
+    {
+     "title": "One company says Congress just gave it a green light for deep-sea mining",
+     "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+     "source": "theverge.com",
+     "published": "2026-12-26T13:00:00+00:00",
+     "summary": "The Trump administration certified a company's deep‑sea mining plan, sparking criticism from Democrats and international lawmakers over unilateral approval amid ongoing negotiations.",
+     "urgent": false
+    },
+    {
+     "title": "German voice actors who fear being dubbed out of existence by AI",
+     "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-26T00:15:05+00:00",
+     "summary": "German dubbing actors are protesting a contract they fear could lead to their replacement by AI voice technology.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-economics",
+   "name": "US Economics",
+   "emoji": "💵",
+   "breaking": false,
+   "items": []
+  },
+  {
+   "id": "us-foreign-policy",
+   "name": "US Foreign Policy",
+   "emoji": "🦅",
+   "breaking": false,
+   "items": []
+  },
+  {
+   "id": "global-economics",
+   "name": "Global Economics",
+   "emoji": "🌐",
+   "breaking": false,
+   "items": [
+    {
+     "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+     "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+     "source": "cnbc.com",
+     "published": "2026-12-26T06:00:01+00:00",
+     "summary": "Syz Group outlines ten 2027 market scenarios, including a potential cyberattack on a central bank, UBS moving operations to Miami, and weight‑loss pills diminishing packaged‑food demand.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "breaking-general-developments",
+   "name": "Breaking & General Developments",
+   "emoji": "🚨",
+   "breaking": true,
+   "items": [
+    {
+     "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-26T17:05:04+00:00",
+     "summary": "A landslide struck an Indonesian hillside on Christmas Day, causing significant damage.",
+     "urgent": true
+    },
+    {
+     "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+     "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-26T15:43:43+00:00",
+     "summary": "At least 20 people died in Bauchi state, Nigeria, after a crowd surged through a gate, following a deadly crush in Calabar the previous day.",
+     "urgent": true
+    },
+    {
+     "title": "Chad says 56 soldiers killed in Boko Haram attack",
+     "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-26T09:08:28+00:00",
+     "summary": "Chadian authorities reported that 56 soldiers were killed in an attack by Boko Haram, while 200 Boko Haram fighters were also killed.",
+     "urgent": true
+    },
+    {
+     "title": "Mada Masr case in Egypt puts independent journalism on trial",
+     "url": "https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-26T16:36:00+00:00",
+     "summary": "Egyptian courts sentenced Lina Attalah, ordered the shutdown of Mada Masr, and filed terrorism charges against its staff, intensifying pressure on independent journalism.",
+     "urgent": true
+    },
+    {
+     "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+     "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-26T10:48:00+00:00",
+     "summary": "The Ebola outbreak in the Democratic Republic of Congo has exceeded 7,000 deaths, with experts warning of inadequate surveillance and care in North Kivu province.",
+     "urgent": true
+    },
+    {
+     "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+     "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-26T10:10:00+00:00",
+     "summary": "Sudanese army and Rapid Support Forces clashed near the Ethiopian border, each claiming victory, and artillery fire hit Ethiopian towns, injuring dozens of civilians.",
+     "urgent": true
+    }
+   ]
+  }
+ ],
+ "count": 40
+}
