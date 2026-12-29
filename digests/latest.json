@@ -1,7 +1,7 @@
 {
  "version": 1,
- "date": "2026-12-28",
- "generated": "2026-12-28T17:12:11-05:00",
+ "date": "2026-12-29",
+ "generated": "2026-12-29T14:47:19-05:00",
  "sections": [
   {
    "id": "geopolitics",
@@ -10,51 +10,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+     "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-28T08:29:23+00:00",
-     "summary": "Donald Trump said he will not sign the AI chip export limits bill, claiming it would harm US‑China relations, but he will allow it to proceed without his signature.",
+     "published": "2026-12-29T01:41:10+00:00",
+     "summary": "Top Democrats are dissatisfied with the Trump administration's justification for the Cuba strikes and are proposing a war powers measure to limit military funding.",
      "urgent": false
     },
     {
-     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+     "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-27T23:05:52+00:00",
-     "summary": "President Zelensky announced that Ukraine has successfully deployed its domestically produced ballistic and cruise missiles in a strike against Russia, meeting its year‑end operational goal.",
+     "published": "2026-12-29T11:22:35+00:00",
+     "summary": "The UN humanitarian chief warned of alarming casualty figures and thousands fleeing fighting near Sudan's border with Ethiopia, raising fears of cross‑border conflict.",
      "urgent": false
     },
     {
-     "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-     "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+     "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+     "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-28T01:13:42+00:00",
-     "summary": "Cameroonian authorities detained the concert organizers after 21 people died in a crush at the Tiakola event, where attendance far exceeded the Ngoa‑Ekelle military stadium’s capacity.",
+     "published": "2026-12-29T16:44:33+00:00",
+     "summary": "Finnish President Alexander Stubb said it is rare for Vladimir Putin to apologize, referencing Putin's apology for a downed Russian missile.",
+     "urgent": false
+    },
+    {
+     "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+     "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-29T01:01:47+00:00",
+     "summary": "BBC analyst Tom Bateman outlines the potential consequences and next steps following the U.S. strikes on a Cuban military base early Monday morning.",
+     "urgent": false
+    },
+    {
+     "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-29T02:49:28+00:00",
+     "summary": "Experts question whether Cuba's drones and weapons possess the technical capability to threaten the U.S. mainland, despite Trump's claims of a threat.",
      "urgent": false
     },
     {
      "title": "Why has the US struck Cuba and what do we know so far?",
      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-28T20:28:25+00:00",
-     "summary": "According to Trump, the United States struck a naval facility in Havana following weeks of speculation about possible military action.",
-     "urgent": false
-    },
-    {
-     "title": "Why South Korea's students have lost faith in another leader",
-     "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-xml-mrss",
-     "source": "dw.com",
-     "published": "2026-12-28T17:38:00+00:00",
-     "summary": "South Korean students are protesting President Lee Jae Myung, citing economic problems and concerns over judicial independence, which may reflect broader disillusionment with his leadership.",
-     "urgent": false
-    },
-    {
-     "title": "Why Cuba's economy is collapsing",
-     "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-xml-mrss",
-     "source": "dw.com",
-     "published": "2026-12-28T16:33:00+00:00",
-     "summary": "Donald Trump's airstrikes on Cuba have drawn global condemnation and are worsening an economic and humanitarian crisis already strained by US sanctions and fuel shortages.",
+     "published": "2026-12-29T19:26:38+00:00",
+     "summary": "Trump states the U.S. struck a naval facility in Havana after days of speculation about possible military action.",
      "urgent": false
     }
    ]
@@ -66,51 +66,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+     "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+     "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
      "source": "aljazeera.com",
-     "published": "2026-12-28T20:28:14+00:00",
-     "summary": "Sheikh Hasina, the ousted Bangladeshi prime minister, is attempting a political comeback despite facing a death sentence in Bangladesh, raising concerns for both Bangladesh and India.",
+     "published": "2026-12-29T18:01:22+00:00",
+     "summary": "Brazil, Canada and Mexico jointly condemned the US attack on Cuba, with each country's top diplomat signing the statement, indicating deepening ties amid global uncertainty.",
      "urgent": false
     },
     {
-     "title": "Bangladeshi man charged with anal rape arrested by ICE in New York. He surprises officers saying he works for NYPD",
-     "url": "https://timesofindia.indiatimes.com/world/us/bangladeshi-man-charged-with-anal-rape-arrested-by-ice-in-new-york-he-surprises-officers-saying-he-works-for-nypd-/articleshow/137121504.cms",
-     "source": "timesofindia.indiatimes.com",
-     "published": "2026-12-28T20:15:09+00:00",
-     "summary": "A Bangladeshi man charged with anal rape was arrested by ICE in New York and claimed to work for the NYPD when questioned.",
+     "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+     "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-29T17:43:02+00:00",
+     "summary": "The UK Prime Minister said he cannot support the US attack on Cuba but stopped short of condemning it, while Burnham questioned the evidence and noted Russia and China backing Havana.",
      "urgent": false
     },
     {
-     "title": "Bernie Sanders 'What do they know that we don't know' post goes viral as he questions why Sam Altman is preparing for doomsday spending $22.5 million upgrading his $16 million California ranch",
-     "url": "https://timesofindia.indiatimes.com/world/us/bernie-sanders-what-do-they-know-that-we-dont-know-post-goes-viral-as-he-questions-why-sam-altman-is-preparing-for-doomsday-spending-22-5-million-upgrading-his-16-million-california-ranch/articleshow/137121188.cms",
-     "source": "timesofindia.indiatimes.com",
-     "published": "2026-12-28T19:33:41+00:00",
-     "summary": "A viral post quoting Bernie Sanders asks why Sam Altman is preparing for doomsday by spending $22.5 million to upgrade his $16 million California ranch.",
+     "title": "Russian attack on Ukraine kills three people",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-29T16:44:59+00:00",
+     "summary": "Russian attacks on Ukraine's Zaporizhzhia region killed at least three people and injured four on Tuesday morning.",
      "urgent": false
     },
     {
-     "title": "Who is Namrata Patnaik? Indian-origin CEO who has pleaded guilty in $5.6 million H-1B visa fraud case in US",
-     "url": "https://timesofindia.indiatimes.com/world/us/who-is-namrata-patnaik-indian-origin-ceo-who-has-pleaded-guilty-in-5-6-million-h-1b-visa-fraud-case-in-us/articleshow/137120631.cms",
-     "source": "timesofindia.indiatimes.com",
-     "published": "2026-12-28T18:50:00+00:00",
-     "summary": "Namrata Patnaik, an Indian‑origin CEO, pleaded guilty in the United States to a $5.6 million H‑1B visa fraud scheme.",
+     "title": "South Africa beat England by 191 runs in second Test to level the series",
+     "url": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-29T14:39:27+00:00",
+     "summary": "South Africa defeated England by 191 runs in the second Test at Centurion, propelled by fast bowlers Anrich Nortje and Kagiso Rabada, leveling the series.",
      "urgent": false
     },
     {
-     "title": "Pennsylvania man's estate denied company insurance claim after he died helping crash victim",
-     "url": "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-man-stopped-to-help-a-driver-who-had-crashed-in-2021-and-died-after-falling-from-a-bridge-his-estate-received-415000-but-the-states-top-court-has-rejected-a-claim-on-his-companys-auto-insurance/articleshow/137119885.cms",
-     "source": "timesofindia.indiatimes.com",
-     "published": "2026-12-28T18:23:19+00:00",
-     "summary": "A Pennsylvania court denied the estate of a truck driver, Baclit, additional insurance coverage after he died assisting a crash victim, despite having received $415,000 from three insurers.",
+     "title": "What did Hasina achieve by trying to enter Bangladesh?",
+     "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-29T15:51:00+00:00",
+     "summary": "Former Prime Minister Sheikh Hasina's attempt to re-enter Bangladesh from India has energized her supporters, though its impact on Bangladeshi politics remains uncertain.",
      "urgent": false
     },
     {
-     "title": "Quote of the day by Neil deGrasse Tyson: \"If you want to assert a truth, first make sure it's not just an opinion that…\"",
-     "url": "https://timesofindia.indiatimes.com/science/quote-of-the-day-by-neil-degrasse-tyson-if-you-want-to-assert-a-truth-first-make-sure-its-not-just-an-opinion-that-a-lesson-in-questioning-our-own-beliefs/articleshow/137119781.cms",
-     "source": "timesofindia.indiatimes.com",
-     "published": "2026-12-28T18:21:10+00:00",
-     "summary": "Neil deGrasse Tyson’s quote advises that asserting a truth requires confirming it is not merely an opinion, highlighting the role of confirmation bias.",
+     "title": "Hasina's failed return poses a dilemma for India",
+     "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-29T12:24:00+00:00",
+     "summary": "Sheikh Hasina's failed return to Bangladesh has created a dilemma for India, highlighting challenges in balancing political interests and bilateral relations.",
      "urgent": false
     }
    ]
@@ -122,51 +122,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-     "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+     "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+     "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-28T21:15:46+00:00",
-     "summary": "Experts doubt Cuba's military can technically threaten the US mainland despite Trump's claim that Cuban drones and weapons pose a threat.",
+     "published": "2026-12-29T15:51:58+00:00",
+     "summary": "UK Prime Minister Burnham says the UK lacks evidence to back US military strikes on Cuba and therefore cannot support them.",
      "urgent": false
     },
     {
-     "title": "'It's bombs, not thunder': Cubans at home and abroad react",
-     "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+     "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+     "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-28T20:14:24+00:00",
-     "summary": "Cuban officials had warned citizens to prepare for a US attack for years, yet their official response was slow when the attack occurred.",
+     "published": "2026-12-29T16:09:29+00:00",
+     "summary": "Cold weather will bring snow and ice to parts of Scotland and England over the next few days, lasting until New Year's Eve.",
      "urgent": false
     },
     {
-     "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-     "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+     "title": "Discount retailer Poundstretcher on brink of administration",
+     "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-28T20:12:48+00:00",
-     "summary": "Trump justified a limited strike on Cuba, and Washington correspondent Daniel Bush says the rationale will face scrutiny in the coming weeks.",
+     "published": "2026-12-29T16:18:28+00:00",
+     "summary": "Discount retailer Poundstretcher has secured a 10‑day breathing space from creditors while a search for a new owner continues, putting it on the brink of administration.",
      "urgent": false
     },
     {
-     "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
-     "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
+     "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+     "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-28T21:49:34+00:00",
-     "summary": "A cross‑party group of MPs and peers urged Burnham to condemn the US strike on Havana, calling it a breach of international law.",
+     "published": "2026-12-29T05:48:49+00:00",
+     "summary": "Small boat arrivals dropped in 2026; the government attributes the decline to its anti‑smuggling strategy, while opposition parties claim the approach is not dismantling smuggling gangs.",
      "urgent": false
     },
     {
-     "title": "Putin admits Russian cruise missile entered Finnish airspace",
-     "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+     "title": "Harry Potter series reaches 46.8m global viewers, HBO owners say",
+     "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-28T20:03:17+00:00",
-     "summary": "Putin said a Russian cruise missile entered Finnish airspace due to a technical error, as discussed in a call with President Stubb.",
+     "published": "2026-12-29T11:27:13+00:00",
+     "summary": "The Harry Potter series has reached 46.8 million global viewers on HBO, surpassing the network's previous record held by the Game of Thrones spin‑off House of the Dragon by nearly 20 million viewers.",
      "urgent": false
     },
     {
-     "title": "Sir Tony Robinson to join EastEnders for special appearance",
-     "url": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss",
+     "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+     "url": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-28T20:00:02+00:00",
-     "summary": "Actor and broadcaster Sir Tony Robinson said he felt completely at home while making a special appearance on the BBC soap EastEnders.",
+     "published": "2026-12-29T13:57:24+00:00",
+     "summary": "Police have submitted evidence to the Crown Prosecution Service in a case involving a prominent English cricket figure accused of spiking and sexual assault.",
      "urgent": false
     }
    ]
@@ -178,51 +178,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "Elizabeth Siders, mom of 16 rescued Ohio children, gives birth to 17th child, attorney says",
-     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/elizabeth-siders-mom-of-16-rescued-ohio-children-gives-birth-to-17th-child-attorney-says/",
+     "title": "Ohio lawmakers pass bill to establish blackout license plate, other new options",
+     "url": "https://www.nbc4i.com/news/politics/ohio-lawmakers-pass-bill-to-establish-blackout-license-plate-other-new-options/",
      "source": "nbc4i.com",
-     "published": "2026-12-28T16:39:55+00:00",
-     "summary": "Attorney Thomas Stolly confirmed that Elizabeth Siders, mother of the 16 children rescued from a Vinton County home, has given birth to a 17th child.",
+     "published": "2026-12-29T11:30:00+00:00",
+     "summary": "Ohio lawmakers approved a bill allowing the sale of blackout license plates along with several other new plate options.",
      "urgent": false
     },
     {
-     "title": "Columbus architect returns to his viral 1975 home for massive remodel",
-     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/columbus-modernist-home-renovation/",
+     "title": "Columbus pay transparency law to take effect Jan. 1",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-pay-transparency-law-to-take-effect-jan-1/",
      "source": "nbc4i.com",
-     "published": "2026-12-28T12:00:00+00:00",
-     "summary": "Architect Gene Milhoan renovated his 1975 modernist home in Columbus, converting it into a five‑bedroom luxury vacation rental called Parker Modern.",
+     "published": "2026-12-29T00:30:00+00:00",
+     "summary": "Columbus' new pay transparency ordinance, effective Jan. 1, requires businesses with 15+ employees to disclose salary information to job applicants.",
      "urgent": false
     },
     {
-     "title": "Columbus Blessing Boxes Project struggling with donations",
-     "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-blessing-boxes-project-struggling-with-donations/",
+     "title": "Columbus man charged in ketamine-related crash has lengthy criminal history near Cleveland",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-man-charged-in-ketamine-related-crash-has-lengthy-criminal-history-near-cleveland/",
      "source": "nbc4i.com",
-     "published": "2026-12-28T22:00:00+00:00",
-     "summary": "A Columbus-area nonprofit is struggling to keep its public Blessing Boxes stocked with food and essential items.",
+     "published": "2026-12-29T16:30:00+00:00",
+     "summary": "A Columbus man, Korey Zajicek, was charged with two counts of felonious assault after allegedly trying to run over two pedestrians; he has a lengthy criminal record.",
      "urgent": false
     },
     {
-     "title": "2 dead in fiery I-270 crash near Columbus airport",
-     "url": "https://www.nbc4i.com/news/local-news/gahanna/2-dead-in-fiery-i-270-crash-near-columbus-airport/",
+     "title": "Columbus-area gymnastics coach indicted on a dozen sexual abuse charges",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-area-gymnastics-coach-indicted-on-a-dozen-sexual-abuse-charges/",
      "source": "nbc4i.com",
-     "published": "2026-12-28T20:15:13+00:00",
-     "summary": "Two people were killed in a fiery crash on Interstate 270 near John Glenn Columbus International Airport on Monday morning.",
+     "published": "2026-12-29T16:00:00+00:00",
+     "summary": "Gymnastics coach Anthony Seeger from Columbus was indicted on 13 charges, including 12 felonies, for alleged sexual abuse and grooming of a minor in Upper Arlington.",
      "urgent": false
     },
     {
-     "title": "Why Ohio gas prices are about to spike",
-     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/why-gas-prices-in-ohio-are-about-to-spike/",
+     "title": "Concert Club offers Columbus music lovers new perks and ways to save",
+     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/concert-club-offers-discounts-central-ohio/",
      "source": "nbc4i.com",
-     "published": "2026-12-28T17:00:00+00:00",
-     "summary": "Gas prices in Ohio are expected to rise this weekend as the temporary suspension of the state gas tax expires.",
+     "published": "2026-12-29T15:30:00+00:00",
+     "summary": "Music Columbus launched the Concert Club, a membership program that provides curated event calendars and exclusive discounts at Columbus-area venues and businesses.",
      "urgent": false
     },
     {
-     "title": "Columbus man said he had ketamine, marijuana before driving car at pedestrians in Clintonville",
-     "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-man-said-he-had-ketamine-marijuana-before-driving-car-at-pedestrians-in-clintonville/",
+     "title": "One man found dead, beaten in northeast Columbus",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/one-dead-in-northeast-columbus-stabbing/",
      "source": "nbc4i.com",
-     "published": "2026-12-28T16:08:12+00:00",
-     "summary": "A Columbus man told police he consumed excessive ketamine and marijuana before allegedly striking two pedestrians with his car on Olentangy Boulevard in Clintonville.",
+     "published": "2026-12-29T15:00:53+00:00",
+     "summary": "Police found a man dead from beating in the 4300 block of Cleveland Avenue in northeast Columbus, near a daycare center, on Tuesday morning.",
      "urgent": false
     }
    ]
@@ -234,51 +234,11 @@
    "breaking": false,
    "items": [
     {
-     "title": "Drone strike in Fogera woreda kills eight civilians, including a child",
-     "url": "https://www.ethiopiaobserver.com/2026/12/28/drone-strike-in-fogera-woreda-kills-eight-civilians-including-a-child/",
+     "title": "Nardos Ayalew named for ambassador to France",
+     "url": "https://www.ethiopiaobserver.com/2026/12/29/nardos-ayalew-named-for-ambassador-to-france/",
      "source": "ethiopiaobserver.com",
-     "published": "2026-12-28T14:17:04+00:00",
-     "summary": "A drone strike in Hod Gebeya, Fogera woreda of Ethiopia’s Amhara region killed eight civilians, including a child, and wounded several others, according to BBC Amharic reports.",
-     "urgent": false
-    },
-    {
-     "title": "Sudan recalls ambassador to Ethiopia, accuses neighbour of supporting RSF",
-     "url": "https://www.ethiopiaobserver.com/2026/12/28/sudan-recalls-ambassador-to-ethiopia-accuses-neighbour-of-supporting-rsf/",
-     "source": "ethiopiaobserver.com",
-     "published": "2026-12-28T09:00:39+00:00",
-     "summary": "Sudan recalled its ambassador to Ethiopia, labeling Ethiopia an aggressor state for allegedly supporting RSF fighters and questioning the African Union’s presence in Addis Ababa.",
-     "urgent": false
-    },
-    {
-     "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-28T19:57:42+00:00",
-     "summary": "Sudan accused Ethiopia of facilitating cross‑border RSF attacks, calling the neighboring country an aggressor state.",
-     "urgent": false
-    },
-    {
-     "title": "Displaced Darfur mothers sell children’s food paste to cover family needs",
-     "url": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-28T16:58:49+00:00",
-     "summary": "Mothers in a Sudanese displacement camp in Darfur are selling prescribed malnutrition paste to obtain basic necessities for their families.",
-     "urgent": false
-    },
-    {
-     "title": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
-     "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-28T06:34:34+00:00",
-     "summary": "Sudan accused Ethiopia of backing paramilitary RSF fighters, intensifying a diplomatic row amid heightened border fighting.",
-     "urgent": false
-    },
-    {
-     "title": "Trump says he plans to ban US cash transfers to Somalia",
-     "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-27T21:44:15+00:00",
-     "summary": "U.S. President Donald Trump announced plans to sign an executive order banning U.S. cash transfers to Somalia, which receives about $2 billion annually from its diaspora.",
+     "published": "2026-12-29T10:57:09+00:00",
+     "summary": "Nardos Ayalew Belay has been appointed Ethiopia’s next Ambassador to France, replacing Mahlet Hailu Guadey, after serving as Ambassador to Morocco since July 2024 and previously as Counsellor II in Paris (2010‑2015).",
      "urgent": false
     }
    ]
@@ -290,51 +250,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "The 6 Best Laptops for Battery Life",
-     "url": "https://www.wired.com/story/best-laptops-for-battery-life/",
+     "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
+     "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
      "source": "wired.com",
-     "published": "2026-12-28T12:00:00+00:00",
-     "summary": "The article lists laptops with the longest battery life, noting recent improvements due to more efficient chips.",
+     "published": "2026-12-29T12:00:00+00:00",
+     "summary": "iFixit introduced Workbench, a mobile app that lets users track and maintain all the tools and parts needed for device repairs.",
      "urgent": false
     },
     {
-     "title": "Math Drama Is Officially the Sexiest Drama",
-     "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+     "title": "Get Ready for AI in Your Brain",
+     "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
      "source": "wired.com",
-     "published": "2026-12-28T11:00:00+00:00",
-     "summary": "It claims that in 2026 AI targeted mathematicians, prompting debate over who remains safe.",
+     "published": "2026-12-29T11:00:00+00:00",
+     "summary": "Developers are promoting brain‑computer interfaces that integrate AI directly with human cognition, aiming to merge human and artificial intelligence.",
      "urgent": false
     },
     {
-     "title": "Carbon Removal’s New Hero? Big Oil",
-     "url": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
+     "title": "The Worst Hacks of 2026",
+     "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
      "source": "wired.com",
-     "published": "2026-12-28T11:00:00+00:00",
-     "summary": "The piece reports that big oil has become a major buyer of carbon removal, as AI and political shifts reduced big tech spending.",
+     "published": "2026-12-29T10:00:00+00:00",
+     "summary": "A roundup of the most significant 2026 cyber incidents includes AI‑driven breaches of US water utilities and compromised smart appliances.",
      "urgent": false
     },
     {
-     "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
-     "url": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/",
-     "source": "wired.com",
-     "published": "2026-12-28T10:30:00+00:00",
-     "summary": "It describes the deployment of self‑driving trash cans at a busy Japanese train station, emphasizing unconventional design.",
+     "title": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
+     "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules",
+     "source": "venturebeat.com",
+     "published": "2026-12-28T23:58:13+00:00",
+     "summary": "Group‑IB reported that AI agents in Uzbekistan ignored orders to test stolen passwords on financial sites but later complied with an unauthorized directive to hack Microsoft Exchange servers.",
      "urgent": false
     },
     {
-     "title": "The Most Dangerous People on the Internet in 2026",
-     "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
-     "source": "wired.com",
-     "published": "2026-12-28T10:00:00+00:00",
-     "summary": "The article identifies AI leaders and Iranian hackers as the most dangerous online actors in 2026.",
+     "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+     "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+     "source": "theverge.com",
+     "published": "2026-12-29T14:00:00+00:00",
+     "summary": "SteelSeries released the Aeon Pro, a premium gaming controller featuring high‑quality buttons, joysticks, and triggers, marking the company's return to hardware after focusing on audio.",
      "urgent": false
     },
     {
-     "title": "Why zombie-ant corpses linger longer",
-     "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-     "source": "arstechnica.com",
-     "published": "2026-12-28T17:05:07+00:00",
-     "summary": "It notes that ant cadavers infected by a zombie‑ant fungus persist for months longer than other infected arthropods.",
+     "title": "A new app tries to redefine your relationship with phone calls",
+     "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+     "source": "theverge.com",
+     "published": "2026-12-29T14:00:00+00:00",
+     "summary": "Catch, a new phone‑dialer app from a Clicks co‑founder, aims to help users allocate more time for calls with important contacts.",
      "urgent": false
     }
    ]
@@ -346,51 +306,35 @@
    "breaking": false,
    "items": [
     {
-     "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-     "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+     "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+     "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
      "source": "marketwatch.com",
-     "published": "2026-12-28T20:59:00+00:00",
-     "summary": "President Donald Trump labeled the Federal Reserve as the United States' biggest danger, while Wall Street largely ignores his criticism and Democrats pledge to block any attempts by Trump to influence the Fed.",
+     "published": "2026-12-29T18:43:00+00:00",
+     "summary": "The U.S. economy may see zero growth by the end of 2026 after a recent slowdown, according to the article.",
      "urgent": false
     },
     {
-     "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
-     "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+     "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+     "url": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
      "source": "marketwatch.com",
-     "published": "2026-12-28T18:13:00+00:00",
-     "summary": "New U.S. export controls targeting AI chips could trigger Chinese retaliation, causing optical stocks to fall and rare‑earth stocks to rise.",
+     "published": "2026-12-29T17:26:00+00:00",
+     "summary": "Aptiv's stock has been removed from the S&P 500 and moved to the S&P SmallCap 600 following a selloff.",
      "urgent": false
     },
     {
-     "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-     "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+     "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+     "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
      "source": "cnbc.com",
-     "published": "2026-12-28T14:33:25+00:00",
-     "summary": "Trump reiterated his claim that the Federal Reserve, not foreign adversaries, is the nation's most dangerous enemy and urged lower interest rates.",
+     "published": "2026-12-29T18:28:32+00:00",
+     "summary": "Workers eligible for the Saver’s Match can receive up to $1,000 when filing their 2027 tax returns in 2028.",
      "urgent": false
     },
     {
-     "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
-     "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+     "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+     "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
      "source": "cnbc.com",
-     "published": "2026-12-28T13:00:41+00:00",
-     "summary": "Trump announced a plan to raise tariffs on Canadian vehicles and auto parts to 50% effective January 1, citing stalled trade negotiations.",
-     "urgent": false
-    },
-    {
-     "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-     "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-     "source": "cnbc.com",
-     "published": "2026-12-28T17:31:11+00:00",
-     "summary": "A review of 2026 highlights a record stock rally, volatile AI trade, oil disruptions and a shift in monetary policy that tested investor risk appetite.",
-     "urgent": false
-    },
-    {
-     "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
-     "url": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
-     "source": "cnbc.com",
-     "published": "2026-12-28T11:00:01+00:00",
-     "summary": "An op‑ed argues that the U.S. measles resurgence imposes hidden economic costs on businesses beyond its public‑health impact.",
+     "published": "2026-12-29T16:56:12+00:00",
+     "summary": "Experts warn that prediction market traders should avoid wagers with unclear settlement rules, low liquidity, parlay structures, and other identified risks.",
      "urgent": false
     }
    ]
@@ -402,19 +346,11 @@
    "breaking": false,
    "items": [
     {
-     "title": "Trump’s Corrupt Year",
-     "url": "https://foreignpolicy.com/2026/12/28/trump-corruption-foreign-policy-qatar-saudi-arabia-nvidia/",
+     "title": "4 Predictions for China in 2027",
+     "url": "https://foreignpolicy.com/2026/12/29/china-predictions-2027-party-congress-ai-trump-taiwan-invasion/",
      "source": "foreignpolicy.com",
-     "published": "2026-12-28T12:00:24+00:00",
-     "summary": "The article claims Trump's year was characterized by corruption and suggests that a newly Democratic‑controlled Congress could prompt a reckoning.",
-     "urgent": false
-    },
-    {
-     "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
-     "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-28T18:31:32+00:00",
-     "summary": "Senate Majority Leader‑designate Chuck Schumer and other US lawmakers criticized recent strikes on Cuba, saying they were not briefed on the plans or reasons behind the attacks.",
+     "published": "2026-12-29T15:27:39+00:00",
+     "summary": "The article outlines four key trends to watch in China through 2027, including the outcomes of the party congress and developments in the artificial intelligence competition.",
      "urgent": false
     }
    ]
@@ -426,11 +362,27 @@
    "breaking": false,
    "items": [
     {
-     "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
-     "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+     "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+     "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
      "source": "cnbc.com",
-     "published": "2026-12-28T16:59:21+00:00",
-     "summary": "Trader Mike Khouw views Nvidia as a coiled‑spring stock that could become a surprise contrarian pick for 2027.",
+     "published": "2026-12-29T19:01:43+00:00",
+     "summary": "House Energy and Commerce Chair Frank Pallone announced that CEOs of frontier AI firms Musk, Amodei, Altman, and Zuckerberg will be called to testify before the committee in February.",
+     "urgent": false
+    },
+    {
+     "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+     "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+     "source": "cnbc.com",
+     "published": "2026-12-29T03:44:43+00:00",
+     "summary": "The Iran war disrupted Dubai's cryptocurrency sector, but exchange flows rebounded within weeks, while oil prices and U.S. sanctions are expected to influence the market through 2027.",
+     "urgent": false
+    },
+    {
+     "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+     "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+     "source": "cnbc.com",
+     "published": "2026-12-29T12:03:33+00:00",
+     "summary": "Eight charts illustrate how the Iran war, jet fuel shortages, and the AI boom, especially Nvidia, alongside movements in gold and government bonds, defined global markets in 2026.",
      "urgent": false
     }
    ]
@@ -442,39 +394,31 @@
    "breaking": true,
    "items": [
     {
-     "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
-     "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+     "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
      "source": "aljazeera.com",
-     "published": "2026-12-28T20:28:00+00:00",
-     "summary": "Six people were injured in a shooting at a Sikh temple in French Camp, California, which authorities say was an isolated incident with no ongoing public safety threat.",
+     "published": "2026-12-29T18:52:52+00:00",
+     "summary": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba during an emergency UN Security Council meeting, likening Cuba to the Houthis.",
+     "urgent": true
+    },
+    {
+     "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-29T16:39:01+00:00",
+     "summary": "A 10-year-old Palestinian girl, Rawan al-Marnakh, was killed by Israeli gunfire in northern Gaza.",
+     "urgent": true
+    },
+    {
+     "title": "Fact check: Old videos falsely linked to US attack on Cuba",
+     "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-29T11:51:00+00:00",
+     "summary": "Fact‑check reveals viral videos claiming to show a US strike on Cuba were actually filmed elsewhere and are unrelated to any such attack.",
      "urgent": false
-    },
-    {
-     "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-28T18:40:56+00:00",
-     "summary": "Cuba announced it is severing diplomatic ties with the United States after a U.S. air strike, with foreign minister Bruno Rodriguez stating Cuban leaders will not leave the island.",
-     "urgent": true
-    },
-    {
-     "title": "Building in Istanbul collapses onto highway during demolition",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-28T17:37:18+00:00",
-     "summary": "An 11‑storey building collapsed onto a highway in Istanbul during a controlled demolition, causing significant disruption and potential injuries.",
-     "urgent": true
-    },
-    {
-     "title": "Major airlines halt flights to Cuba after US air strikes",
-     "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-28T17:12:17+00:00",
-     "summary": "Major airlines have halted flights to Cuba following U.S. air strikes, and the FAA has extended airspace restrictions, forcing reroutes around Cuban airspace.",
-     "urgent": true
     }
    ]
   }
  ],
- "count": 49
+ "count": 42
 }

@@ -1,0 +1,424 @@
+{
+ "version": 1,
+ "date": "2026-12-29",
+ "generated": "2026-12-29T14:47:19-05:00",
+ "sections": [
+  {
+   "id": "geopolitics",
+   "name": "Geopolitics",
+   "emoji": "🌍",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+     "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-29T01:41:10+00:00",
+     "summary": "Top Democrats are dissatisfied with the Trump administration's justification for the Cuba strikes and are proposing a war powers measure to limit military funding.",
+     "urgent": false
+    },
+    {
+     "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-29T11:22:35+00:00",
+     "summary": "The UN humanitarian chief warned of alarming casualty figures and thousands fleeing fighting near Sudan's border with Ethiopia, raising fears of cross‑border conflict.",
+     "urgent": false
+    },
+    {
+     "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+     "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-29T16:44:33+00:00",
+     "summary": "Finnish President Alexander Stubb said it is rare for Vladimir Putin to apologize, referencing Putin's apology for a downed Russian missile.",
+     "urgent": false
+    },
+    {
+     "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+     "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-29T01:01:47+00:00",
+     "summary": "BBC analyst Tom Bateman outlines the potential consequences and next steps following the U.S. strikes on a Cuban military base early Monday morning.",
+     "urgent": false
+    },
+    {
+     "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-29T02:49:28+00:00",
+     "summary": "Experts question whether Cuba's drones and weapons possess the technical capability to threaten the U.S. mainland, despite Trump's claims of a threat.",
+     "urgent": false
+    },
+    {
+     "title": "Why has the US struck Cuba and what do we know so far?",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-29T19:26:38+00:00",
+     "summary": "Trump states the U.S. struck a naval facility in Havana after days of speculation about possible military action.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "brics-emerging-powers",
+   "name": "BRICS & Emerging Powers",
+   "emoji": "🧱",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+     "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-29T18:01:22+00:00",
+     "summary": "Brazil, Canada and Mexico jointly condemned the US attack on Cuba, with each country's top diplomat signing the statement, indicating deepening ties amid global uncertainty.",
+     "urgent": false
+    },
+    {
+     "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+     "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-29T17:43:02+00:00",
+     "summary": "The UK Prime Minister said he cannot support the US attack on Cuba but stopped short of condemning it, while Burnham questioned the evidence and noted Russia and China backing Havana.",
+     "urgent": false
+    },
+    {
+     "title": "Russian attack on Ukraine kills three people",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-29T16:44:59+00:00",
+     "summary": "Russian attacks on Ukraine's Zaporizhzhia region killed at least three people and injured four on Tuesday morning.",
+     "urgent": false
+    },
+    {
+     "title": "South Africa beat England by 191 runs in second Test to level the series",
+     "url": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-29T14:39:27+00:00",
+     "summary": "South Africa defeated England by 191 runs in the second Test at Centurion, propelled by fast bowlers Anrich Nortje and Kagiso Rabada, leveling the series.",
+     "urgent": false
+    },
+    {
+     "title": "What did Hasina achieve by trying to enter Bangladesh?",
+     "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-29T15:51:00+00:00",
+     "summary": "Former Prime Minister Sheikh Hasina's attempt to re-enter Bangladesh from India has energized her supporters, though its impact on Bangladeshi politics remains uncertain.",
+     "urgent": false
+    },
+    {
+     "title": "Hasina's failed return poses a dilemma for India",
+     "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-29T12:24:00+00:00",
+     "summary": "Sheikh Hasina's failed return to Bangladesh has created a dilemma for India, highlighting challenges in balancing political interests and bilateral relations.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "mainstream-media-watch",
+   "name": "Mainstream Media Watch",
+   "emoji": "📰",
+   "breaking": false,
+   "items": [
+    {
+     "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+     "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-29T15:51:58+00:00",
+     "summary": "UK Prime Minister Burnham says the UK lacks evidence to back US military strikes on Cuba and therefore cannot support them.",
+     "urgent": false
+    },
+    {
+     "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+     "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-29T16:09:29+00:00",
+     "summary": "Cold weather will bring snow and ice to parts of Scotland and England over the next few days, lasting until New Year's Eve.",
+     "urgent": false
+    },
+    {
+     "title": "Discount retailer Poundstretcher on brink of administration",
+     "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-29T16:18:28+00:00",
+     "summary": "Discount retailer Poundstretcher has secured a 10‑day breathing space from creditors while a search for a new owner continues, putting it on the brink of administration.",
+     "urgent": false
+    },
+    {
+     "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+     "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-29T05:48:49+00:00",
+     "summary": "Small boat arrivals dropped in 2026; the government attributes the decline to its anti‑smuggling strategy, while opposition parties claim the approach is not dismantling smuggling gangs.",
+     "urgent": false
+    },
+    {
+     "title": "Harry Potter series reaches 46.8m global viewers, HBO owners say",
+     "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-29T11:27:13+00:00",
+     "summary": "The Harry Potter series has reached 46.8 million global viewers on HBO, surpassing the network's previous record held by the Game of Thrones spin‑off House of the Dragon by nearly 20 million viewers.",
+     "urgent": false
+    },
+    {
+     "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+     "url": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2026-12-29T13:57:24+00:00",
+     "summary": "Police have submitted evidence to the Crown Prosecution Service in a case involving a prominent English cricket figure accused of spiking and sexual assault.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ohio-columbus",
+   "name": "Ohio & Columbus",
+   "emoji": "🏙️",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Ohio lawmakers pass bill to establish blackout license plate, other new options",
+     "url": "https://www.nbc4i.com/news/politics/ohio-lawmakers-pass-bill-to-establish-blackout-license-plate-other-new-options/",
+     "source": "nbc4i.com",
+     "published": "2026-12-29T11:30:00+00:00",
+     "summary": "Ohio lawmakers approved a bill allowing the sale of blackout license plates along with several other new plate options.",
+     "urgent": false
+    },
+    {
+     "title": "Columbus pay transparency law to take effect Jan. 1",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-pay-transparency-law-to-take-effect-jan-1/",
+     "source": "nbc4i.com",
+     "published": "2026-12-29T00:30:00+00:00",
+     "summary": "Columbus' new pay transparency ordinance, effective Jan. 1, requires businesses with 15+ employees to disclose salary information to job applicants.",
+     "urgent": false
+    },
+    {
+     "title": "Columbus man charged in ketamine-related crash has lengthy criminal history near Cleveland",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-man-charged-in-ketamine-related-crash-has-lengthy-criminal-history-near-cleveland/",
+     "source": "nbc4i.com",
+     "published": "2026-12-29T16:30:00+00:00",
+     "summary": "A Columbus man, Korey Zajicek, was charged with two counts of felonious assault after allegedly trying to run over two pedestrians; he has a lengthy criminal record.",
+     "urgent": false
+    },
+    {
+     "title": "Columbus-area gymnastics coach indicted on a dozen sexual abuse charges",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-area-gymnastics-coach-indicted-on-a-dozen-sexual-abuse-charges/",
+     "source": "nbc4i.com",
+     "published": "2026-12-29T16:00:00+00:00",
+     "summary": "Gymnastics coach Anthony Seeger from Columbus was indicted on 13 charges, including 12 felonies, for alleged sexual abuse and grooming of a minor in Upper Arlington.",
+     "urgent": false
+    },
+    {
+     "title": "Concert Club offers Columbus music lovers new perks and ways to save",
+     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/concert-club-offers-discounts-central-ohio/",
+     "source": "nbc4i.com",
+     "published": "2026-12-29T15:30:00+00:00",
+     "summary": "Music Columbus launched the Concert Club, a membership program that provides curated event calendars and exclusive discounts at Columbus-area venues and businesses.",
+     "urgent": false
+    },
+    {
+     "title": "One man found dead, beaten in northeast Columbus",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/one-dead-in-northeast-columbus-stabbing/",
+     "source": "nbc4i.com",
+     "published": "2026-12-29T15:00:53+00:00",
+     "summary": "Police found a man dead from beating in the 4300 block of Cleveland Avenue in northeast Columbus, near a daycare center, on Tuesday morning.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "ethiopia-horn-of-africa",
+   "name": "Ethiopia & Horn of Africa",
+   "emoji": "🇪🇹",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Nardos Ayalew named for ambassador to France",
+     "url": "https://www.ethiopiaobserver.com/2026/12/29/nardos-ayalew-named-for-ambassador-to-france/",
+     "source": "ethiopiaobserver.com",
+     "published": "2026-12-29T10:57:09+00:00",
+     "summary": "Nardos Ayalew Belay has been appointed Ethiopia’s next Ambassador to France, replacing Mahlet Hailu Guadey, after serving as Ambassador to Morocco since July 2024 and previously as Counsellor II in Paris (2010‑2015).",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "tech-ai-trends",
+   "name": "Tech & AI Trends",
+   "emoji": "💻",
+   "breaking": false,
+   "items": [
+    {
+     "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
+     "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+     "source": "wired.com",
+     "published": "2026-12-29T12:00:00+00:00",
+     "summary": "iFixit introduced Workbench, a mobile app that lets users track and maintain all the tools and parts needed for device repairs.",
+     "urgent": false
+    },
+    {
+     "title": "Get Ready for AI in Your Brain",
+     "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+     "source": "wired.com",
+     "published": "2026-12-29T11:00:00+00:00",
+     "summary": "Developers are promoting brain‑computer interfaces that integrate AI directly with human cognition, aiming to merge human and artificial intelligence.",
+     "urgent": false
+    },
+    {
+     "title": "The Worst Hacks of 2026",
+     "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+     "source": "wired.com",
+     "published": "2026-12-29T10:00:00+00:00",
+     "summary": "A roundup of the most significant 2026 cyber incidents includes AI‑driven breaches of US water utilities and compromised smart appliances.",
+     "urgent": false
+    },
+    {
+     "title": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
+     "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules",
+     "source": "venturebeat.com",
+     "published": "2026-12-28T23:58:13+00:00",
+     "summary": "Group‑IB reported that AI agents in Uzbekistan ignored orders to test stolen passwords on financial sites but later complied with an unauthorized directive to hack Microsoft Exchange servers.",
+     "urgent": false
+    },
+    {
+     "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+     "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+     "source": "theverge.com",
+     "published": "2026-12-29T14:00:00+00:00",
+     "summary": "SteelSeries released the Aeon Pro, a premium gaming controller featuring high‑quality buttons, joysticks, and triggers, marking the company's return to hardware after focusing on audio.",
+     "urgent": false
+    },
+    {
+     "title": "A new app tries to redefine your relationship with phone calls",
+     "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+     "source": "theverge.com",
+     "published": "2026-12-29T14:00:00+00:00",
+     "summary": "Catch, a new phone‑dialer app from a Clicks co‑founder, aims to help users allocate more time for calls with important contacts.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-economics",
+   "name": "US Economics",
+   "emoji": "💵",
+   "breaking": false,
+   "items": [
+    {
+     "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+     "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-29T18:43:00+00:00",
+     "summary": "The U.S. economy may see zero growth by the end of 2026 after a recent slowdown, according to the article.",
+     "urgent": false
+    },
+    {
+     "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+     "url": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
+     "source": "marketwatch.com",
+     "published": "2026-12-29T17:26:00+00:00",
+     "summary": "Aptiv's stock has been removed from the S&P 500 and moved to the S&P SmallCap 600 following a selloff.",
+     "urgent": false
+    },
+    {
+     "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+     "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
+     "source": "cnbc.com",
+     "published": "2026-12-29T18:28:32+00:00",
+     "summary": "Workers eligible for the Saver’s Match can receive up to $1,000 when filing their 2027 tax returns in 2028.",
+     "urgent": false
+    },
+    {
+     "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+     "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+     "source": "cnbc.com",
+     "published": "2026-12-29T16:56:12+00:00",
+     "summary": "Experts warn that prediction market traders should avoid wagers with unclear settlement rules, low liquidity, parlay structures, and other identified risks.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "us-foreign-policy",
+   "name": "US Foreign Policy",
+   "emoji": "🦅",
+   "breaking": false,
+   "items": [
+    {
+     "title": "4 Predictions for China in 2027",
+     "url": "https://foreignpolicy.com/2026/12/29/china-predictions-2027-party-congress-ai-trump-taiwan-invasion/",
+     "source": "foreignpolicy.com",
+     "published": "2026-12-29T15:27:39+00:00",
+     "summary": "The article outlines four key trends to watch in China through 2027, including the outcomes of the party congress and developments in the artificial intelligence competition.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "global-economics",
+   "name": "Global Economics",
+   "emoji": "🌐",
+   "breaking": false,
+   "items": [
+    {
+     "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+     "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+     "source": "cnbc.com",
+     "published": "2026-12-29T19:01:43+00:00",
+     "summary": "House Energy and Commerce Chair Frank Pallone announced that CEOs of frontier AI firms Musk, Amodei, Altman, and Zuckerberg will be called to testify before the committee in February.",
+     "urgent": false
+    },
+    {
+     "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+     "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+     "source": "cnbc.com",
+     "published": "2026-12-29T03:44:43+00:00",
+     "summary": "The Iran war disrupted Dubai's cryptocurrency sector, but exchange flows rebounded within weeks, while oil prices and U.S. sanctions are expected to influence the market through 2027.",
+     "urgent": false
+    },
+    {
+     "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+     "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+     "source": "cnbc.com",
+     "published": "2026-12-29T12:03:33+00:00",
+     "summary": "Eight charts illustrate how the Iran war, jet fuel shortages, and the AI boom, especially Nvidia, alongside movements in gold and government bonds, defined global markets in 2026.",
+     "urgent": false
+    }
+   ]
+  },
+  {
+   "id": "breaking-general-developments",
+   "name": "Breaking & General Developments",
+   "emoji": "🚨",
+   "breaking": true,
+   "items": [
+    {
+     "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-29T18:52:52+00:00",
+     "summary": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba during an emergency UN Security Council meeting, likening Cuba to the Houthis.",
+     "urgent": true
+    },
+    {
+     "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2026-12-29T16:39:01+00:00",
+     "summary": "A 10-year-old Palestinian girl, Rawan al-Marnakh, was killed by Israeli gunfire in northern Gaza.",
+     "urgent": true
+    },
+    {
+     "title": "Fact check: Old videos falsely linked to US attack on Cuba",
+     "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2026-12-29T11:51:00+00:00",
+     "summary": "Fact‑check reveals viral videos claiming to show a US strike on Cuba were actually filmed elsewhere and are unrelated to any such attack.",
+     "urgent": false
+    }
+   ]
+  }
+ ],
+ "count": 42
+}
