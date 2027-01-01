@@ -1,7 +1,7 @@
 {
  "version": 1,
- "date": "2026-12-31",
- "generated": "2026-12-31T14:41:51-05:00",
+ "date": "2027-01-01",
+ "generated": "2027-01-01T14:38:57-05:00",
  "sections": [
   {
    "id": "geopolitics",
@@ -10,51 +10,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+     "title": "Inside Havana shipyard targeted by US strikes",
+     "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-31T12:33:17+00:00",
-     "summary": "Iran warned it is 'locked and loaded' amid reports that President Trump discussed resuming major US combat operations, prompting oil prices to rise over 6%.",
+     "published": "2027-01-01T17:12:38+00:00",
+     "summary": "BBC correspondent Will Grant reports on the destroyed Cuban military facility and naval shipyard in Havana following a recent US strike.",
      "urgent": false
     },
     {
-     "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+     "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2027-01-01T18:18:02+00:00",
+     "summary": "Cuban military officials claim the drones targeted in the US strike were defensive, noting the complex housed up to 30 aerial and 50 naval drones not intended for offensive use.",
+     "urgent": false
+    },
+    {
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "source": "bbc.co.uk",
+     "published": "2027-01-01T04:10:27+00:00",
+     "summary": "The US has raised auto tariffs on Canada, a move experts warn could disrupt the North American automotive sector, the world's second‑largest after China.",
+     "urgent": false
+    },
+    {
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-31T14:55:56+00:00",
-     "summary": "Russia and Ukraine exchanged hundreds of prisoners during a new-year ceasefire, but a Russian drone killed a teenager in Kharkiv on the first day of the 48‑hour truce.",
+     "published": "2026-12-31T20:15:31+00:00",
+     "summary": "A 48‑hour ceasefire between Russia and Ukraine is largely holding, though both sides report violations and Ukraine says three people were killed on the first day.",
      "urgent": false
     },
     {
-     "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-     "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-31T08:35:33+00:00",
-     "summary": "Cuban citizens told the BBC they desire better living conditions but doubt US strikes will help, expressing concern after the recent US airstrikes on Cuba.",
-     "urgent": false
-    },
-    {
-     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-31T10:52:37+00:00",
-     "summary": "Al Jazeera cameraman Al‑Tayeb Hassan was killed in a drone strike on a hotel in Gedaref, Sudan, amid multiple explosions reported in the city.",
-     "urgent": false
-    },
-    {
-     "title": "After US airstrikes, an uneasy calm in Havana",
-     "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-xml-mrss",
+     "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+     "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-xml-mrss",
      "source": "dw.com",
-     "published": "2026-12-31T15:46:00+00:00",
-     "summary": "Following US airstrikes, Havana shows a superficial calm with open markets and busy cafés, but fear persists over potential further strikes or diplomatic resolution.",
+     "published": "2026-12-31T21:01:00+00:00",
+     "summary": "Pakistan's military reports that clashes with Baloch rebels resulted in 45 militants and 23 soldiers killed across Balochistan and a neighboring province near Afghanistan.",
      "urgent": false
     },
     {
-     "title": "Could the war in Sudan spread beyond its borders?",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+     "title": "What might happen if the global cost of living crisis continues?",
+     "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
      "source": "aljazeera.com",
-     "published": "2026-12-31T19:24:50+00:00",
-     "summary": "The conflict in Sudan risks spilling over its borders as tensions rise between Khartoum and Addis Ababa.",
+     "published": "2027-01-01T18:37:02+00:00",
+     "summary": "Governments are confronting the domestic effects of the global cost‑of‑living crisis as international pressures persist.",
      "urgent": false
     }
    ]
@@ -66,11 +66,35 @@
    "breaking": false,
    "items": [
     {
-     "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-     "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+     "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+     "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
      "source": "aljazeera.com",
-     "published": "2026-12-31T16:58:52+00:00",
-     "summary": "Former Panamanian president Martinelli was sentenced to ten years in prison for money laundering after taking bribes from Brazil's Odebrecht during his 2009‑2014 term.",
+     "published": "2027-01-01T17:33:51+00:00",
+     "summary": "Avalanches in Indian-administered Kashmir killed 72 people and left many missing, cutting off the villages of Gund Gul Sheikh and Abdulahan.",
+     "urgent": false
+    },
+    {
+     "title": "Chinese astronauts ring in 2027 from orbit",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2027-01-01T16:30:47+00:00",
+     "summary": "Three Chinese astronauts aboard the Tiangong Space Station celebrated the arrival of 2027 from an orbit of 400 km above Earth.",
+     "urgent": false
+    },
+    {
+     "title": "Kashmiri man mourns 28 family members killed in avalanche",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2027-01-01T15:42:13+00:00",
+     "summary": "An avalanche in the Gurez Valley of Indian-administered Kashmir resulted in at least 73 feared deaths, prompting a Kashmiri man to mourn 28 family members.",
+     "urgent": false
+    },
+    {
+     "title": "Can Japan break China's grip on rare earths?",
+     "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-world-4025-xml-mrss",
+     "source": "dw.com",
+     "published": "2027-01-01T12:00:00+00:00",
+     "summary": "Japan is pursuing its own rare‑earth supply chain to reduce dependence on China amid heightened territorial and security tensions.",
      "urgent": false
     },
     {
@@ -78,39 +102,15 @@
      "url": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-world-4025-xml-mrss",
      "source": "dw.com",
      "published": "2026-12-31T18:22:00+00:00",
-     "summary": "India's burgeoning space start‑up sector and increased investment have not yet positioned the country as a major player in the global commercial space market.",
+     "summary": "Despite growing investment and a burgeoning start‑up sector, Indian space companies have not yet become a major player in the global commercial space market.",
      "urgent": false
     },
     {
-     "title": "45 militants, 23 Pak soldiers killed in clashes in Balochistan and Khyber Pakhtunkhwa",
-     "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-army-says-18-soldiers-killed-in-militant-attack-in-balochistan/articleshow/137205661.cms",
+     "title": "Indian nurse Neeraj Datta's murder in Canada: Accused Michael Lavergne was identified as a 'significant threat', had a long criminal history",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/indian-nurse-neeraj-dattas-murder-in-canada-accused-michael-lavergne-was-identified-as-a-significant-threat-had-a-long-criminal-history/articleshow/137233134.cms",
      "source": "timesofindia.indiatimes.com",
-     "published": "2026-12-31T16:33:16+00:00",
-     "summary": "Pakistan's army reported 18 soldiers killed and 23 militants dead in clashes in Noshki, Balochistan, while in Khyber Pakhtunkhwa forces killed 22 TTP militants and lost five soldiers.",
-     "urgent": false
-    },
-    {
-     "title": "'Amit Shah has raised a storm': Pak minister jabs Zardari, Bilawal over Sindh plans",
-     "url": "https://timesofindia.indiatimes.com/world/pakistan/amit-shah-has-raised-a-storm-in-india-khawaja-asif-accuses-zardari-bilawal-of-giving-new-delhi-an-opportunity-to-target-islamabad/articleshow/137202916.cms",
-     "source": "timesofindia.indiatimes.com",
-     "published": "2026-12-31T14:37:32+00:00",
-     "summary": "Pakistani defence minister Khawaja Asif warned that criticism of Sindh and Karachi division proposals by Zardari and Bilawal could deepen divisions and be exploited by India.",
-     "urgent": false
-    },
-    {
-     "title": "WHO reports possible fourth MERS infection in China",
-     "url": "https://timesofindia.indiatimes.com/world/china/who-reports-possible-fourth-mers-infection-in-china-after-household-contact-of-patient-tests-positive/articleshow/137203385.cms",
-     "source": "timesofindia.indiatimes.com",
-     "published": "2026-12-31T14:29:17+00:00",
-     "summary": "The World Health Organization reported a possible fourth case of MERS infection in China.",
-     "urgent": false
-    },
-    {
-     "title": "‘Surrender? Never’: Cuba president defies Trump after US strikes",
-     "url": "https://timesofindia.indiatimes.com/world/us/surrender-never-cuba-president-defies-trump-after-us-strikes-claims-pots-and-pans-factory-hit/articleshow/137201853.cms",
-     "source": "timesofindia.indiatimes.com",
-     "published": "2026-12-31T13:30:04+00:00",
-     "summary": "Cuban president rejected U.S. pressure, stating he would never surrender following U.S. strikes, defying former President Trump.",
+     "published": "2027-01-01T19:07:02+00:00",
+     "summary": "In Canada, Indian nurse Neeraj Datta was murdered; the accused, Michael Lavergne, was previously flagged as a significant threat with an extensive criminal record.",
      "urgent": false
     }
    ]
@@ -122,51 +122,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "title": "Storm Eric brings snow and ice for parts of the UK",
+     "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-31T17:53:40+00:00",
-     "summary": "An avalanche in a remote Kashmir valley killed at least 31 people and left dozens missing, with rescue operations ongoing.",
+     "published": "2027-01-01T19:31:21+00:00",
+     "summary": "Ice warnings have been issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption across parts of the UK.",
      "urgent": false
     },
     {
-     "title": "Trump signs legislation to ban Chinese cars from US market",
-     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "title": "Energy bills rise for millions as price cap jumps by 26%",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-31T07:20:23+00:00",
-     "summary": "President Trump signed a law banning Chinese-made cars from the U.S. market, citing national security and job concerns.",
+     "published": "2027-01-01T10:43:50+00:00",
+     "summary": "Ofgem's new price cap has taken effect, raising domestic energy costs by 26% for customers on variable tariffs in England, Scotland and Wales.",
      "urgent": false
     },
     {
-     "title": "'This is no way to live': Cubans call for change after US strikes",
-     "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+     "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-31T17:51:20+00:00",
-     "summary": "Cubans in Havana expressed to the BBC that they want political change after recent U.S. strikes.",
+     "published": "2027-01-01T19:10:11+00:00",
+     "summary": "The UK Foreign Office says staff were temporarily withdrawn from its embassy in Iran, while US President Donald Trump said no imminent action against Iran is planned.",
      "urgent": false
     },
     {
-     "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-     "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+     "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-31T10:11:44+00:00",
-     "summary": "A New Mexico legislative commission investigating the Epstein case alleges a UK woman was trafficked to Epstein’s ranch and criticizes prior law‑enforcement failures.",
+     "published": "2027-01-01T17:37:50+00:00",
+     "summary": "Kashmir villagers told the BBC they spent days digging for avalanche survivors after mobile networks went down and roads were blocked.",
      "urgent": false
     },
     {
-     "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-     "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+     "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
+     "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-31T12:34:04+00:00",
-     "summary": "Storm Eric is forecast to bring snow, ice and strong winds to parts of the UK as New Year celebrations approach.",
+     "published": "2027-01-01T14:22:43+00:00",
+     "summary": "Ukraine says six civilians have been killed since a 48‑hour New Year ceasefire began on Wednesday evening amid Russian attacks.",
      "urgent": false
     },
     {
-     "title": "Mother found dead at Dulwich home helped women flee violence, family say",
-     "url": "https://www.bbc.co.uk/news/articles/cqvggpd251g3o?at_medium=RSS&at_campaign=rss",
+     "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+     "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
      "source": "bbc.co.uk",
-     "published": "2026-12-31T15:45:42+00:00",
-     "summary": "Melanie Carew, who helped women escape violence, was found dead at her Dulwich home, according to her family.",
+     "published": "2027-01-01T15:21:46+00:00",
+     "summary": "One year after the deadly fire at the Crans‑Montana ski resort, the community remembers the 41 victims while survivors with severe injuries continue rebuilding their lives.",
      "urgent": false
     }
    ]
@@ -178,51 +178,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "What is freezing fog? Icy roads, misty snow cause Columbus-area spinouts",
-     "url": "https://www.nbc4i.com/weather/what-is-freezing-fog-icy-roads-misty-snow-cause-columbus-area-spinouts/",
+     "title": "Child dead after shooting near north Columbus store",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/one-hosptialized-after-shooting-near-north-colulmbus-store/",
      "source": "nbc4i.com",
-     "published": "2026-12-31T16:17:05+00:00",
-     "summary": "Freezing fog and light snow caused slick roads on Columbus highways Thursday morning, leading to multiple spinouts and major delays on both the east and west sides of the city.",
+     "published": "2026-12-31T23:17:57+00:00",
+     "summary": "One person was killed in a shooting near a north Columbus store on Thursday evening.",
      "urgent": false
     },
     {
-     "title": "4Ever Home: Loving, smart dog is ready for adoption",
-     "url": "https://www.nbc4i.com/news/4everhome/4ever-home-loving-smart-dog-is-ready-for-adoption/",
+     "title": "One dead after reported shooting in North Linden on Friday morning",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/one-dead-in-north-linden-shooting-on-friday-morning/",
      "source": "nbc4i.com",
-     "published": "2026-12-31T16:30:00+00:00",
-     "summary": "Pfeiffer, a loving and smart dog, is available for adoption at the Franklin County Dog Shelter and Adoption Center.",
+     "published": "2027-01-01T15:51:56+00:00",
+     "summary": "A shooting in the North Linden neighborhood's 3400 block of Homestead Drive early Friday morning resulted in one death.",
      "urgent": false
     },
     {
-     "title": "WCMH's 2026 Year in Review: The biggest stories and moments from the past year",
-     "url": "https://www.nbc4i.com/news/local-news/columbus/wcmhs-2026-year-in-review-the-biggest-stories-and-moments-from-the-past-year/",
+     "title": "The top trending Google searches in Columbus and the U.S. in 2026",
+     "url": "https://www.nbc4i.com/news/data-desk-ohio/the-top-trending-searches-in-columbus-and-the-u-s-in-2026/",
      "source": "nbc4i.com",
-     "published": "2026-12-31T15:00:00+00:00",
-     "summary": "WCMH's 2026 Year in Review recaps the top political, sports, crime, and weather stories from the Columbus area over the past 12 months and previews coverage for 2027.",
+     "published": "2027-01-01T15:30:00+00:00",
+     "summary": "Google released its list of top trending searches for Columbus and the United States for the year 2026.",
      "urgent": false
     },
     {
-     "title": "2 indicted in fatal shooting at Short North bar",
-     "url": "https://www.nbc4i.com/news/local-news/columbus/2-indicted-in-fatal-shooting-at-short-north-bar/",
+     "title": "Columbus weekend events Jan. 1-3, 2027: New Year's edition",
+     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/columbus-new-year-weekend-events/",
      "source": "nbc4i.com",
-     "published": "2026-12-31T14:00:00+00:00",
-     "summary": "Two men were indicted on Wednesday for their roles in a fatal shooting at a bar in Columbus's Short North neighborhood.",
+     "published": "2027-01-01T13:00:00+00:00",
+     "summary": "Columbus-area events for the first weekend of 2027 include live music, comedy shows, holiday light displays, and Ohio State sports.",
      "urgent": false
     },
     {
-     "title": "Pierogi, giant fish: Seven Ohio NYE drops to ring in 2027",
-     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/pierogi-giant-fish-seven-ohio-nye-drops-to-ring-in-2027/",
+     "title": "See Governor-elect Amy Acton, Ohio politicians' New Year's resolutions",
+     "url": "https://www.nbc4i.com/news/politics/see-governor-elect-amy-acton-ohio-politicians-new-years-resolutions/",
      "source": "nbc4i.com",
-     "published": "2026-12-31T13:00:00+00:00",
-     "summary": "Ohio municipalities are creating unique New Year's Eve drops, including giant popcorn balls and an illuminated sausage, as alternatives to New York's crystal ball.",
+     "published": "2027-01-01T11:30:00+00:00",
+     "summary": "Governor‑elect Amy Acton and other Ohio officials shared their New Year’s resolutions for 2027.",
      "urgent": false
     },
     {
-     "title": "Holiday shopping hours: What's open and closed on New Year's?",
-     "url": "https://www.nbc4i.com/news/local-news/central-ohio-news/columbus-retailer-new-years-hours/",
+     "title": "What's coming to Columbus in 2027?",
+     "url": "https://www.nbc4i.com/news/local-news/columbus/whats-coming-to-columbus-in-2027/",
      "source": "nbc4i.com",
-     "published": "2026-12-31T12:00:00+00:00",
-     "summary": "Columbus-area retailers, grocery stores, and restaurants will have modified hours on New Year's Eve and New Year's Day.",
+     "published": "2027-01-01T00:00:00+00:00",
+     "summary": "Columbus tourism officials promoted the city as an ideal destination for visitors in 2027, highlighting new attractions and experiences.",
      "urgent": false
     }
    ]
@@ -234,11 +234,11 @@
    "breaking": false,
    "items": [
     {
-     "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-31T13:48:53+00:00",
-     "summary": "27 Al Jazeera journalists have been killed in conflicts ranging from Iraq to Sudan since 1996.",
+     "title": "Abune Mathias warns of migration risks and plight of migrants facing death sentences",
+     "url": "https://www.ethiopiaobserver.com/2027/01/01/abune-mathias-warns-of-migration-risks-and-plight-of-migrants-facing-death-sentences/",
+     "source": "ethiopiaobserver.com",
+     "published": "2027-01-01T00:02:06+00:00",
+     "summary": "Patriarch Abune Mathias warned that poverty, economic hardship, war and oppression drive Ethiopians to migrate, and many migrants die en route, leaving families unaware of their fate.",
      "urgent": false
     }
    ]
@@ -250,51 +250,51 @@
    "breaking": false,
    "items": [
     {
-     "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
-     "url": "https://www.wired.com/story/best-air-purifiers/",
+     "title": "Best Humidifier for Home, Travel & More (2026)",
+     "url": "https://www.wired.com/story/best-humidifiers/",
      "source": "wired.com",
-     "published": "2026-12-31T11:30:00+00:00",
-     "summary": "The article reviews top air purifiers for various rooms, highlighting their ability to protect homes from allergens and other pollutants.",
+     "published": "2027-01-01T11:34:00+00:00",
+     "summary": "The article lists top humidifiers for home and travel, highlighting quiet bedroom models and warm‑mist options for cold nights.",
      "urgent": false
     },
     {
-     "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-     "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+     "title": "Dyson Promo Codes: 25% Off in January 2027",
+     "url": "https://www.wired.com/story/dyson-cordless-vacuum-promo-code/",
      "source": "wired.com",
-     "published": "2026-12-31T10:30:00+00:00",
-     "summary": "A nurse explains that AI medical scribes will likely record and transcribe future appointments, outlining potential benefits, risks, and patient rights.",
+     "published": "2027-01-01T06:00:00+00:00",
+     "summary": "It offers Dyson coupon codes for January 2027, including 25% off overall and specific discounts up to $600 on vacuums and $150 on Airwraps.",
      "urgent": false
     },
     {
-     "title": "What made California storms bad enough to postpone the Rose Parade",
-     "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-     "source": "theverge.com",
-     "published": "2026-12-31T19:24:54+00:00",
-     "summary": "Severe rainstorms in California caused extreme rainfall forecasts and life‑threatening flash floods, leading officials to postpone the annual Rose Parade.",
+     "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+     "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+     "source": "arstechnica.com",
+     "published": "2027-01-01T19:01:50+00:00",
+     "summary": "Researchers show that the mathematics of soap solution flow past an obstacle can replicate exotic quantum vortex behavior.",
      "urgent": false
     },
     {
-     "title": "2026: a year in art on The Verge",
-     "url": "https://www.theverge.com/tech/1063368/art-2026-best",
-     "source": "theverge.com",
-     "published": "2026-12-31T13:00:00+00:00",
-     "summary": "The Verge recaps 2026 as a year marked by a data‑center backlash, Apple’s 50th anniversary, AI developments, and projects like a 3D‑printed Gadsden snake for a gun story.",
+     "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+     "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+     "source": "arstechnica.com",
+     "published": "2027-01-01T14:11:07+00:00",
+     "summary": "Disney released the full trailer for season two of Ahsoka, featuring a character quote about visions of gods, wars, and the dark side.",
      "urgent": false
     },
     {
-     "title": "2026’s biggest power play",
-     "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-     "source": "theverge.com",
-     "published": "2026-12-31T12:00:00+00:00",
-     "summary": "Meta’s new AI data center in rural Louisiana is projected to use three times the annual electricity of New Orleans, prompting Entergy to plan three gas plants to meet the $27 billion project's power needs.",
+     "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+     "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+     "source": "arstechnica.com",
+     "published": "2027-01-01T12:00:59+00:00",
+     "summary": "The piece discusses a surge in Physical AI applications across work, warfare, and robotics supply chains, while noting early signs of a potential slowdown.",
      "urgent": false
     },
     {
-     "title": "Trump signs ban on prediction market gambling involving war and death",
-     "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+     "title": "Google raises Pixel 11 prices by up to $350",
+     "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
      "source": "theverge.com",
-     "published": "2026-12-30T18:25:25+00:00",
-     "summary": "President Trump signed legislation expanding bans on prediction‑market contracts related to war and death, giving the CFTC broader authority to block such wagers.",
+     "published": "2027-01-01T18:03:32+00:00",
+     "summary": "Google increased prices for the Pixel 11 lineup, with the 512 GB model rising to $1,099 and the base Pixel 11 Pro 256 GB model jumping to $1,199.",
      "urgent": false
     }
    ]
@@ -306,19 +306,11 @@
    "breaking": false,
    "items": [
     {
-     "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-     "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-     "source": "marketwatch.com",
-     "published": "2026-12-31T18:43:00+00:00",
-     "summary": "The bond market signals a potential 5% correction for stocks and the economy before 2027, with economists warning that a crack could trigger a bond rally.",
-     "urgent": false
-    },
-    {
-     "title": "How the stock market has been transformed heading into 2027",
-     "url": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-     "source": "marketwatch.com",
-     "published": "2026-12-31T18:16:00+00:00",
-     "summary": "The stock market's evolution toward 2027 is highlighted alongside strong job markets, cheaper housing, and advice for retirees to worry less.",
+     "title": "Trump hikes Canada auto tariffs to 35%",
+     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+     "source": "cnbc.com",
+     "published": "2026-12-31T23:22:08+00:00",
+     "summary": "The White House announced that President Trump increased tariffs on Canadian automobiles to 35% as a response to Canadian actions it says undermine U.S. national security.",
      "urgent": false
     },
     {
@@ -326,31 +318,7 @@
      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
      "source": "cnbc.com",
      "published": "2026-12-31T19:21:31+00:00",
-     "summary": "Copper futures surged to their highest level since July 2025 after a 15% U.S. tariff on refined copper imports was imposed, with the duty set to rise to 30% in 2028.",
-     "urgent": false
-    },
-    {
-     "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-     "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-     "source": "cnbc.com",
-     "published": "2026-12-30T19:43:41+00:00",
-     "summary": "Federal Reserve minutes from the Dec. 8‑9 meeting indicate officials anticipate additional rate hikes, with some open to larger increases.",
-     "urgent": false
-    },
-    {
-     "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-     "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-     "source": "cnbc.com",
-     "published": "2026-12-31T12:27:24+00:00",
-     "summary": "A New York federal judge issued a stay on approvals for single‑stock perpetual futures at Kalshi, Coinbase Derivatives, and Bitnomial pending a legal challenge.",
-     "urgent": false
-    },
-    {
-     "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
-     "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
-     "source": "cnbc.com",
-     "published": "2026-12-30T18:14:38+00:00",
-     "summary": "College students are increasingly willing to wait long lines at in‑person career fairs to speak directly with recruiters for internships and entry‑level positions.",
+     "summary": "Copper futures surged, marking the biggest jump since July 2025, after Trump imposed a 15% tariff on refined copper imports effective Jan. 1, with the duty set to rise to 30% by 2028.",
      "urgent": false
     }
    ]
@@ -360,24 +328,7 @@
    "name": "US Foreign Policy",
    "emoji": "🦅",
    "breaking": false,
-   "items": [
-    {
-     "title": "The Biggest Challenges Trump Faces in His Third Year",
-     "url": "https://foreignpolicy.com/2026/12/31/trump-biggest-challenges-2027-ukraine-china-iran-energy-trade-congress/",
-     "source": "foreignpolicy.com",
-     "published": "2026-12-31T12:00:56+00:00",
-     "summary": "Trump faces heightened challenges in his third year as the Democratic-controlled Congress limits his legislative agenda.",
-     "urgent": false
-    },
-    {
-     "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-     "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-30T18:49:24+00:00",
-     "summary": "Potential 2028 contenders Vance and Rubio must balance Trump’s legacy ambitions with a dissatisfied Republican base following a Cuba attack.",
-     "urgent": false
-    }
-   ]
+   "items": []
   },
   {
    "id": "global-economics",
@@ -386,19 +337,27 @@
    "breaking": false,
    "items": [
     {
-     "title": "Household energy bills forecast to fall in spring - but by just 1%",
-     "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-     "source": "bbc.co.uk",
-     "published": "2026-12-31T09:21:59+00:00",
-     "summary": "Household energy bills are projected to fall roughly 1% in spring, yet remain high after a sharp January increase, according to Cornwall Insight.",
+     "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+     "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+     "source": "cnbc.com",
+     "published": "2027-01-01T05:01:01+00:00",
+     "summary": "The strongest El Niño since 1950 is expected to raise shipping costs and food prices in 2027 by disrupting crop production and freight routes.",
      "urgent": false
     },
     {
-     "title": "Energy investing outlook for 2027: Four themes to watch",
-     "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+     "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+     "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
      "source": "cnbc.com",
-     "published": "2026-12-31T17:02:05+00:00",
-     "summary": "The 2027 energy investing outlook identifies solar, wind, nuclear and battery storage as key themes and notes that many related stocks trade below analysts' median price targets.",
+     "published": "2026-12-31T17:45:33+00:00",
+     "summary": "The Saudi-led coalition reports discovering and removing 26 naval mines deployed by the Houthis at a southern Red Sea oil chokepoint.",
+     "urgent": false
+    },
+    {
+     "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+     "source": "cnbc.com",
+     "published": "2026-12-31T20:07:56+00:00",
+     "summary": "Brent and WTI crude futures posted their biggest annual gain in five years after reports that President Trump is considering new strikes on Iran.",
      "urgent": false
     }
    ]
@@ -410,39 +369,55 @@
    "breaking": true,
    "items": [
     {
-     "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
-     "url": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
+     "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+     "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
      "source": "aljazeera.com",
-     "published": "2026-12-31T16:33:09+00:00",
-     "summary": "Experts say critics of Nicaragua's repressive government are being targeted even while seeking refuge abroad in Costa Rica.",
-     "urgent": false
-    },
-    {
-     "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-     "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-31T13:42:20+00:00",
-     "summary": "Vice President JD Vance was absent from the public response when Trump announced the Cuba strikes, while Trump, Rubio and Hegseth defended the attack.",
-     "urgent": false
-    },
-    {
-     "title": "Dozens killed after avalanche buries village in Kashmir",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
-     "source": "aljazeera.com",
-     "published": "2026-12-31T13:28:38+00:00",
-     "summary": "At least 65 people were killed when an avalanche buried a remote village in Kashmir’s Gurez Valley.",
+     "published": "2027-01-01T19:15:02+00:00",
+     "summary": "Venezuelan opposition leader Maria Corina Machado is calling for protests to pressure the interim government into holding a presidential election.",
      "urgent": true
     },
     {
-     "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-     "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+     "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+     "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
      "source": "aljazeera.com",
-     "published": "2026-12-31T12:59:41+00:00",
-     "summary": "A Houthi attack on residential areas in besieged Taiz killed two civilians and wounded at least 47, prompting Yemeni parties to call for UN action.",
+     "published": "2027-01-01T18:19:04+00:00",
+     "summary": "The Yemeni government accuses Houthi forces of shelling a mosque in Taiz, while the army reports a counter‑attack in the surrounding mountains.",
+     "urgent": true
+    },
+    {
+     "title": "New Year floods and landslides hit Indonesia",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2027-01-01T17:11:11+00:00",
+     "summary": "Severe floods and landslides have struck at least six Indonesian provinces, resulting in at least five deaths.",
+     "urgent": true
+    },
+    {
+     "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+     "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2027-01-01T17:06:40+00:00",
+     "summary": "Two small Palestinian children were injured after being pepper‑sprayed by Israeli settlers in the West Bank, according to the Palestine Red Crescent Society.",
+     "urgent": true
+    },
+    {
+     "title": "Cuba’s Castro makes first address since US attack",
+     "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2027-01-01T15:30:23+00:00",
+     "summary": "Cuba’s former Communist Party leader Fidel Castro delivered his first public address since the U.S. attack, despite stepping down in 2021.",
+     "urgent": false
+    },
+    {
+     "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
+     "source": "aljazeera.com",
+     "published": "2027-01-01T14:57:25+00:00",
+     "summary": "Dozens were arrested in Rotterdam on New Year’s Eve as chaos erupted and people attacked police with fireworks, violating the Netherlands’ fireworks ban.",
      "urgent": true
     }
    ]
   }
  ],
- "count": 45
+ "count": 42
 }
